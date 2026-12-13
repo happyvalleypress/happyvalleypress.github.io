@@ -1,0 +1,64 @@
+[
+ {
+  "id": "2026-12-13-finals-week-survival-calendar",
+  "date": "2026-12-13",
+  "section": "Student Guide",
+  "headline": "Finals start Monday at Penn State: your calendar from first exam to move-out",
+  "dek": "Exams run Dec. 14 to 18, five academic buildings stay open around the clock until Friday night, and University Park housing closes at 4 p.m. on Sunday, Dec. 20.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Fall semester final exams at Penn State run Monday, Dec. 14, through Friday, Dec. 18, according to Onward State's finals-week guide. For students at University Park, the week ends with two hard deadlines on the same day: residence halls close at 4 p.m. on Sunday, Dec. 20, and fall commencement takes place that day as well.",
+   "Here is what the next eight days look like, and the free resources that are open while you study.",
+   "## Find your final before you need it",
+   "Exam times and rooms are listed in LionPATH. Onward State recommends taking a screenshot of your schedule so you have it even without a signal, and checking Canvas and the syllabus for any course that does not list a final, since a final project may carry its own deadline instead.",
+   "The same guide's practical advice is worth repeating: pack your bag and charge your laptop the night before, check what is allowed in the exam room, and eat and sleep before the test.",
+   "## Five buildings that never close this week",
+   "Boucke, Hammond, Osmond, Thomas and Willard are open 24 hours a day from Thursday, Dec. 10, through 11 p.m. on Friday, Dec. 18, Onward State reported. No reservation is needed. The HUB-Robeson Center stays open 24 hours, as it normally does.",
+   "If those rooms fill up, the Penn State Map has a classroom-availability filter for general-purpose classrooms at University Park, and group study rooms can be reserved at Pattee and Paterno Library, according to the same report.",
+   "## Free coffee, snacks and a break",
+   "University Libraries' De-Stress Fest is back for the fall finals period. Onward State lists three University Park stops:",
+   "In the Leisure Reading Room in Central Pattee, free coffee, snacks and crafts run from 3 to 8 p.m. Sunday through Tuesday. The Engineering Library in the ECoRE Building has coffee, tea, snacks and Lego bricks Monday through Wednesday. The Physical and Mathematical Sciences Library in Davey Lab offers button-making, puzzles, snacks and drinks from 9 a.m. to 6 p.m. Monday through Thursday. Supplies at library events tend to go quickly, so earlier is better.",
+   "## Move-out: Sunday, Dec. 20, at 4 p.m.",
+   "University Park housing closes for winter break at 4 p.m. ET on Sunday, Dec. 20, and late stays past 4 p.m. are not permitted, according to Penn State Housing's closedown notice. Students who do not hold a Break Access or Holiday Housing contract must leave their buildings by then. Personal items may stay in the room over the break, the notice says.",
+   "Onward State adds one tip every roommate will appreciate: empty the mini-fridge before you go.",
+   "## Graduating? Commencement is the same day",
+   "Fall 2026 undergraduate and graduate commencement at University Park is on Sunday, Dec. 20, with three ceremonies that day, according to Penn State News. The university said it set the date to avoid a conflict with the College Football Playoff, and that the ceremonies will be available to watch online. Times for each college's ceremony are posted on Penn State's commencement website; Commonwealth Campus ceremonies were not affected by the change.",
+   "If you are graduating and living on campus, that means your ceremony and the 4 p.m. housing deadline fall on the same afternoon. Plan the move before the weekend."
+  ],
+  "graphic": {
+   "title": "The week at a glance",
+   "items": [
+    {"big": "Dec. 14–18", "label": "Final exams"},
+    {"big": "4 p.m. Dec. 20", "label": "Housing closes"}
+   ],
+   "facts": [
+    ["24/7 study buildings", "Boucke, Hammond, Osmond, Thomas, Willard"],
+    ["Open until", "11 p.m. Fri., Dec. 18"],
+    ["Free coffee", "Pattee, 3–8 p.m. Sun.–Tue."],
+    ["Fall commencement", "Sun., Dec. 20"]
+   ],
+   "barsTitle": "De-Stress Fest days, by library",
+   "bars": [
+    {"k": "Pattee (Sun.–Tue.)", "v": 3},
+    {"k": "Engineering (Mon.–Wed.)", "v": 3},
+    {"k": "Davey Lab (Mon.–Thu.)", "v": 4}
+   ]
+  },
+  "briefs": [
+   {"title": "THON 2027 is Feb. 19–21", "text": "The 46-hour dance marathon returns to the Bryce Jordan Center under the theme \"Where Our Imagination Shines.\" THON raised a record $18.8 million in 2026 for Four Diamonds.", "source": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"},
+   {"title": "Three campuses to be sold for $1 each", "text": "Trustees approved selling the Fayette, Mont Alto and New Kensington campuses to local and state entities. All three stay open through the end of the 2027 semester, and nursing students at Fayette and Mont Alto can finish through 2029.", "source": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"},
+   {"title": "Lion Ambassadors applications close Dec. 20", "text": "The Alumni Association's student group, which runs campus tours and the S-Zone at football games, takes applications until 11:59 p.m. Sunday. Applicants need three completed semesters.", "source": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"}
+  ],
+  "sources": [
+   {"name": "Onward State: A guide to surviving finals week at Penn State (Dec. 10, 2026)", "url": "https://onwardstate.com/2026/12/10/how-to-get-through-finals-week-at-penn-state/"},
+   {"name": "Onward State: Five academic buildings to remain open 24/7 for finals week (Dec. 7, 2026)", "url": "https://onwardstate.com/2026/12/07/five-academic-buildings-to-remain-open-24-7-for-finals-week-3/"},
+   {"name": "Penn State Housing: 2026 fall semester, University Housing closedown", "url": "https://liveon.psu.edu/university-park/event/2026fallclosing"},
+   {"name": "Penn State News: Fall 2026 commencement at University Park to take place Sunday, Dec. 20", "url": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"},
+   {"name": "Penn State News: THON Weekend 2027 to be held Feb. 19–21", "url": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"},
+   {"name": "Penn State News: 'Where Our Imagination Shines' announced as THON 2027 theme", "url": "https://www.psu.edu/news/campus-life/story/where-our-imagination-shines-announced-thon-2027-theme"},
+   {"name": "Onward State: Board of Trustees approves sale of three Commonwealth campuses (Dec. 11, 2026)", "url": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"},
+   {"name": "Onward State: Applications now open to join the Lion Ambassadors (Dec. 2, 2026)", "url": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"}
+  ]
+ }
+]

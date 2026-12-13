@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2026-12-13-pollinators-nature-study-crop-yields",
+  "date": "2026-12-13",
+  "section": "Environment & Agriculture",
+  "headline": "Penn State-led study finds pollinators lift yields for nearly 90% of the world's crops",
+  "dek": "A meta-analysis of 893 studies across 80 countries, published Dec. 9 in Nature, credits animal pollinators with 13.4% of global crop production, far above the previous 5% to 8% estimate.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 5,
+  "body": [
+   "Animals that pollinate crops matter to the world's food supply far more than scientists had estimated, according to a study published Wednesday, Dec. 9, in the journal Nature by a team whose senior author is Penn State entomologist Heather Grab. The analysis found that about 89% of crops produce higher yields when animal pollinators are present, and that pollinators account for 13.4% of global annual crop production.",
+   "That share works out to 1.46 billion metric tons of food a year for the 2012 to 2022 period, Penn State News reported. The previous widely used estimate put the pollinator contribution at 5% to 8% of production.",
+   "## How the estimate was built",
+   "The team screened nearly 29,000 scientific publications and kept 893 studies from 80 countries, covering 436 crops. It measured both yield and quality, the two ways pollination shows up on a farm and in a market. According to Penn State, the assessment covers more than twice as many crops as earlier yield assessments and three times as many as earlier studies of crop quality.",
+   "The last comprehensive assessment, published in 2006, had found that 75% of crops benefited from animal pollination. The new figure of about 89% is the headline change, and it comes mainly from adding crops that earlier work had never measured.",
+   "On average, the study found, crop yield fell 55% and quality fell 30% when pollinators were absent.",
+   "## Regional crops carry the weight",
+   "The most consequential finding may be where the dependence sits. Regionally important crops, grown and eaten in specific parts of the world rather than traded globally, depend on pollinators for about 30% of their yield, nearly twice the 17% measured for globally distributed crops, according to the paper as summarized by Penn State.",
+   "Regional oilseeds such as tallowtree seed and camellia showed larger pollinator contributions than global oil crops like oilseed rape and linseed. Pollinator-dependent crop production also grew 21% between 2012 and 2022, which means the world is leaning harder on pollinators at the same time that many pollinator populations are under pressure.",
+   "The research also maps what is still unknown. The team found no quantitative pollinator estimates at all for 386 crops, more than 80% of them regional. Diana Obregon, the study's lead author and a project coordinator at ABC Colombia, said of the regional crops the team could evaluate that \"nearly half have been examined in just one study.\"",
+   "## Why it matters beyond the lab",
+   "Grab, the Lorenzo L. Langstroth Early Career Professor in Entomology and a researcher at the Huck Institutes' Center for Pollinator Research, framed the result as a food-security finding rather than a conservation one. She said the study shows \"our reliance on pollinators is even greater than we realized,\" according to Penn State News, adding: \"Protecting pollinators is not simply about conserving wildlife.\"",
+   "Analysis: The practical reading for policymakers is that pollinator losses are an agricultural production risk, and that the risk is concentrated in regional food systems that global commodity statistics tend to overlook. For students, the study is also a reminder that Penn State's pollinator research is one of its most internationally visible programs: the author list spans the University of Massachusetts Amherst, the University of Florida, Cornell University, the Centers for Disease Control and Prevention and the Xerces Society for Invertebrate Conservation.",
+   "The work was funded by the U.S. National Science Foundation, including Graduate Research Fellowships and Postdoctoral Research Fellowships in Biology, Penn State said. The paper is available from Nature under DOI 10.1038/s41586-026-11389-4."
+  ],
+  "graphic": {
+   "left": {
+    "name": "89%",
+    "note": "of crops yield more with pollinators"
+   },
+   "mid": "and",
+   "right": {
+    "name": "13.4%",
+    "note": "of global crop production"
+   },
+   "facts": [
+    [
+     "Studies analyzed",
+     "893 in 80 countries"
+    ],
+    [
+     "Crops covered",
+     "436"
+    ],
+    [
+     "Food attributed to pollinators",
+     "1.46 billion metric tons a year"
+    ],
+    [
+     "Yield drop without pollinators",
+     "55% on average"
+    ],
+    [
+     "Journal",
+     "Nature, Dec. 9, 2026"
+    ]
+   ],
+   "barsTitle": "Share of crops that benefit from pollinators (%)",
+   "bars": [
+    {
+     "k": "2006 assessment",
+     "v": 75
+    },
+    {
+     "k": "2026 Nature study",
+     "v": 89
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Behrend to open an AI research center in Erie",
+    "text": "Penn State Behrend announced the Center for Emerging Technology and Artificial Intelligence, led by associate professor Chris Shelton. It will serve as the Erie hub of Penn State's AIMI center, offer seed grants and help industry partners adopt AI, and is expected to involve about 20 undergraduates a year.",
+    "source": "https://www.psu.edu/news/behrend/story/behrend-launch-new-ai-research-center"
+   },
+   {
+    "title": "New semiconductor tools at the Millennium Science Complex",
+    "text": "Penn State and the Midwest Microelectronics Consortium opened about $4.3 million in new semiconductor research equipment, funded partly through the federal Microelectronics Commons, with hands-on training aimed at students and postdocs heading into chip-industry jobs.",
+    "source": "https://www.psu.edu/news/materials-research-institute/story/penn-state-unveils-new-semiconductor-research-capabilities"
+   },
+   {
+    "title": "Fall commencement is next Sunday",
+    "text": "University Park's fall 2026 commencement is Sunday, Dec. 20, at the Bryce Jordan Center. The university has posted parking information for graduates and families.",
+    "source": "https://www.psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Pollinators increase the yield of nearly 90% of crops, study finds (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds"
+   },
+   {
+    "name": "Nature: the study, DOI 10.1038/s41586-026-11389-4",
+    "url": "https://doi.org/10.1038/s41586-026-11389-4"
+   },
+   {
+    "name": "UA.News: Pollinators account for 13.4% of global crop production (Nature)",
+    "url": "https://ua.news/en/dovkolo-svitu/zapiliuvachi-zabezpechuiut-13-4-svitovogo-virobnitstva-silgospkultur-nature"
+   }
+  ]
+ }
+]

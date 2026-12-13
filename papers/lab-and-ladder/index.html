@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab & Ladder</title>
+<meta name="claude:search" content="An independent digital newspaper about Penn State research, academics, careers and alumni, with a new reported article every morning. Readers browse a front page of stories with data cards, open full articles with sources, jump between sections, the archive and the editorial standards. It looks like a science and ideas magazine website with a deep teal masthead, a ringed ladder logo mark, elegant serif headlines and an orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#071d1f);--ink:light-dark(#0f1a1b,#e6efee);--mute:light-dark(#566466,#9db3b1);
+--deep:#0c3b3e;--deep2:#0f4a4e;--on:#ffffff;--accent:#ff6b2c;--rule:light-dark(#dbe4e3,#1f3d40);--card:light-dark(#eef5f4,#0d2a2d);--link:light-dark(#b23d0b,#ff9a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Newsreader,Georgia,serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{background:var(--deep);color:var(--on)}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 14px "IBM Plex Sans",sans-serif;padding-block:10px;border-bottom:1px solid #ffffff2e;color:#bfd6d4}
+.mast{padding-block:22px 18px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mast a{text-decoration:none;display:flex;align-items:center;gap:clamp(12px,2vw,20px)}
+.mark{width:clamp(52px,7vw,78px);height:auto;flex:none}
+.logo{font:400 clamp(36px,6.4vw,76px)/.95 "Instrument Serif",Georgia,serif;letter-spacing:-1px;margin:0}
+.logo em{font-style:italic;color:var(--accent)}
+.tag{font:500 16px "IBM Plex Sans",sans-serif;color:#bfd6d4;max-width:32ch;margin:0}
+nav{background:var(--deep2);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:22px;overflow-x:auto}
+nav a{font:600 15px "IBM Plex Sans",sans-serif;text-decoration:none;padding:12px 0;color:#d8e8e6;white-space:nowrap;border-bottom:3px solid transparent;flex:none}
+nav a:hover,nav a[aria-current]{border-color:var(--accent);color:#fff}
+.hero{background:var(--deep);color:var(--on);padding:30px 0 44px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.kick{font:600 15px "IBM Plex Sans",sans-serif;color:var(--accent);margin:0 0 10px;text-decoration:none;display:inline-block}
+h1{font:400 clamp(32px,4.8vw,52px)/1.05 "Instrument Serif",Georgia,serif;margin:0 0 14px;letter-spacing:-.5px}
+h1 a{text-decoration:none}h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.dek{font-size:19px;color:#d3e4e2;margin:0 0 16px;max-width:60ch}
+.meta{font:500 14px "IBM Plex Sans",sans-serif;color:#a9c6c3}
+.btn{display:inline-block;margin-top:16px;font:600 16px "IBM Plex Sans",sans-serif;background:var(--accent);color:#1d0b02;text-decoration:none;padding:11px 18px;border-radius:2px}
+.graphic{background:#082c2f;border:1px solid #ffffff1f;border-radius:4px;padding:22px;color:#fff}
+.graphic::before{content:"By the numbers";display:block;font:600 14px "IBM Plex Sans",sans-serif;color:#a9c6c3;margin-bottom:12px}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;text-align:left;gap:14px}
+.team b{display:block;font:400 clamp(36px,5vw,60px)/1 "Instrument Serif",Georgia,serif;color:var(--accent)}
+.team small{font:500 14px "IBM Plex Sans",sans-serif;color:#bfd6d4}
+.at{font:500 14px "IBM Plex Sans",sans-serif;color:#7fa3a0;padding-bottom:6px}
+.facts{margin:18px 0 0;padding:0;list-style:none;font:500 15px "IBM Plex Sans",sans-serif}
+.facts li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #ffffff22}
+.facts li span:last-child{color:#fff;font:500 14px "IBM Plex Mono",monospace;text-align:right}
+.bars{margin-top:16px;font:500 14px "IBM Plex Sans",sans-serif;color:#bfd6d4}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;align-items:center;gap:8px;margin:7px 0;color:#fff}
+.bar i{display:block;height:12px;background:#5f8f8b;border-radius:1px}
+.bar i.k{background:var(--accent)}
+.bar span:last-child{font-family:"IBM Plex Mono",monospace}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(24px,4vw,56px);padding-top:34px;padding-bottom:50px}
+h2.sec{font:400 30px/1.1 "Instrument Serif",Georgia,serif;margin:0 0 14px;padding-top:12px;border-top:3px double var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.thumb{background:var(--deep);color:#fff;border-radius:3px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:end;padding:14px}
+.thumb b{font:400 26px/1.05 "Instrument Serif",Georgia,serif;color:var(--accent)}
+.thumb small{font:500 13px "IBM Plex Sans",sans-serif;color:#bfd6d4}
+.card .k{font:600 14px "IBM Plex Sans",sans-serif;color:var(--link)}
+.card h3{font:400 22px/1.15 "Instrument Serif",Georgia,serif;margin:0}
+.card:hover h3{text-decoration:underline}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card .d{font:500 13px "IBM Plex Sans",sans-serif;color:var(--mute)}
+.list a{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--rule)}
+.list a:hover b{text-decoration:underline}
+.list small{color:var(--mute);display:block;font:500 14px "IBM Plex Sans",sans-serif}
+.list b{font:400 22px/1.2 "Instrument Serif",Georgia,serif}
+.list p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+article{max-width:68ch}
+article h2{font:400 27px/1.15 "Instrument Serif",Georgia,serif;margin:30px 0 8px}
+article p{margin:0 0 16px}
+article .lead::first-letter{font:400 66px/.8 "Instrument Serif",Georgia,serif;float:left;margin:6px 8px 0 0;color:var(--link)}
+.crumb{font:500 14px "IBM Plex Sans",sans-serif;color:var(--mute);margin:0 0 14px}
+.crumb a{color:var(--link)}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 26px}
+.share button{font:600 15px "IBM Plex Sans",sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:2px;min-height:44px;padding:0 16px;cursor:pointer}
+.src{border-top:3px double var(--ink);margin-top:30px;padding-top:12px;font:500 15px/1.5 "IBM Plex Sans",sans-serif}
+.src h3,aside h3{font:400 22px "Instrument Serif",Georgia,serif;margin:0 0 8px}
+.src ol{padding-left:20px;margin:0}.src li{margin:4px 0}
+.src a,aside a,.brief a{color:var(--link)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;font:500 14px "IBM Plex Sans",sans-serif}
+.pn a{text-decoration:none;border:1px solid var(--rule);border-radius:3px;padding:12px}
+.pn a b{display:block;font:400 18px/1.2 "Instrument Serif",Georgia,serif;margin-top:4px}
+.pn a:last-child{text-align:right}
+aside{font:500 15px/1.5 "IBM Plex Sans",sans-serif}
+aside section{border-top:3px double var(--ink);padding-top:12px;margin-bottom:28px}
+.brief{padding:10px 0;border-bottom:1px solid var(--rule)}
+.brief b{display:block;font:600 17px/1.3 "Instrument Serif",Georgia,serif;margin-bottom:4px}
+.secs a{display:flex;justify-content:space-between;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--rule)}
+.secs a:hover{color:var(--link)}
+.about{background:var(--card);border-top:1px solid var(--rule)}
+.about .wrap{padding-top:34px;padding-bottom:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;font-size:16px}
+.about h3{font:400 23px "Instrument Serif",Georgia,serif;margin:0 0 6px}
+.about p{margin:0}
+.page{padding-block:34px 50px;max-width:820px}
+footer{background:var(--deep);color:#bfd6d4;font:500 14px "IBM Plex Sans",sans-serif}
+footer .wrap{padding-top:24px;padding-bottom:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:#fff;font:600 15px "IBM Plex Sans",sans-serif;padding:10px 16px;border-radius:2px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.loading{padding:60px 0;color:var(--mute);font:500 16px "IBM Plex Sans",sans-serif}
+@media(max-width:900px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}.bar{grid-template-columns:7em minmax(0,1fr) 2.5em}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top"><span>Penn State research, careers and alumni, every morning at 7</span><span>Independent. Not affiliated with Penn State University.</span></div>
+  <div class="wrap mast"><a href="#" aria-label="Lab and Ladder, front page"><svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="37" fill="none" stroke="#fff" stroke-width="3"/><circle cx="40" cy="40" r="27" fill="none" stroke="#ffffff66" stroke-width="1.5"/><path d="M30 62V18M50 62V18M30 26h20M30 38h20M30 50h20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="58" cy="20" r="5" fill="#ff6b2c"/></svg><p class="logo">Lab <em>&amp;</em> Ladder</p></a><p class="tag">Discoveries, ideas and careers from Penn State, reported and sourced.</p></div>
+</header>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<div id="app"><div class="wrap loading">Loading today's edition…</div></div>
+<footer><div class="wrap"><span><a href="#">Front page</a><a href="#archive">Archive</a><a href="#about">Standards</a></span><span>© Lab &amp; Ladder · Published daily, 7:00 a.m. ET · Independent, not affiliated with Penn State</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const SECTIONS=['Discoveries','Health & Medicine','Engineering & AI','Environment & Agriculture','Careers & Internships','Alumni','Rankings & Campus','Analysis'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fmt=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})};
+const short=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+const app=document.getElementById('app'),nav=document.getElementById('nav');let all=[];
+const used=()=>SECTIONS.filter(s=>all.some(a=>a.section===s)).concat([...new Set(all.map(a=>a.section))].filter(s=>!SECTIONS.includes(s)));
+const graphic=a=>{const g=a.graphic;if(!g)return '';
+  const t=x=>`<div class="team"><b>${esc(x.name)}</b><small>${esc(x.note)}</small></div>`;
+  const max=Math.max(1,...(g.bars||[]).map(b=>Number(b.v)||0));
+  return `<div class="graphic"><div class="vs">${t(g.left)}<div class="at">${esc(g.mid||'vs.')}</div>${t(g.right)}</div>
+  <ul class="facts">${(g.facts||[]).map(f=>`<li><span>${esc(f[0])}</span><span>${esc(f[1])}</span></li>`).join('')}</ul>
+  ${g.bars?`<div class="bars">${esc(g.barsTitle||'')}${g.bars.map((b,i)=>`<div class="bar"><span>${esc(b.k)}</span><i class="${i%2?'k':''}" style="width:${(Number(b.v)||0)/max*100}%"></i><span>${esc(b.v)}</span></div>`).join('')}</div>`:''}</div>`};
+const thumb=a=>{const g=a.graphic;const t=g?g.left.name:a.section;return `<div class="thumb"><b>${esc(t)}</b><small>${esc(g?g.left.note:short(a.date))}</small></div>`};
+const card=a=>`<a class="card" href="#${esc(a.id)}">${thumb(a)}<span class="k">${esc(a.section)}</span><h3>${esc(a.headline)}</h3><p>${esc(a.dek)}</p><span class="d">${short(a.date)} · ${esc(a.readMinutes)} min read</span></a>`;
+const row=a=>`<a href="#${esc(a.id)}"><small>${fmt(a.date)} · ${esc(a.section)}</small><b>${esc(a.headline)}</b><p>${esc(a.dek)}</p></a>`;
+const briefs=a=>a?.briefs?.length?`<section><h3>Also in research and careers</h3>${a.briefs.map(b=>`<div class="brief"><b>${esc(b.title)}</b>${esc(b.text)} ${b.source?`<a href="${esc(b.source)}" target="_blank" rel="noopener">Source</a>`:''}</div>`).join('')}</section>`:'';
+const secList=()=>`<section class="secs"><h3>Sections</h3>${used().map(s=>`<a href="#s-${slug(s)}"><span>${esc(s)}</span><span>${all.filter(a=>a.section===s).length}</span></a>`).join('')}<a href="#archive"><span>Full archive</span><span>${all.length}</span></a></section>`;
+const hero=(a,link)=>`<section class="hero"><div class="wrap"><div>
+  <a class="kick" href="#s-${slug(a.section)}">${esc(a.section)}</a><h1>${link?`<a href="#${esc(a.id)}">${esc(a.headline)}</a>`:esc(a.headline)}</h1><p class="dek">${esc(a.dek)}</p>
+  <div class="meta">By ${esc(a.byline)} · ${fmt(a.date)} · ${esc(a.readMinutes)} min read</div>${link?`<a class="btn" href="#${esc(a.id)}">Read the full story</a>`:''}</div>${graphic(a)}</div></section>`;
+const body=p=>{let first=true;return p.map(x=>{if(x.startsWith('## '))return `<h2>${esc(x.slice(3))}</h2>`;const c=first?' class="lead"':'';first=false;return `<p${c}>${esc(x)}</p>`}).join('')};
+const about=`<section class="about"><div class="wrap">
+  <div><h3>What we cover</h3><p>What Penn State discovers and who it sends into the world: research from every college and campus, academic programs and rankings, internships, jobs and career outcomes, and alumni doing notable work. One lead story every morning at 7:00 Eastern, with a short briefing.</p></div>
+  <div><h3>How we report</h3><p>Every fact is checked against at least one public, named source, and every story lists its sources at the end. Quotes appear only when a person said them on the record in a published source. We read the study or announcement itself where it is public, separate findings from our analysis, and never invent numbers, quotes or people.</p></div>
+  <div><h3>Who we are</h3><p>Lab &amp; Ladder is an independent publication and is not affiliated with, endorsed by or operated by Penn State University. Corrections are noted at the bottom of the story they affect.</p></div></div></section>`;
+function home(){const[lead,...rest]=all;
+  return hero(lead,true)+`<div class="wrap cols"><div><h2 class="sec">Latest stories</h2>${rest.length?`<div class="grid">${rest.slice(0,9).map(card).join('')}</div>`:'<p>More stories arrive every morning at 7.</p>'}
+  ${rest.length>9?`<p><a href="#archive" style="color:var(--link);font:600 16px Barlow,sans-serif">See every story in the archive</a></p>`:''}</div>
+  <aside>${briefs(lead)}${secList()}</aside></div>`+about}
+function article(a){const i=all.indexOf(a),newer=all[i-1],older=all[i+1];
+  const rel=all.filter(x=>x!==a&&x.section===a.section).concat(all.filter(x=>x!==a&&x.section!==a.section)).slice(0,3);
+  return hero(a,false)+`<div class="wrap cols"><div><article>
+   <p class="crumb"><a href="#">Front page</a> / <a href="#s-${slug(a.section)}">${esc(a.section)}</a></p>
+   <div class="share"><button type="button" id="copy">Copy link</button><button type="button" id="copyt">Copy headline and link</button></div>
+   ${body(a.body)}
+   ${a.corrections?.length?`<div class="src"><h3>Corrections</h3>${a.corrections.map(c=>`<p>${esc(c)}</p>`).join('')}</div>`:''}
+   <div class="src"><h3>Sources</h3><ol>${a.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ol></div>
+   ${newer||older?`<div class="pn">${older?`<a href="#${esc(older.id)}">Previous story<b>${esc(older.headline)}</b></a>`:'<span></span>'}${newer?`<a href="#${esc(newer.id)}">Next story<b>${esc(newer.headline)}</b></a>`:''}</div>`:''}
+  </article>${rel.length?`<h2 class="sec" style="margin-top:40px">More from Lab & Ladder</h2><div class="grid">${rel.map(card).join('')}</div>`:''}</div>
+  <aside>${briefs(a)}${secList()}</aside></div>`}
+function listPage(title,items,intro){return `<div class="wrap cols"><div><h2 class="sec">${esc(title)}</h2>${intro?`<p>${esc(intro)}</p>`:''}<div class="list">${items.length?items.map(row).join(''):'<p>No stories yet.</p>'}</div></div><aside>${briefs(all[0])}${secList()}</aside></div>`}
+const toastEl=document.getElementById('toast');let tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),1600)}
+function show(){
+  if(!all.length)return;
+  const h=decodeURIComponent(location.hash.slice(1));
+  const a=all.find(x=>x.id===h);let cur='latest',html,title='Lab & Ladder';
+  if(a){html=article(a);cur='s-'+slug(a.section);title=a.headline+' | Lab & Ladder'}
+  else if(h.startsWith('s-')){const s=used().find(x=>'s-'+slug(x)===h);html=listPage(s||'Section',all.filter(x=>x.section===s));cur=h;title=(s||'Section')+' | Lab & Ladder'}
+  else if(h==='archive'){html=listPage('Archive',all,'Every story Lab & Ladder has published, newest first.');cur='archive';title='Archive | Lab & Ladder'}
+  else if(h==='about'){html=`<div class="wrap page"><h2 class="sec">Editorial standards</h2><p>Lab &amp; Ladder publishes one reported story about Penn State research, academics, careers or alumni every morning at 7:00 a.m. Eastern. All articles are written by Jose R. Cisneros. This is how we work.</p></div>`+about;cur='about';title='Standards | Lab & Ladder'}
+  else html=home();
+  app.innerHTML=html;document.title=title;
+  nav.innerHTML=[['latest','#','Front page'],...used().map(s=>['s-'+slug(s),'#s-'+slug(s),s]),['archive','#archive','Archive'],['about','#about','Standards']].map(([k,href,l])=>`<a href="${href}"${k===cur?' aria-current="page"':''}>${esc(l)}</a>`).join('');
+  scrollTo(0,0);
+  const cp=txt=>{try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Copy not available here'))}catch(e){toast('Copy not available here')}};
+  document.getElementById('copy')?.addEventListener('click',()=>cp(location.href));
+  document.getElementById('copyt')?.addEventListener('click',()=>cp(a.headline+' '+location.href));
+}
+addEventListener('hashchange',show);
+fetch('articles.json').then(r=>r.json()).then(d=>{all=d.map((x,i)=>({...x,_i:i})).sort((x,y)=>y.date.localeCompare(x.date)||x._i-y._i);show()}).catch(()=>{app.innerHTML='<div class="wrap loading">This edition could not be loaded. Please refresh.</div>'});
+}
+</script>
+</body>
+</html>

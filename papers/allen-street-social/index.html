@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allen Street Social</title>
+<meta name="claude:search" content="An independent digital publication about food, restaurants, nightlife and events in State College and around Penn State, with a new reported story every morning. Readers browse a front page, open full articles, jump between sections like Weekend Guide and Openings & Closings, the archive, and the editorial standards. It looks like a lively city-guide magazine with a deep plum masthead and hero, tomato-red navigation, butter-yellow accents and high-contrast italic display serif headlines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Literata:opsz,wght@7..72,400;7..72,600&family=Work+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#140b1c);--ink:light-dark(#21122b,#f4eef8);--mute:light-dark(#685a72,#b7a8c4);
+--navy:#2a1240;--navy2:#e8432e;--on:#ffffff;--accent:#ffd25a;--rule:light-dark(#ece4f1,#33223f);--card:light-dark(#f7f2fa,#1e1229);--link:light-dark(#c4321f,#ff9a85)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Literata",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{background:var(--navy);color:#fff}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:500 14px "Work Sans",sans-serif;padding-block:10px;border-bottom:1px solid #ffffff2a;color:#d9c9e6}
+.mast{padding-block:20px 16px;display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.mast a{text-decoration:none}
+.mast a{display:flex;align-items:center;gap:16px}.mark{width:clamp(56px,8vw,88px);height:auto;flex:none}.logo{font-style:italic;font:400 clamp(40px,7vw,84px)/.92 "DM Serif Display",Georgia,serif;letter-spacing:-.5px;margin:0}
+.logo span{color:var(--accent);font-style:normal}
+.tag{font:500 16px "Work Sans",sans-serif;color:#d9c9e6;max-width:30ch;margin:0}
+nav{background:var(--navy2);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:22px;overflow-x:auto}
+nav a{font:600 15px "Work Sans",sans-serif;text-decoration:none;padding:12px 0;color:#fff1ec;white-space:nowrap;border-bottom:3px solid transparent;flex:none}
+nav a:hover,nav a[aria-current]{border-color:#ffd25a;color:#fff}
+.hero{background:var(--navy);color:var(--on);padding:30px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.kick{font:600 15px "Work Sans",sans-serif;color:var(--accent);margin:0 0 10px;text-decoration:none;display:inline-block}
+h1{font:400 clamp(34px,5.2vw,56px)/1.02 "DM Serif Display",Georgia,serif;margin:0 0 14px}
+h1 a{text-decoration:none}h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.dek{font-size:19px;color:#e6dcef;margin:0 0 16px;max-width:60ch}
+.meta{font:500 14px "Work Sans",sans-serif;color:#cbb8db}
+.btn{border-radius:999px!important;display:inline-block;margin-top:16px;font:600 16px "Work Sans",sans-serif;background:var(--accent);color:#2a1240;text-decoration:none;padding:11px 18px;border-radius:4px}
+.graphic{background:#3a1d57;border-radius:6px;padding:20px;color:#fff}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:10px}
+.team b{display:block;font:400 clamp(28px,4vw,44px)/1 "DM Serif Display",Georgia,serif}
+.team small{font:500 14px "Work Sans",sans-serif;color:#cbb8db}
+.at{font:600 15px "Work Sans",sans-serif;color:var(--accent)}
+.facts{margin:18px 0 0;padding:0;list-style:none;font:500 15px "Work Sans",sans-serif}
+.facts li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #ffffff1f}
+.facts li span:last-child{color:#fff;font-weight:600;text-align:right}
+.bars{margin-top:14px;font:500 14px "Work Sans",sans-serif}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;align-items:center;gap:8px;margin:6px 0}
+.bar i{display:block;height:12px;background:var(--accent);border-radius:2px}
+.bar i.k{background:#ff8a6e}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(24px,4vw,56px);padding-top:34px;padding-bottom:50px}
+h2.sec{font:400 30px/1.1 "DM Serif Display",Georgia,serif;margin:0 0 14px;padding-top:12px;border-top:2px solid var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.thumb{background:linear-gradient(135deg,#e8432e,#2a1240);color:#fff;border-radius:6px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:end;padding:14px}
+.thumb b{font:400 26px/1 "DM Serif Display",Georgia,serif}
+.thumb small{font:500 13px "Work Sans",sans-serif;color:#cbb8db}
+.card .k{font:600 14px "Work Sans",sans-serif;color:var(--link)}
+.card h3{font:400 23px/1.1 "DM Serif Display",Georgia,serif;margin:0}
+.card:hover h3{text-decoration:underline}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card .d{font:500 13px "Work Sans",sans-serif;color:var(--mute)}
+.list a{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--rule)}
+.list a:hover b{text-decoration:underline}
+.list small{color:var(--mute);display:block;font:500 14px "Work Sans",sans-serif}
+.list b{font:400 22px/1.15 "DM Serif Display",Georgia,serif}
+.list p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+article{max-width:68ch}
+article h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:30px 0 8px}
+article p{margin:0 0 16px}
+article .lead::first-letter{font:400 64px/.8 "DM Serif Display",Georgia,serif;float:left;margin:6px 8px 0 0;color:var(--link)}
+.crumb{font:500 14px "Work Sans",sans-serif;color:var(--mute);margin:0 0 14px}
+.crumb a{color:var(--link)}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 26px}
+.share button{font:600 15px "Work Sans",sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
+.src{border-top:2px solid var(--ink);margin-top:30px;padding-top:12px;font:500 15px/1.5 "Work Sans",sans-serif}
+.src h3,aside h3{font:400 22px "DM Serif Display",Georgia,serif;margin:0 0 8px}
+.src ol{padding-left:20px;margin:0}.src li{margin:4px 0}
+.src a,aside a,.brief a{color:var(--link)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;font:500 14px "Work Sans",sans-serif}
+.pn a{text-decoration:none;border:1px solid var(--rule);border-radius:6px;padding:12px}
+.pn a b{display:block;font:400 19px/1.15 "DM Serif Display",Georgia,serif;margin-top:4px}
+.pn a:last-child{text-align:right}
+aside{font:500 15px/1.5 "Work Sans",sans-serif}
+aside section{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:28px}
+.brief{padding:10px 0;border-bottom:1px solid var(--rule)}
+.brief b{display:block;font:600 17px/1.25 "Work Sans",sans-serif;margin-bottom:4px}
+.secs a{display:flex;justify-content:space-between;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--rule)}
+.secs a:hover{color:var(--link)}
+.about{background:var(--card);border-top:1px solid var(--rule)}
+.about .wrap{padding-top:34px;padding-bottom:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;font-size:16px}
+.about h3{font:400 24px "DM Serif Display",Georgia,serif;margin:0 0 6px}
+.about p{margin:0}
+.page{padding-block:34px 50px;max-width:820px}
+footer{background:var(--navy);color:#d9c9e6;font:500 14px "Work Sans",sans-serif}
+footer .wrap{padding-top:24px;padding-bottom:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;font:600 15px "Work Sans",sans-serif;padding:10px 16px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.loading{padding:60px 0;color:var(--mute);font:500 16px "Work Sans",sans-serif}
+@media(max-width:900px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top"><span>Where to eat, drink and go in State College · every morning at 7</span><span>Independent. Not affiliated with Penn State University.</span></div>
+  <div class="wrap mast"><a href="#" aria-label="Allen Street Social, front page"><svg class="mark" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="45" fill="#e8432e"/><circle cx="48" cy="48" r="33" fill="none" stroke="#ffffff" stroke-width="3"/><path d="M38 26v20m-5-20v12a5 5 0 0 0 10 0V26m-5 20v24" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M60 26c-5 3-6 12-6 18h6v26" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M48 9l2.4 5 5.4.6-4 3.7 1.1 5.4-4.9-2.7-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z" fill="#ffd25a"/></svg><p class="logo">Allen Street <span>Social</span></p></a><p class="tag">Food, nightlife and things to do around Penn State, reported and sourced.</p></div>
+</header>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<div id="app"><div class="wrap loading">Loading today's edition…</div></div>
+<footer><div class="wrap"><span><a href="#">Front page</a><a href="#archive">Archive</a><a href="#about">Standards</a></span><span>© Allen Street Social · Published daily, 7:00 a.m. ET</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const SECTIONS=['Weekend Guide','Openings & Closings','Food & Drink','Nightlife','Game Day','Events','Guides'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fmt=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})};
+const short=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+const app=document.getElementById('app'),nav=document.getElementById('nav');let all=[];
+const used=()=>SECTIONS.filter(s=>all.some(a=>a.section===s)).concat([...new Set(all.map(a=>a.section))].filter(s=>!SECTIONS.includes(s)));
+const graphic=a=>{const g=a.graphic;if(!g)return '';
+  const t=x=>`<div class="team"><b>${esc(x.name)}</b><small>${esc(x.note)}</small></div>`;
+  const max=Math.max(1,...(g.bars||[]).map(b=>Number(b.v)||0));
+  return `<div class="graphic"><div class="vs">${t(g.left)}<div class="at">${esc(g.mid||'vs.')}</div>${t(g.right)}</div>
+  <ul class="facts">${(g.facts||[]).map(f=>`<li><span>${esc(f[0])}</span><span>${esc(f[1])}</span></li>`).join('')}</ul>
+  ${g.bars?`<div class="bars">${esc(g.barsTitle||'')}${g.bars.map((b,i)=>`<div class="bar"><span>${esc(b.k)}</span><i class="${i%2?'k':''}" style="width:${(Number(b.v)||0)/max*100}%"></i><span>${esc(b.v)}</span></div>`).join('')}</div>`:''}</div>`};
+const thumb=a=>{const g=a.graphic;const t=g?`${g.left.name} ${g.mid||'vs.'} ${g.right.name}`:a.section;return `<div class="thumb"><b>${esc(t)}</b><small>${esc(g?.facts?.[0]?.[1]||short(a.date))}</small></div>`};
+const card=a=>`<a class="card" href="#${esc(a.id)}">${thumb(a)}<span class="k">${esc(a.section)}</span><h3>${esc(a.headline)}</h3><p>${esc(a.dek)}</p><span class="d">${short(a.date)} · ${esc(a.readMinutes)} min read</span></a>`;
+const row=a=>`<a href="#${esc(a.id)}"><small>${fmt(a.date)} · ${esc(a.section)}</small><b>${esc(a.headline)}</b><p>${esc(a.dek)}</p></a>`;
+const briefs=a=>a?.briefs?.length?`<section><h3>The briefing</h3>${a.briefs.map(b=>`<div class="brief"><b>${esc(b.title)}</b>${esc(b.text)} ${b.source?`<a href="${esc(b.source)}" target="_blank" rel="noopener">Source</a>`:''}</div>`).join('')}</section>`:'';
+const secList=()=>`<section class="secs"><h3>Sections</h3>${used().map(s=>`<a href="#s-${slug(s)}"><span>${esc(s)}</span><span>${all.filter(a=>a.section===s).length}</span></a>`).join('')}<a href="#archive"><span>Full archive</span><span>${all.length}</span></a></section>`;
+const hero=(a,link)=>`<section class="hero"><div class="wrap"><div>
+  <a class="kick" href="#s-${slug(a.section)}">${esc(a.section)}</a><h1>${link?`<a href="#${esc(a.id)}">${esc(a.headline)}</a>`:esc(a.headline)}</h1><p class="dek">${esc(a.dek)}</p>
+  <div class="meta">By ${esc(a.byline)} · ${fmt(a.date)} · ${esc(a.readMinutes)} min read</div>${link?`<a class="btn" href="#${esc(a.id)}">Read the full story</a>`:''}</div>${graphic(a)}</div></section>`;
+const body=p=>{let first=true;return p.map(x=>{if(x.startsWith('## '))return `<h2>${esc(x.slice(3))}</h2>`;const c=first?' class="lead"':'';first=false;return `<p${c}>${esc(x)}</p>`}).join('')};
+const about=`<section class="about"><div class="wrap">
+  <div><h3>What we cover</h3><p>Restaurant openings and closings, where to eat and drink, nightlife, game-day plans and the best things to do in State College and Centre County. One reported story every morning at 7:00 Eastern, plus a short briefing.</p></div>
+  <div><h3>How we report</h3><p>Every place, date, time and price is checked against a public, named source, and every story lists its sources at the end. We do not invent venues, quotes or prices, and we do not take payment for coverage. Plans change, so confirm hours and tickets before you go.</p></div>
+  <div><h3>Who we are</h3><p>Allen Street Social is written by Jose R. Cisneros. It is an independent publication and is not affiliated with, endorsed by or operated by Penn State University or any business we write about. Corrections are noted at the bottom of the story they affect.</p></div></div></section>`;
+function home(){const[lead,...rest]=all;
+  return hero(lead,true)+`<div class="wrap cols"><div><h2 class="sec">Latest stories</h2>${rest.length?`<div class="grid">${rest.slice(0,9).map(card).join('')}</div>`:'<p>More stories arrive every morning at 7.</p>'}
+  ${rest.length>9?`<p><a href="#archive" style="color:var(--link);font:600 16px "Work Sans",sans-serif">See every story in the archive</a></p>`:''}</div>
+  <aside>${briefs(lead)}${secList()}</aside></div>`+about}
+function article(a){const i=all.indexOf(a),newer=all[i-1],older=all[i+1];
+  const rel=all.filter(x=>x!==a&&x.section===a.section).concat(all.filter(x=>x!==a&&x.section!==a.section)).slice(0,3);
+  return hero(a,false)+`<div class="wrap cols"><div><article>
+   <p class="crumb"><a href="#">Front page</a> / <a href="#s-${slug(a.section)}">${esc(a.section)}</a></p>
+   <div class="share"><button type="button" id="copy">Copy link</button><button type="button" id="copyt">Copy headline and link</button></div>
+   ${body(a.body)}
+   ${a.corrections?.length?`<div class="src"><h3>Corrections</h3>${a.corrections.map(c=>`<p>${esc(c)}</p>`).join('')}</div>`:''}
+   <div class="src"><h3>Sources</h3><ol>${a.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ol></div>
+   ${newer||older?`<div class="pn">${older?`<a href="#${esc(older.id)}">Previous story<b>${esc(older.headline)}</b></a>`:'<span></span>'}${newer?`<a href="#${esc(newer.id)}">Next story<b>${esc(newer.headline)}</b></a>`:''}</div>`:''}
+  </article>${rel.length?`<h2 class="sec" style="margin-top:40px">More from the Social</h2><div class="grid">${rel.map(card).join('')}</div>`:''}</div>
+  <aside>${briefs(a)}${secList()}</aside></div>`}
+function listPage(title,items,intro){return `<div class="wrap cols"><div><h2 class="sec">${esc(title)}</h2>${intro?`<p>${esc(intro)}</p>`:''}<div class="list">${items.length?items.map(row).join(''):'<p>No stories yet.</p>'}</div></div><aside>${briefs(all[0])}${secList()}</aside></div>`}
+const toastEl=document.getElementById('toast');let tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),1600)}
+function show(){
+  if(!all.length)return;
+  const h=decodeURIComponent(location.hash.slice(1));
+  const a=all.find(x=>x.id===h);let cur='latest',html,title='Allen Street Social';
+  if(a){html=article(a);cur='s-'+slug(a.section);title=a.headline+' | Allen Street Social'}
+  else if(h.startsWith('s-')){const s=used().find(x=>'s-'+slug(x)===h);html=listPage(s||'Section',all.filter(x=>x.section===s));cur=h;title=(s||'Section')+' | Allen Street Social'}
+  else if(h==='archive'){html=listPage('Archive',all,'Every story Allen Street Social has published, newest first.');cur='archive';title='Archive | Allen Street Social'}
+  else if(h==='about'){html=`<div class="wrap page"><h2 class="sec">Editorial standards</h2><p>Allen Street Social publishes one reported story about food, nightlife and things to do in State College every morning at 7:00 a.m. Eastern. This is how we work.</p></div>`+about;cur='about';title='Standards | Allen Street Social'}
+  else html=home();
+  app.innerHTML=html;document.title=title;
+  nav.innerHTML=[['latest','#','Front page'],...used().map(s=>['s-'+slug(s),'#s-'+slug(s),s]),['archive','#archive','Archive'],['about','#about','Standards']].map(([k,href,l])=>`<a href="${href}"${k===cur?' aria-current="page"':''}>${esc(l)}</a>`).join('');
+  scrollTo(0,0);
+  const cp=txt=>{try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Copy not available here'))}catch(e){toast('Copy not available here')}};
+  document.getElementById('copy')?.addEventListener('click',()=>cp(location.href));
+  document.getElementById('copyt')?.addEventListener('click',()=>cp(a.headline+' '+location.href));
+}
+addEventListener('hashchange',show);
+fetch('articles.json').then(r=>r.json()).then(d=>{all=d.map((x,i)=>({...x,_i:i})).sort((x,y)=>y.date.localeCompare(x.date)||x._i-y._i);show()}).catch(()=>{app.innerHTML='<div class="wrap loading">This edition could not be loaded. Please refresh.</div>'});
+}
+</script>
+</body>
+</html>
