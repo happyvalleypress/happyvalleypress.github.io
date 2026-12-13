@@ -5,10 +5,61 @@
   "network_tagline": "Five independent papers about Penn State and State College, new every morning.",
   "network_description": "Happy Valley Press publishes five independent digital papers about Penn State and State College: sports, campus news, student life, food and nightlife, and research and careers. New stories every morning at 7 a.m. ET.",
   "papers": [
-    {"slug": "happy-valley-ledger", "name": "The Happy Valley Ledger", "beat": "Sports", "tagline": "Reported Penn State sports coverage from State College, Pa.", "description": "An independent daily on Penn State sports: football, basketball, wrestling, volleyball, hockey and every Nittany Lion team. New story every morning at 7 a.m. ET.", "bg": "#0b2148", "fg": "#ffffff", "accent": "#5fb0ff", "font": "BarlowCondensed-ExtraBold.ttf"},
-    {"slug": "old-main-record", "name": "The Old Main Record", "beat": "News", "tagline": "Reported news on Penn State University and the State College community.", "description": "An independent daily on Penn State administration, trustees, budget, campuses and the State College community. New story every morning at 7 a.m. ET.", "bg": "#5c1426", "fg": "#fbf4ee", "accent": "#e2a93b", "font": "LibreCaslonDisplay-Regular.ttf"},
-    {"slug": "nittany-notebook", "name": "The Nittany Notebook", "beat": "Student life", "tagline": "What's happening on campus, and what it means for you.", "description": "An independent daily on Penn State student life: THON, housing, clubs, events and practical student guides. New story every morning at 7 a.m. ET.", "bg": "#ffd23f", "fg": "#1d1a24", "accent": "#e8432e", "font": "Fraunces-VF.ttf"},
-    {"slug": "allen-street-social", "name": "Allen Street Social", "beat": "Food & nightlife", "tagline": "Food, nightlife and things to do around Penn State.", "description": "An independent daily on State College food, drinks, openings and closings, weekend plans and game day. New story every morning at 7 a.m. ET.", "bg": "#2a1240", "fg": "#ffffff", "accent": "#ffd25a", "font": "DMSerifDisplay-Regular.ttf"},
-    {"slug": "lab-and-ladder", "name": "Lab & Ladder", "beat": "Research & careers", "tagline": "Discoveries, ideas and careers from Penn State, reported and sourced.", "description": "An independent daily on Penn State research, academics, rankings, internships, careers and alumni. New story every morning at 7 a.m. ET.", "bg": "#0c3b3e", "fg": "#ffffff", "accent": "#ff6b2c", "font": "InstrumentSerif-Regular.ttf"}
-  ]
+    {
+      "slug": "happy-valley-ledger",
+      "name": "The Happy Valley Ledger",
+      "beat": "Sports",
+      "tagline": "Reported Penn State sports coverage from State College, Pa.",
+      "description": "An independent daily on Penn State sports: football, basketball, wrestling, volleyball, hockey and every Nittany Lion team. New story every morning at 7 a.m. ET.",
+      "bg": "#0b2148",
+      "fg": "#ffffff",
+      "accent": "#5fb0ff",
+      "font": "BarlowCondensed-ExtraBold.ttf"
+    },
+    {
+      "slug": "old-main-record",
+      "name": "The Old Main Record",
+      "beat": "News",
+      "tagline": "Reported news on Penn State University and the State College community.",
+      "description": "An independent daily on Penn State administration, trustees, budget, campuses and the State College community. New story every morning at 7 a.m. ET.",
+      "bg": "#5c1426",
+      "fg": "#fbf4ee",
+      "accent": "#e2a93b",
+      "font": "LibreCaslonDisplay-Regular.ttf"
+    },
+    {
+      "slug": "nittany-notebook",
+      "name": "The Nittany Notebook",
+      "beat": "Student life",
+      "tagline": "What's happening on campus, and what it means for you.",
+      "description": "An independent daily on Penn State student life: THON, housing, clubs, events and practical student guides. New story every morning at 7 a.m. ET.",
+      "bg": "#ffd23f",
+      "fg": "#1d1a24",
+      "accent": "#e8432e",
+      "font": "Fraunces-VF.ttf"
+    },
+    {
+      "slug": "allen-street-social",
+      "name": "Allen Street Social",
+      "beat": "Food & nightlife",
+      "tagline": "Food, nightlife and things to do around Penn State.",
+      "description": "An independent daily on State College food, drinks, openings and closings, weekend plans and game day. New story every morning at 7 a.m. ET.",
+      "bg": "#2a1240",
+      "fg": "#ffffff",
+      "accent": "#ffd25a",
+      "font": "DMSerifDisplay-Regular.ttf"
+    },
+    {
+      "slug": "lab-and-ladder",
+      "name": "Lab & Ladder",
+      "beat": "Research & careers",
+      "tagline": "Discoveries, ideas and careers from Penn State, reported and sourced.",
+      "description": "An independent daily on Penn State research, academics, rankings, internships, careers and alumni. New story every morning at 7 a.m. ET.",
+      "bg": "#0c3b3e",
+      "fg": "#ffffff",
+      "accent": "#ff6b2c",
+      "font": "InstrumentSerif-Regular.ttf"
+    }
+  ],
+  "newsletter_action": "https://api.follow.it/subscription-form/QUUzbTdEeGduY1BqcHdaM2FkaVkwOHlCdUNBQU5LL0JZVEZuSHN0Y2xjbXJxbk0rL0QrcG5KaGpWZjVCQUtKci9nL0hZN2dJdW9CR2pLM2xub2duakhXTHRSNVRXSHQxUERlOEkySXlEY3pXZ2twMlgvcjdHSjlpNXBpMWxud2N8UEV1SG04QnFyWXVtSWRkREpOWHI1UTR3K0JFY3hNRk5BaHhRcmxCbXpwUT0=/8"
 }

@@ -137,8 +137,19 @@ def static_list(arts, paper):
     return f'<div class="wrap page"><h1>{e(paper["name"])}</h1><p>{e(paper["tagline"])}</p><ol>{rows}</ol></div>'
 
 
+def signup(dark=False):
+    act = SITE.get("newsletter_action")
+    if not act:
+        return ""
+    c = "inherit"
+    return (f'<form action="{e(act)}" method="post" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:6px 0 10px">'
+            f'<label for="nl-email" style="font:600 15px system-ui,sans-serif;color:{c}">Get the morning stories by email, free:</label>'
+            '<input id="nl-email" type="email" name="email" required placeholder="you@psu.edu" style="font:15px system-ui,sans-serif;padding:9px 12px;border:1px solid #999;border-radius:4px;min-width:220px">'
+            '<button type="submit" style="font:600 15px system-ui,sans-serif;padding:9px 16px;border:0;border-radius:4px;background:#16181d;color:#fff;cursor:pointer">Subscribe</button></form>')
+
+
 PUBLISHER_NOTE = ('<div style="text-align:center;font:500 13px/1.5 system-ui,sans-serif;padding:12px 16px;'
-                  'background:#00000010">Part of <a href="{hub}">{net}</a>, an independent publisher. '
+                  'background:#00000010">{signup}Part of <a href="{hub}">{net}</a>, an independent publisher. '
                   '<a href="{hub}about/">About the publisher</a> · <a href="{feed}">RSS</a></div>')
 
 
@@ -158,7 +169,7 @@ def render(paper, template, title, head, app_html, article_id=None, ids=()):
            "function fix(){document.querySelectorAll('a[href^=\"#\"]').forEach(function(x){var id=decodeURIComponent(x.getAttribute('href').slice(1));"
            "if(window.__ids.has(id))x.setAttribute('href',id+'/');});}"
            "new MutationObserver(fix).observe(document.body,{childList:true,subtree:true});fix();})();</script>")
-    note = PUBLISHER_NOTE.format(hub=e(url()), net=e(NET), feed=e(url(paper["slug"] + "/feed.xml")))
+    note = PUBLISHER_NOTE.format(signup=signup(), hub=e(url()), net=e(NET), feed=e(url(paper["slug"] + "/feed.xml")))
     h = h.replace("<script>", boot + "\n<script>", 1)
     h = h.replace("</body>", note + fix + "\n</body>", 1)
     return h
@@ -243,7 +254,7 @@ def main():
         + (f'<em>Today: {e(p["articles"][0]["headline"])}</em>' if p["articles"] else "") + "</a>" for p in papers)
     latest = "".join(f'<a href="{e(url(p["slug"] + "/" + a["id"] + "/"))}"><small>{e(p["name"])} · {e(a["date"])}</small><b>{e(a["headline"])}</b></a>'
                      for p, a in everything[:20])
-    body = f'<main class="w"><div class="g">{cards}</div><section class="t"><h2>Latest from every paper</h2><div class="l">{latest}</div></section></main>'
+    body = f'<main class="w"><div class="g">{cards}</div><section class="t"><h2>Every morning in your inbox</h2><p>One email a day with the new stories from all five papers. Free; unsubscribe anytime.</p>{signup()}</section><section class="t"><h2>Latest from every paper</h2><div class="l">{latest}</div></section></main>'
     (OUT / "index.html").write_text(hub_page(f"{NET}: {SITE['network_tagline']}", SITE["network_description"], url(), body))
     og_image({"name": NET, "bg": "#16181d", "fg": "#ffffff", "accent": "#ffd23f", "font": "BarlowCondensed-ExtraBold.ttf"},
              SITE["network_tagline"], "Five independent papers · every morning", OUT / "og.png")
