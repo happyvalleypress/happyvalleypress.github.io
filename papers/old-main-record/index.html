@@ -102,6 +102,14 @@ footer a{color:#fff;margin-right:16px}
 @media(max-width:900px){.hero .wrap,.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+.hp{max-width:1240px;margin:0 auto 26px;padding:0 clamp(16px,4vw,40px)}
+.hpi{border:1px solid var(--ink);aspect-ratio:21/9;overflow:hidden;background:#ddd5ca}
+.hpi img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block;filter:saturate(.85) sepia(.06)}
+.hp figcaption{font:italic 400 14px/1.4 'Libre Caslon Text',Georgia,serif;color:var(--mute);padding-top:8px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.hp figcaption a{color:inherit}
+.thumb.pt{padding:0;overflow:hidden;border:1px solid var(--ink)}
+.pt img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) sepia(.06)}
+@media(max-width:700px){.hpi{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
@@ -128,12 +136,15 @@ const graphic=a=>{const g=a.graphic;if(!g)return '';
   return `<div class="graphic"><p class="gt">By the numbers</p><div class="vs">${t(g.left)}<div class="at">${esc(g.mid||'vs.')}</div>${t(g.right)}</div>
   <ul class="facts">${(g.facts||[]).map(f=>`<li><span>${esc(f[0])}</span><span>${esc(f[1])}</span></li>`).join('')}</ul>
   ${g.bars?`<div class="bars">${esc(g.barsTitle||'')}${g.bars.map((b,i)=>`<div class="bar"><span>${esc(b.k)}</span><i class="${i%2?'k':''}" style="width:${(Number(b.v)||0)/max*100}%"></i><span>${esc(b.v)}</span></div>`).join('')}</div>`:''}</div>`};
-const thumb=a=>{const g=a.graphic;const t=g?`${g.left.name} ${g.mid||'·'} ${g.right.name}`:a.section;return `<div class="thumb"><b>${esc(t)}</b><small>${esc(g?.facts?.[0]?.[1]||short(a.date))}</small></div>`};
+const credit=p=>`Photo: ${esc(p.author)} / <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.source||'Wikimedia Commons')}</a>, ${p.license_url?`<a href="${esc(p.license_url)}" target="_blank" rel="license noopener">${esc(p.license)}</a>`:esc(p.license)}${/^(CC0|Public domain)/.test(p.license)?'':' (cropped)'}`;
+const heroPhoto=a=>a.photo?`<figure class="hp"><div class="hpi"><img src="${esc(a.photo.src)}" alt="${esc(a.photo.alt)}" width="${a.photo.w}" height="${a.photo.h}"></div><figcaption>${a.photo.caption?esc(a.photo.caption)+' ':''}${credit(a.photo)}</figcaption></figure>`:'';
+const phThumb=a=>`<div class="thumb pt"><img src="${esc(a.photo.card)}" alt="${esc(a.photo.alt)}" loading="lazy"></div>`;
+const thumb=a=>{if(a.photo)return phThumb(a);const g=a.graphic;const t=g?`${g.left.name} ${g.mid||'·'} ${g.right.name}`:a.section;return `<div class="thumb"><b>${esc(t)}</b><small>${esc(g?.facts?.[0]?.[1]||short(a.date))}</small></div>`};
 const card=a=>`<a class="card" href="#${esc(a.id)}">${thumb(a)}<span class="k">${esc(a.section)}</span><h3>${esc(a.headline)}</h3><p>${esc(a.dek)}</p><span class="d">${short(a.date)} · ${esc(a.readMinutes)} min read</span></a>`;
 const row=a=>`<a href="#${esc(a.id)}"><small>${fmt(a.date)} · ${esc(a.section)}</small><b>${esc(a.headline)}</b><p>${esc(a.dek)}</p></a>`;
 const briefs=a=>a?.briefs?.length?`<section><h3>Also on the record</h3>${a.briefs.map(b=>`<div class="brief"><b>${esc(b.title)}</b>${esc(b.text)} ${b.source?`<a href="${esc(b.source)}" target="_blank" rel="noopener">Source</a>`:''}</div>`).join('')}</section>`:'';
 const secList=()=>`<section class="secs"><h3>Sections</h3>${used().map(s=>`<a href="#s-${slug(s)}"><span>${esc(s)}</span><span>${all.filter(a=>a.section===s).length}</span></a>`).join('')}<a href="#archive"><span>Full archive</span><span>${all.length}</span></a></section>`;
-const hero=(a,link)=>`<section class="hero"><div class="wrap"><div>
+const hero=(a,link)=>`<section class="hero">${heroPhoto(a)}<div class="wrap"><div>
   <a class="kick" href="#s-${slug(a.section)}">${esc(a.section)}</a><h1>${link?`<a href="#${esc(a.id)}">${esc(a.headline)}</a>`:esc(a.headline)}</h1><p class="dek">${esc(a.dek)}</p>
   <div class="meta">By ${esc(a.byline)} · ${fmt(a.date)} · ${esc(a.readMinutes)} min read</div>${link?`<a class="btn" href="#${esc(a.id)}">Read the full story</a>`:''}</div>${graphic(a)}</div></section>`;
 const body=p=>{let first=true;return p.map(x=>{if(x.startsWith('## '))return `<h2>${esc(x.slice(3))}</h2>`;const c=first?' class="lead"':'';first=false;return `<p${c}>${esc(x)}</p>`}).join('')};

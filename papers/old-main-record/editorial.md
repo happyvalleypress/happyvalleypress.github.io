@@ -36,3 +36,15 @@ Independent digital newspaper covering Penn State University as an institution a
 - Colours: burgundy #5c1426 (masthead, panels), deep burgundy #47101e (nav), gold #e2a93b (accent), limestone #efe9df (hero ground), white.
 - Type: Libre Caslon Display (masthead, big figures), Libre Caslon Text (headlines), Newsreader (body), Public Sans (labels).
 - Publication time: daily, 7:00 a.m. America/New_York (scheduled run 6:45 a.m.).
+
+## Photo (required: `image` field on every article)
+The website shows a real photo on the article, the front page and the Instagram post. The build finds it on Wikimedia Commons and credits it automatically (author, license, link). You only say what to look for:
+- `image`: {"queries": ["most specific", "broader", "broadest"], "alt": "what the photo shows, for screen readers", "caption": "one factual sentence"}
+- Queries are 2–3 Wikimedia Commons search phrases naming a real, photographable place, building, team or object, most specific first. Good examples for this paper: "Old Main Pennsylvania State University", the campus or building in the story (e.g. "Penn State Behrend", "Penn State Altoona", "Penn State Fayette"), "State College borough", "Centre County courthouse". Abstract ideas ("budget cuts", "student stress") find nothing.
+- If you found a specific Commons file that fits, give {"file": "File:Exact file name.jpg", "alt": "...", "caption": "..."} instead of queries.
+- Only Wikimedia Commons. Never take photos from news sites, team or university sites, Google Images or social media: they are copyrighted, and citing the source does not make them usable.
+- The caption must be true about the photo: add "(file photo)" when it is not from the event in the story and "(illustrative)" when it is a generic image. Never say a photo shows something it does not.
+- Do not write credit lines yourself; the site adds them.
+
+## Look
+Visual identity: the Record looks like a broadsheet front page: newsprint ground, Caslon masthead between double rules, a framed and slightly muted photo with an italic caption. The design lives in the website build (happyvalleypress/happyvalleypress.github.io); keep headlines specific and sections from the list above so the layouts work.
