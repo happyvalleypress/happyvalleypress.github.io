@@ -75,6 +75,84 @@ def og_image(paper, title, kicker, dest):
     return True
 
 
+# ---------- Instagram images (JPEG, 1080x1350) ----------
+def _wrap(d, text, font, width):
+    lines, line = [], ""
+    for w in text.split():
+        t = (line + " " + w).strip()
+        if d.textlength(t, font=font) <= width:
+            line = t
+        else:
+            lines.append(line); line = w
+    lines.append(line)
+    return lines
+
+
+def _fit(d, text, fontfile, width, max_h, start, minsize=36):
+    from PIL import ImageFont
+    size = start
+    while size > minsize:
+        f = ImageFont.truetype(str(FONTS / fontfile), size)
+        lines = _wrap(d, text, f, width)
+        if len(lines) * size * 1.1 <= max_h:
+            return f, lines, size
+        size -= 4
+    f = ImageFont.truetype(str(FONTS / fontfile), size)
+    return f, _wrap(d, text, f, width), size
+
+
+def ig_article(paper, a, dest):
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return False
+    W, H = 1080, 1350
+    im = Image.new("RGB", (W, H), paper["bg"]); d = ImageDraw.Draw(im)
+    lab = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 40)
+    small = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 34)
+    d.rectangle([0, 0, W, 18], fill=paper["accent"])
+    d.text((80, 90), paper["name"].upper(), font=lab, fill=paper["accent"])
+    d.text((80, 150), (a.get("section") or "").upper(), font=small, fill=paper["fg"])
+    f, lines, size = _fit(d, a["headline"], paper["font"], W - 160, 620, 96)
+    y = 260
+    for ln in lines:
+        d.text((80, y), ln, font=f, fill=paper["fg"]); y += int(size * 1.1)
+    y += 40
+    body = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 36)
+    for ln in _wrap(d, a.get("dek", ""), body, W - 160)[:6]:
+        d.text((80, y), ln, font=body, fill=paper["fg"]); y += 50
+    d.rectangle([0, H - 130, W, H], fill=paper["accent"])
+    tag = "FROM THE PUBLISHER" if a.get("sponsored") else "FULL STORY: LINK IN BIO"
+    d.text((80, H - 95), tag, font=lab, fill=paper["bg"])
+    d.text((W - 80 - d.textlength("HVP", font=lab), H - 95), "HVP", font=lab, fill=paper["bg"])
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im.save(dest, "JPEG", quality=90)
+    return True
+
+
+def ig_cover(day, items, dest):
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1080, 1350
+    im = Image.new("RGB", (W, H), "#16181d"); d = ImageDraw.Draw(im)
+    big = ImageFont.truetype(str(FONTS / "BarlowCondensed-ExtraBold.ttf"), 120)
+    lab = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 40)
+    d.text((80, 90), "HAPPY VALLEY PRESS", font=lab, fill="#ffd23f")
+    d.text((80, 150), "THIS MORNING", font=big, fill="#ffffff")
+    d.text((80, 285), dt.date.fromisoformat(day).strftime("%A, %B %-d").upper(), font=lab, fill="#c8ccd4")
+    y = 380
+    hf = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 34)
+    for p, a in items[:5]:
+        d.rectangle([80, y, 96, y + 150], fill=p["accent"])
+        d.text((120, y), p["name"].upper(), font=ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 28), fill="#ffd23f")
+        yy = y + 38
+        for ln in _wrap(d, a["headline"], hf, W - 220)[:3]:
+            d.text((120, yy), ln, font=hf, fill="#ffffff"); yy += 40
+        y += 180
+    d.text((80, H - 100), "SWIPE FOR TODAY'S STORIES  >>", font=lab, fill="#ffd23f")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im.save(dest, "JPEG", quality=90)
+
+
 # ---------- page assembly ----------
 def head_block(title, desc, canonical, image, kind="website", article=None, paper=None, feed=None):
     t = [f'<link rel="canonical" href="{e(canonical)}">',
@@ -241,12 +319,30 @@ def main():
             title = ("From the publisher: " if is_sponsored(a) else "") + a["headline"]
             head = head_block(f'{title} | {p["name"]}', a.get("dek", ""), url(f'{p["slug"]}/{a["id"]}/'), img, "article", a, p, feed)
             ad.mkdir(exist_ok=True)
+            ig_article(p, a, ad / "ig.jpg")
             (ad / "index.html").write_text(render(p, template, f'{title} | {p["name"]}', head, static_article(a, p), a["id"], ids))
             sm.append((url(f'{p["slug"]}/{a["id"]}/'), a.get("updated", a["date"])[:10]))
             everything.append((p, a))
         (d / "feed.xml").write_text(rss([(p, a) for a in arts[:30]], p["name"], url(p["slug"] + "/"), p["description"], feed))
 
     everything.sort(key=lambda x: x[1]["date"], reverse=True)
+    # Instagram daily package: cover + one slide per paper (newest article of that day)
+    days = sorted({a["date"] for _, a in everything}, reverse=True)[:3]
+    ig_index = {}
+    for day in days:
+        seen, items = set(), []
+        for p, a in everything:
+            if a["date"] == day and p["slug"] not in seen and not a.get("no_social"):
+                seen.add(p["slug"]); items.append((p, a))
+        items.sort(key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
+        if items:
+            ig_cover(day, items, OUT / "ig" / f"{day}.jpg")
+            ig_index[day] = {"cover": url(f"ig/{day}.jpg"),
+                             "items": [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
+                                        "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
+                                        "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')} for p, a in items]}
+    (OUT / "ig").mkdir(exist_ok=True)
+    (OUT / "ig" / "index.json").write_text(json.dumps(ig_index, indent=1))
     # hub
     cards = "".join(
         f'<a class="p" href="{e(url(p["slug"] + "/"))}" style="background:{p["bg"]};color:{p["fg"]}"><span>{e(p["beat"])}</span>'

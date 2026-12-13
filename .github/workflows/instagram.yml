@@ -1,0 +1,32 @@
+name: Post daily Instagram carousel
+on:
+  schedule:
+    - cron: "35 12 * * *"   # 7:35 a.m. ET (EST); 8:35 during daylight time
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Date to post (YYYY-MM-DD), default today ET"
+        required: false
+      dry_run:
+        description: "1 = only print"
+        required: false
+        default: "0"
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wait for today's site build
+        run: sleep 60
+      - name: Publish
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_DAY: ${{ github.event.inputs.day }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || (secrets.IG_TOKEN == '' && '1' || '0') }}
+        run: python build/instagram.py
