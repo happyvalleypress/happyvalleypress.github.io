@@ -343,6 +343,22 @@ def main():
                                         "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')} for p, a in items]}
     (OUT / "ig").mkdir(exist_ok=True)
     (OUT / "ig" / "index.json").write_text(json.dumps(ig_index, indent=1))
+    sys.path.insert(0, str(ROOT / "build"))
+    from instagram import caption as ig_caption
+    blocks = []
+    for day, pkg in ig_index.items():
+        imgs = [pkg["cover"]] + [it["image"] for it in pkg["items"]]
+        cap = ig_caption(day, pkg["items"])
+        blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
+                      f'<div class="imgs">' + "".join(f'<a href="{e(u)}" download><img src="{e(u)}" alt="slide {i+1}"></a>' for i, u in enumerate(imgs)) + '</div>'
+                      f'<textarea id="c-{e(day)}" rows="14">{e(cap)}</textarea>'
+                      f'<button onclick="navigator.clipboard.writeText(document.getElementById(\'c-{e(day)}\').value).then(()=>this.textContent=\'Copied!\')">Copy caption</button></section>')
+    (OUT / "ig" / "index.html").write_text(
+        '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+        '<meta name="robots" content="noindex, nofollow"><title>HVP Instagram kit</title><style>body{font:16px system-ui,sans-serif;margin:0 auto;max-width:720px;padding:16px;background:#111;color:#eee}'
+        '.imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.imgs img{width:100%;border-radius:6px}textarea{width:100%;margin:12px 0;font:14px system-ui;padding:8px}'
+        'button{font:600 18px system-ui;padding:14px;width:100%;border:0;border-radius:8px;background:#ffd23f}section{border-bottom:1px solid #333;padding-bottom:24px;margin-bottom:24px}</style></head><body>'
+        '<h1>Instagram kit</h1>' + "".join(blocks) + '</body></html>')
     # hub
     cards = "".join(
         f'<a class="p" href="{e(url(p["slug"] + "/"))}" style="background:{p["bg"]};color:{p["fg"]}"><span>{e(p["beat"])}</span>'
@@ -371,7 +387,7 @@ def main():
         for p, a in everything if pub_time(a) >= cutoff)
     (OUT / "news-sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                                          'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + news + "</urlset>")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {url('sitemap.xml')}\nSitemap: {url('news-sitemap.xml')}\n")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /ig/\n\nSitemap: {url('sitemap.xml')}\nSitemap: {url('news-sitemap.xml')}\n")
     (OUT / ".nojekyll").write_text("")
     for f in ROOT.glob("google*.html"):
         shutil.copy(f, OUT / f.name)
