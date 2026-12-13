@@ -348,7 +348,7 @@ def main():
     blocks = []
     for day, pkg in ig_index.items():
         imgs = [pkg["cover"]] + [it["image"] for it in pkg["items"]]
-        cap = ig_caption(day, pkg["items"])
+        cap = ig_caption(day, pkg["items"], tag=False)
         blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
                       f'<div class="imgs">' + "".join(f'<a href="{e(u)}" download><img src="{e(u)}" alt="slide {i+1}"></a>' for i, u in enumerate(imgs)) + '</div>'
                       f'<textarea id="c-{e(day)}" rows="14">{e(cap)}</textarea>'

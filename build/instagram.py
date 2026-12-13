@@ -34,7 +34,7 @@ def get_json(u):
         return json.load(r)
 
 
-def caption(day, items):
+def caption(day, items, tag=True):
     d = dt.date.fromisoformat(day)
     lines = [f"This morning in Happy Valley · {d:%A, %B %-d}", ""]
     icons = {"happy-valley-ledger": "🏈", "old-main-record": "🏛️", "nittany-notebook": "📓",
@@ -45,7 +45,7 @@ def caption(day, items):
     lines += ["", "Full stories free at the link in bio: happyvalleypress.github.io",
               "Independent. Not affiliated with Penn State University.", "",
               "#PennState #StateCollege #WeAre #PSU #HappyValley #NittanyLions",
-              f"hvp-{day}"]
+              ] + ([f"hvp-{day}"] if tag else [])
     return "\n".join(lines)[:2150]
 
 
