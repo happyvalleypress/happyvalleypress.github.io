@@ -21,6 +21,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
+      - name: Restore photo cache
+        uses: actions/cache@v4
+        with:
+          path: build/.cache
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
       - run: python build/build.py
       - uses: actions/upload-pages-artifact@v3
         with:

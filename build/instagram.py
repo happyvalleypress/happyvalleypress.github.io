@@ -40,8 +40,11 @@ def caption(day, items, tag=True):
     icons = {"happy-valley-ledger": "🏈", "old-main-record": "🏛️", "nittany-notebook": "📓",
              "allen-street-social": "🍔", "lab-and-ladder": "🔬"}
     for it in items:
-        tag = " [From the publisher]" if it.get("sponsored") else ""
-        lines.append(f"{icons.get(it['slug'], '•')} {it['headline']}{tag}")
+        flag = " [From the publisher]" if it.get("sponsored") else ""
+        lines.append(f"{icons.get(it['slug'], '•')} {it['headline']}{flag}")
+    credits = [f"{it['paper']}: {it['photo_credit']}" for it in items if it.get("photo_credit")]
+    if credits:
+        lines += ["", "📷 Photos (cropped): " + "; ".join(credits)]
     lines += ["", "Full stories free at the link in bio: happyvalleypress.github.io",
               "Independent. Not affiliated with Penn State University.", "",
               "#PennState #StateCollege #WeAre #PSU #HappyValley #NittanyLions",

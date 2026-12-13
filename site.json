@@ -14,7 +14,40 @@
       "bg": "#0b2148",
       "fg": "#ffffff",
       "accent": "#5fb0ff",
-      "font": "BarlowCondensed-ExtraBold.ttf"
+      "font": "BarlowCondensed-ExtraBold.ttf",
+      "photo_files": [
+        "File:Beaver Stadium Penn State PA1.jpg"
+      ],
+      "photo_defaults": [
+        "Beaver Stadium",
+        "Penn State Nittany Lions football",
+        "Bryce Jordan Center"
+      ],
+      "photo_sections": {
+        "Football": [
+          "Penn State Nittany Lions football",
+          "Beaver Stadium"
+        ],
+        "Volleyball": [
+          "Penn State women's volleyball",
+          "Rec Hall Penn State"
+        ],
+        "Wrestling": [
+          "Penn State wrestling",
+          "Rec Hall Wrestling"
+        ],
+        "Men's Basketball": [
+          "Bryce Jordan Center",
+          "Penn State Nittany Lions men's basketball"
+        ],
+        "Women's Basketball": [
+          "Penn State Lady Lions basketball",
+          "Bryce Jordan Center"
+        ],
+        "Hockey": [
+          "Pegula Ice Arena"
+        ]
+      }
     },
     {
       "slug": "old-main-record",
@@ -25,7 +58,23 @@
       "bg": "#5c1426",
       "fg": "#fbf4ee",
       "accent": "#e2a93b",
-      "font": "LibreCaslonDisplay-Regular.ttf"
+      "font": "LibreCaslonDisplay-Regular.ttf",
+      "photo_files": [
+        "File:Penn state old main summer.jpg"
+      ],
+      "photo_defaults": [
+        "Old Main Pennsylvania State University",
+        "Penn State University Park campus"
+      ],
+      "photo_sections": {
+        "Commonwealth Campuses": [
+          "Penn State campus building"
+        ],
+        "State College": [
+          "Downtown State College PA",
+          "State College borough building"
+        ]
+      }
     },
     {
       "slug": "nittany-notebook",
@@ -36,7 +85,25 @@
       "bg": "#ffd23f",
       "fg": "#1d1a24",
       "accent": "#e8432e",
-      "font": "Fraunces-VF.ttf"
+      "font": "Fraunces-VF.ttf",
+      "photo_files": [
+        "File:HUB Robeson Center, west side entrance.jpg"
+      ],
+      "photo_defaults": [
+        "HUB Robeson Center",
+        "Pattee Library",
+        "Penn State University Park campus"
+      ],
+      "photo_sections": {
+        "THON": [
+          "THON Penn State",
+          "Bryce Jordan Center"
+        ],
+        "Housing & Dining": [
+          "Penn State residence hall",
+          "East Halls Penn State"
+        ]
+      }
     },
     {
       "slug": "allen-street-social",
@@ -47,7 +114,20 @@
       "bg": "#2a1240",
       "fg": "#ffffff",
       "accent": "#ffd25a",
-      "font": "DMSerifDisplay-Regular.ttf"
+      "font": "DMSerifDisplay-Regular.ttf",
+      "photo_files": [
+        "File:Downtown State College PA.jpg"
+      ],
+      "photo_defaults": [
+        "Downtown State College PA",
+        "College Avenue and Allen Street"
+      ],
+      "photo_sections": {
+        "Game Day": [
+          "Beaver Stadium tailgate",
+          "Beaver Stadium"
+        ]
+      }
     },
     {
       "slug": "lab-and-ladder",
@@ -58,7 +138,15 @@
       "bg": "#0c3b3e",
       "fg": "#ffffff",
       "accent": "#ff6b2c",
-      "font": "InstrumentSerif-Regular.ttf"
+      "font": "InstrumentSerif-Regular.ttf",
+      "photo_files": [
+        "File:Penn State University Millennium Science Complex 10.jpg"
+      ],
+      "photo_defaults": [
+        "Millennium Science Complex",
+        "Penn State University laboratory"
+      ],
+      "photo_sections": {}
     }
   ],
   "newsletter_action": "https://api.follow.it/subscription-form/QUUzbTdEeGduY1BqcHdaM2FkaVkwOHlCdUNBQU5LL0JZVEZuSHN0Y2xjbXJxbk0rL0QrcG5KaGpWZjVCQUtKci9nL0hZN2dJdW9CR2pLM2xub2duakhXTHRSNVRXSHQxUERlOEkySXlEY3pXZ2twMlgvcjdHSjlpNXBpMWxud2N8UEV1SG04QnFyWXVtSWRkREpOWHI1UTR3K0JFY3hNRk5BaHhRcmxCbXpwUT0=/8"

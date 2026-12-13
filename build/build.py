@@ -5,7 +5,7 @@ Input:  papers/<slug>/{index.html, articles.json}, site.json
 Output: _site/  (hub page, one folder per paper, one page per article,
         RSS feeds, sitemap.xml, news-sitemap.xml, robots.txt, share images)
 """
-import html, json, re, sys, shutil, datetime as dt
+import html, json, os, re, sys, shutil, datetime as dt
 from pathlib import Path
 from email.utils import format_datetime
 from zoneinfo import ZoneInfo
@@ -15,9 +15,12 @@ OUT = ROOT / "_site"
 FONTS = ROOT / "build" / "fonts"
 ET = ZoneInfo("America/New_York")
 SITE = json.loads((ROOT / "site.json").read_text())
-BASE = SITE["base_url"].rstrip("/")          # e.g. https://happyvalleypress.github.io
+BASE = os.environ.get("SITE_BASE_URL", SITE["base_url"]).rstrip("/")          # e.g. https://happyvalleypress.github.io
 PATH = SITE.get("base_path", "").rstrip("/")  # e.g. "" or "/repo-name"
 NET = SITE["network_name"]
+sys.path.insert(0, str(ROOT / "build"))
+import brands, photos as photolib
+PINS = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 
@@ -38,119 +41,45 @@ def is_sponsored(a):
     return bool(a.get("sponsored"))
 
 
-# ---------- share images ----------
-def og_image(paper, title, kicker, dest):
+# ---------- photos ----------
+def load_photo(path):
     try:
-        from PIL import Image, ImageDraw, ImageFont
-    except ImportError:
-        return False
-    W, H = 1200, 630
-    im = Image.new("RGB", (W, H), paper["bg"])
-    d = ImageDraw.Draw(im)
-    label = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 34)
-    d.rectangle([0, 0, W, 14], fill=paper["accent"])
-    d.text((70, 60), paper["name"].upper(), font=label, fill=paper["accent"])
-    if kicker:
-        d.text((70, H - 90), kicker, font=label, fill=paper["fg"])
-    size = 84
-    while size > 40:
-        f = ImageFont.truetype(str(FONTS / paper["font"]), size)
-        lines, line = [], ""
-        for w in title.split():
-            t = (line + " " + w).strip()
-            if d.textlength(t, font=f) <= W - 140:
-                line = t
-            else:
-                lines.append(line); line = w
-        lines.append(line)
-        if len(lines) * size * 1.08 <= H - 260:
-            break
-        size -= 4
-    y = 140
-    for ln in lines:
-        d.text((70, y), ln, font=f, fill=paper["fg"])
-        y += int(size * 1.08)
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    im.save(dest, "PNG", optimize=True)
-    return True
+        from PIL import Image
+        return Image.open(path).convert("RGB") if path and Path(path).exists() else None
+    except Exception:
+        return None
 
 
-# ---------- Instagram images (JPEG, 1080x1350) ----------
-def _wrap(d, text, font, width):
-    lines, line = [], ""
-    for w in text.split():
-        t = (line + " " + w).strip()
-        if d.textlength(t, font=font) <= width:
-            line = t
-        else:
-            lines.append(line); line = w
-    lines.append(line)
-    return lines
-
-
-def _fit(d, text, fontfile, width, max_h, start, minsize=36):
-    from PIL import ImageFont
-    size = start
-    while size > minsize:
-        f = ImageFont.truetype(str(FONTS / fontfile), size)
-        lines = _wrap(d, text, f, width)
-        if len(lines) * size * 1.1 <= max_h:
-            return f, lines, size
-        size -= 4
-    f = ImageFont.truetype(str(FONTS / fontfile), size)
-    return f, _wrap(d, text, f, width), size
-
-
-def ig_article(paper, a, dest):
+def attach_photo(p, a, dest_dir, used):
+    """Finds an openly licensed photo for an article, saves photo.jpg + card.jpg next to it and
+    returns (local path, public metadata) or (None, None)."""
     try:
-        from PIL import Image, ImageDraw, ImageFont
-    except ImportError:
-        return False
-    W, H = 1080, 1350
-    im = Image.new("RGB", (W, H), paper["bg"]); d = ImageDraw.Draw(im)
-    lab = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 40)
-    small = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 34)
-    d.rectangle([0, 0, W, 18], fill=paper["accent"])
-    d.text((80, 90), paper["name"].upper(), font=lab, fill=paper["accent"])
-    d.text((80, 150), (a.get("section") or "").upper(), font=small, fill=paper["fg"])
-    f, lines, size = _fit(d, a["headline"], paper["font"], W - 160, 620, 96)
-    y = 260
-    for ln in lines:
-        d.text((80, y), ln, font=f, fill=paper["fg"]); y += int(size * 1.1)
-    y += 40
-    body = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 36)
-    for ln in _wrap(d, a.get("dek", ""), body, W - 160)[:6]:
-        d.text((80, y), ln, font=body, fill=paper["fg"]); y += 50
-    d.rectangle([0, H - 130, W, H], fill=paper["accent"])
-    tag = "FROM THE PUBLISHER" if a.get("sponsored") else "FULL STORY: LINK IN BIO"
-    d.text((80, H - 95), tag, font=lab, fill=paper["bg"])
-    d.text((W - 80 - d.textlength("HVP", font=lab), H - 95), "HVP", font=lab, fill=paper["bg"])
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    im.save(dest, "JPEG", quality=90)
-    return True
+        info = photolib.resolve(a, p, PINS, used)
+    except Exception as err:
+        print(f"photo lookup failed for {a.get('id')}: {err}")
+        info = None
+    if not info:
+        return None, None
+    dest = dest_dir / "photo.jpg"
+    if not photolib.download(info, dest):
+        return None, None
+    used.add(info["file"])
+    from PIL import Image
+    im = Image.open(dest)
+    card = im.copy(); card.thumbnail((720, 720)); card.save(dest_dir / "card.jpg", "JPEG", quality=80, progressive=True)
+    meta = {"src": f'{a["id"]}/photo.jpg', "card": f'{a["id"]}/card.jpg', "w": im.width, "h": im.height,
+            "alt": info.get("alt") or info.get("description") or a.get("headline", ""),
+            "caption": info.get("caption") or "",
+            "author": info["author"], "license": info["license"], "license_url": info.get("license_url", ""),
+            "page": info["page"], "file": info["file"], "source": "Wikimedia Commons"}
+    return dest, meta
 
 
-def ig_cover(day, items, dest):
-    from PIL import Image, ImageDraw, ImageFont
-    W, H = 1080, 1350
-    im = Image.new("RGB", (W, H), "#16181d"); d = ImageDraw.Draw(im)
-    big = ImageFont.truetype(str(FONTS / "BarlowCondensed-ExtraBold.ttf"), 120)
-    lab = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 40)
-    d.text((80, 90), "HAPPY VALLEY PRESS", font=lab, fill="#ffd23f")
-    d.text((80, 150), "THIS MORNING", font=big, fill="#ffffff")
-    d.text((80, 285), dt.date.fromisoformat(day).strftime("%A, %B %-d").upper(), font=lab, fill="#c8ccd4")
-    y = 380
-    hf = ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 34)
-    for p, a in items[:5]:
-        d.rectangle([80, y, 96, y + 150], fill=p["accent"])
-        d.text((120, y), p["name"].upper(), font=ImageFont.truetype(str(FONTS / "Barlow-SemiBold.ttf"), 28), fill="#ffd23f")
-        yy = y + 38
-        for ln in _wrap(d, a["headline"], hf, W - 220)[:3]:
-            d.text((120, yy), ln, font=hf, fill="#ffffff"); yy += 40
-        y += 180
-    d.text((80, H - 100), "SWIPE FOR TODAY'S STORIES  >>", font=lab, fill="#ffd23f")
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    im.save(dest, "JPEG", quality=90)
+def credit_html(ph):
+    lic = (f'<a href="{e(ph["license_url"])}" rel="license noopener" target="_blank">{e(ph["license"])}</a>'
+           if ph.get("license_url") else e(ph["license"]))
+    return (f'Photo: {e(ph["author"])} / <a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph.get("source", "Wikimedia Commons"))}</a>'
+            f', {lic}')
 
 
 # ---------- page assembly ----------
@@ -183,7 +112,7 @@ def head_block(title, desc, canonical, image, kind="website", article=None, pape
               "articleSection": a.get("section"),
               "author": [{"@type": "Person", "name": a.get("byline", "")}],
               "publisher": {"@type": "Organization", "name": paper["name"],
-                            "logo": {"@type": "ImageObject", "url": url(f'{paper["slug"]}/og.png')}}}
+                            "logo": {"@type": "ImageObject", "url": url(f'{paper["slug"]}/og.jpg')}}}
         t.append('<script type="application/ld+json">' + json.dumps(ld).replace("</", "<\\/") + "</script>")
     elif paper:
         ld = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": paper["name"],
@@ -200,6 +129,10 @@ def static_article(a, paper):
         out.append('<p><strong>From the publisher (sponsored)</strong></p>')
     out += [f'<h1>{e(a["headline"])}</h1>', f'<p class="dek">{e(a.get("dek"))}</p>',
             f'<p class="meta">By {e(a.get("byline"))} · {pub_time(a):%B %-d, %Y}</p>']
+    if a.get("photo"):
+        ph = a["photo"]
+        out.append(f'<figure><img src="{e(ph["src"])}" alt="{e(ph["alt"])}" width="{ph["w"]}" height="{ph["h"]}" style="max-width:100%;height:auto">'
+                   f'<figcaption>{e(ph.get("caption"))} {credit_html(ph)}</figcaption></figure>')
     for p in a.get("body", []):
         out.append(f"<h2>{e(p[3:])}</h2>" if p.startswith("## ") else f"<p>{e(p)}</p>")
     if a.get("sources"):
@@ -219,14 +152,13 @@ def signup(dark=False):
     act = SITE.get("newsletter_action")
     if not act:
         return ""
-    c = "inherit"
-    return (f'<form action="{e(act)}" method="post" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:6px 0 10px">'
-            f'<label for="nl-email" style="font:600 15px system-ui,sans-serif;color:{c}">Get the morning stories by email, free:</label>'
-            '<input id="nl-email" type="email" name="email" required placeholder="you@psu.edu" style="font:15px system-ui,sans-serif;padding:9px 12px;border:1px solid #999;border-radius:4px;min-width:220px">'
-            '<button type="submit" style="font:600 15px system-ui,sans-serif;padding:9px 16px;border:0;border-radius:4px;background:#16181d;color:#fff;cursor:pointer">Subscribe</button></form>')
+    return (f'<form class="nl" action="{e(act)}" method="post" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:6px 0 10px;font:inherit">'
+            '<label for="nl-email" style="font:inherit;font-weight:600">Get the morning stories by email, free:</label>'
+            '<input id="nl-email" type="email" name="email" required placeholder="you@psu.edu" style="font:inherit;padding:9px 12px;border:1px solid currentColor;border-radius:2px;min-width:220px;background:transparent;color:inherit">'
+            '<button type="submit" style="font:inherit;font-weight:700;padding:9px 18px;border:1px solid currentColor;border-radius:2px;background:currentColor;color:inherit;cursor:pointer"><span style="filter:invert(1)">Subscribe</span></button></form>')
 
 
-PUBLISHER_NOTE = ('<div style="text-align:center;font:500 13px/1.5 system-ui,sans-serif;padding:12px 16px;'
+PUBLISHER_NOTE = ('<div class="pubnote" style="text-align:center;font-size:14px;line-height:1.5;padding:14px 16px;'
                   'background:#00000010">{signup}Part of <a href="{hub}">{net}</a>, an independent publisher. '
                   '<a href="{hub}about/">About the publisher</a> · <a href="{feed}">RSS</a></div>')
 
@@ -258,6 +190,9 @@ def rss(items, title, link, desc, self_url):
     for paper, a in items:
         u = url(f'{paper["slug"]}/{a["id"]}/')
         body = "".join(f"<p>{e(p)}</p>" for p in plain(a))
+        if a.get("photo"):
+            ph = a["photo"]
+            body = (f'<figure><img src="{e(url(paper["slug"] + "/" + ph["src"]))}" alt="{e(ph["alt"])}"><figcaption>{credit_html(ph)}</figcaption></figure>' + body)
         t = ("[From the publisher] " if is_sponsored(a) else "") + a["headline"]
         it.append(f"<item><title>{e(t)}</title><link>{e(u)}</link><guid isPermaLink=\"true\">{e(u)}</guid>"
                   f"<pubDate>{format_datetime(pub_time(a))}</pubDate><category>{e(a.get('section'))}</category>"
@@ -270,26 +205,171 @@ def rss(items, title, link, desc, self_url):
             + "".join(it) + "</channel></rss>")
 
 
-HUB_CSS = """*{box-sizing:border-box}body{margin:0;font:17px/1.6 Georgia,serif;color:#16181d;background:#fbfaf7}
-a{color:inherit}.w{max-width:1100px;margin:0 auto;padding:0 20px}header{background:#16181d;color:#fff;padding:36px 0 30px}
-h1{font:800 clamp(36px,6vw,64px)/1 system-ui,sans-serif;margin:0 0 8px;letter-spacing:-1px}header p{margin:0;color:#c8ccd4;max-width:60ch}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px;padding:34px 0}
-.p{border-radius:8px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:250px}
-.p b{font:800 30px/1.05 system-ui,sans-serif}.p span{font:600 14px system-ui,sans-serif;opacity:.85}
-.p em{font-style:normal;font:600 15px/1.35 system-ui,sans-serif;margin-top:auto;border-top:1px solid currentColor;padding-top:10px}
-section.t{padding:0 0 40px}section.t h2{font:800 26px system-ui,sans-serif;border-top:2px solid #16181d;padding-top:10px}
-.l a{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid #ddd}.l small{display:block;color:#666;font:600 13px system-ui,sans-serif}
-.l b{font:700 20px/1.25 system-ui,sans-serif}footer{background:#16181d;color:#c8ccd4;font:500 14px system-ui,sans-serif;padding:22px 0}
-footer a{color:#fff;margin-right:14px}.page{max-width:720px;padding:34px 20px 50px}"""
+HUB_FONTS = ("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700"
+             "&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Barlow+Condensed:wght@600;800"
+             "&family=Libre+Caslon+Display&family=Libre+Caslon+Text:wght@400;700&family=Public+Sans:wght@600;700"
+             "&family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,500&family=Figtree:wght@700;800"
+             "&family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@600&family=Instrument+Serif:ital@0;1"
+             "&family=IBM+Plex+Mono:wght@500&display=swap")
+
+HUB_CSS = """
+:root{--paper:#f3efe6;--ink:#141414;--mute:#5d574e;--rule:#141414}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.55 Newsreader,Georgia,serif}
+a{color:inherit}
+img{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.strap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:600 12px/1 'Public Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:14px 0;border-bottom:1px solid var(--rule)}
+.mast{text-align:center;padding:26px 0 18px}
+.mast a{text-decoration:none}
+.mast h1{font:700 clamp(46px,9vw,118px)/.95 'Bodoni Moda',serif;font-optical-sizing:auto;letter-spacing:-.02em;margin:0}
+.mast p{font:italic 400 clamp(17px,2.2vw,22px)/1.3 'Bodoni Moda',serif;margin:22px 0 0;color:#2b2722}
+.dbl{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);height:7px}
+.stand{display:flex;justify-content:center;gap:clamp(14px,3vw,36px);flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--rule)}
+.stand a{text-decoration:none;font-size:19px;line-height:1.1}
+.stand a:hover{text-decoration:underline}
+.n-ledger{font:800 21px 'Barlow Condensed',sans-serif!important;text-transform:uppercase;color:#0b2148}
+.n-record{font:400 22px 'Libre Caslon Display',serif!important;color:#5c1426}
+.n-notebook{font:italic 500 21px Fraunces,serif!important;color:#1d1a24}
+.n-social{font:italic 400 22px 'DM Serif Display',serif!important;color:#2a1240}
+.n-lab{font:500 15px 'IBM Plex Mono',monospace!important;letter-spacing:.06em;text-transform:uppercase;color:#0c3b3e}
+h2.k{font:600 12px 'Public Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:34px 0 14px;display:flex;align-items:center;gap:14px}
+h2.k:after{content:"";flex:1;border-top:1px solid var(--rule)}
+.fronts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.fp{text-decoration:none;display:flex;flex-direction:column;overflow:hidden;position:relative;min-height:100%}
+.fp:nth-child(1),.fp:nth-child(2){grid-column:span 3}
+.fp:nth-child(n+3){grid-column:span 2}
+.fp .ph{position:relative;overflow:hidden}
+.fp .ph img{width:100%;height:100%;object-fit:cover}
+.fp .sc{align-self:flex-start}
+.fp .cr{font:500 10.5px/1.3 'Public Sans',sans-serif;opacity:.75;margin-top:4px}
+.fp:hover h3{text-decoration:underline;text-decoration-thickness:2px}
+/* Ledger: stadium energy */
+.fp.ledger{background:#0b2148;color:#fff}
+.fp.ledger .ph{aspect-ratio:16/9;clip-path:polygon(0 0,100% 0,100% 86%,0 100%)}
+.fp.ledger .mn{position:absolute;left:16px;top:16px;background:#0b2148;font:800 20px/1 'Barlow Condensed',sans-serif;padding:7px 10px;text-transform:uppercase;z-index:2}
+.fp.ledger .mn b{color:#5fb0ff}
+.fp.ledger .tx{padding:4px 22px 22px}
+.fp.ledger .sc{display:inline-block;background:#5fb0ff;color:#0b2148;font:800 17px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:6px 18px 6px 10px;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.fp.ledger h3{font:800 clamp(28px,3.2vw,40px)/.98 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 10px}
+.fp.ledger p{font:500 17px/1.5 'Public Sans',sans-serif;color:#c9d6ee;margin:0}
+/* Record: broadsheet */
+.fp.record{background:#fbf8f1;border:1px solid #1c1a1b;padding:18px;color:#1c1a1b}
+.fp.record .mn{font:400 30px/1 'Libre Caslon Display',serif;text-align:center;border-bottom:3px double #1c1a1b;padding-bottom:10px}
+.fp.record .dl{display:flex;justify-content:space-between;font:600 10.5px 'Public Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid #1c1a1b;padding:6px 0;margin-bottom:14px}
+.fp.record .sc{font:700 12px 'Public Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5c1426}
+.fp.record h3{font:700 clamp(25px,2.6vw,33px)/1.12 'Libre Caslon Text',serif;margin:6px 0 12px}
+.fp.record .ph{aspect-ratio:3/2;border:1px solid #1c1a1b}
+.fp.record .ph img{filter:saturate(.8) sepia(.08)}
+.fp.record .cr{font:italic 400 12px 'Libre Caslon Text',serif}
+.fp.record p{font:400 16px/1.5 'Libre Caslon Text',serif;margin:10px 0 0;columns:2 14em;column-gap:22px}
+/* Notebook: campus notebook */
+.fp.notebook{background:#ffd23f repeating-linear-gradient(transparent 0 31px,#f0bf2a 31px 33px);color:#1d1a24;padding:18px 20px 22px 34px;border-left:0;box-shadow:inset 22px 0 0 -20px #f08a6e}
+.fp.notebook .mn{font:800 24px/1 Fraunces,serif}.fp.notebook .mn i{font-weight:500}
+.fp.notebook .ph{background:#fffdf7;padding:10px 10px 30px;transform:rotate(-2.2deg);margin:16px 6px 6px;box-shadow:0 6px 14px #5a3c0033;aspect-ratio:auto}
+.fp.notebook .ph img{aspect-ratio:4/3}
+.fp.notebook .ph:before,.fp.notebook .ph:after{content:"";position:absolute;width:86px;height:24px;background:#fffff0a8;top:-10px;z-index:2}
+.fp.notebook .ph:before{left:18px;transform:rotate(-14deg)}.fp.notebook .ph:after{right:18px;transform:rotate(11deg)}
+.fp.notebook .cr{position:absolute;bottom:7px;left:12px;right:12px;font:italic 500 11px/1.2 Fraunces,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp.notebook .sc{display:inline-block;background:#e8432e;color:#fff;font:800 12px/1 Figtree,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:7px 11px;border-radius:99px;transform:rotate(-3deg);margin-top:8px}
+.fp.notebook h3{font:800 clamp(24px,2.4vw,30px)/1.08 Fraunces,serif;margin:10px 0 0}
+/* Social: magazine cover */
+.fp.social{background:#2a1240;color:#fff;min-height:520px;justify-content:space-between}
+.fp.social .ph{position:absolute;inset:0}
+.fp.social .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(#2a1240d0,#2a124000 30%,#2a124000 40%,#2a1240f2 78%)}
+.fp.social .mn{position:relative;text-align:center;font:400 40px/1 'DM Serif Display',serif;padding:18px 10px 0}
+.fp.social .mn i{color:#ffd25a}
+.fp.social .tx{position:relative;padding:0 22px 22px}
+.fp.social .sc{display:inline-block;background:#e8432e;font:600 11px/1 'Work Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:7px 11px;border-radius:99px}
+.fp.social h3{font:italic 400 clamp(26px,2.5vw,32px)/1.05 'DM Serif Display',serif;margin:10px 0 0}
+.fp.social .cr{position:relative;padding:0 22px 10px;text-align:right}
+/* Lab: journal figure */
+.fp.lab{background:#f3f1ea;background-image:linear-gradient(#e3e0d6 1px,transparent 1px),linear-gradient(90deg,#e3e0d6 1px,transparent 1px);background-size:24px 24px;color:#0f1a1b;padding:18px;border-top:3px solid #0c3b3e}
+.fp.lab .mn{font:400 30px/1 'Instrument Serif',serif;color:#0c3b3e;border-bottom:1px solid #0c3b3e;padding-bottom:10px}
+.fp.lab .mn i{color:#ff6b2c}
+.fp.lab .ph{aspect-ratio:3/2;background:#0c3b3e;margin-top:14px}
+.fp.lab .ph img{filter:grayscale(1) contrast(1.15) brightness(1.08);mix-blend-mode:screen;opacity:.92}
+.fp.lab .ph b{position:absolute;left:0;bottom:0;background:#ff6b2c;font:500 11px 'IBM Plex Mono',monospace;padding:5px 9px}
+.fp.lab .sc{font:500 12px 'IBM Plex Mono',monospace;color:#c4501d;text-transform:uppercase;margin-top:14px;display:block}
+.fp.lab h3{font:400 clamp(27px,2.5vw,34px)/1.02 'Instrument Serif',serif;margin:6px 0 0}
+.fp.lab .cr{font:500 10px 'IBM Plex Mono',monospace}
+/* latest */
+.latest{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:0 34px}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;text-decoration:none;padding:14px 0;border-bottom:1px solid #14141433}
+.row img{width:96px;height:72px;object-fit:cover}
+.row small{display:block;font:600 11px 'Public Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.row:hover b{text-decoration:underline}
+.row.ledger b{font:800 22px/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase}.row.ledger small{color:#123066}
+.row.record b{font:700 19px/1.2 'Libre Caslon Text',serif}.row.record small{color:#5c1426}
+.row.notebook b{font:800 19px/1.15 Fraunces,serif}.row.notebook small{color:#c2321f}
+.row.social b{font:italic 400 21px/1.1 'DM Serif Display',serif}.row.social small{color:#6b2a8a}
+.row.lab b{font:400 23px/1.05 'Instrument Serif',serif}.row.lab small{color:#0c3b3e;font-family:'IBM Plex Mono',monospace;letter-spacing:.04em}
+.mail{background:var(--ink);color:var(--paper);margin-top:44px;padding:36px 0;text-align:center}
+.mail h2{font:italic 500 clamp(28px,4vw,42px)/1.1 'Bodoni Moda',serif;margin:0 0 6px}
+.mail p{margin:0 0 12px;color:#d8d2c6}
+.papers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:22px;padding:8px 0 40px}
+.papers a{text-decoration:none;border-top:2px solid var(--ink);padding-top:10px;display:block}
+.papers span{display:block;font-size:15px;line-height:1.45;color:var(--mute);margin-top:6px}
+footer{border-top:3px double var(--rule);font:500 13px 'Public Sans',sans-serif;padding:18px 0 30px}
+footer a{margin-right:16px}
+.page{max-width:760px;padding:34px 20px 50px}
+.page h1,.page h2{font-family:'Bodoni Moda',serif}
+@media(max-width:900px){.fp:nth-child(n){grid-column:span 6}}
+@media(min-width:901px) and (max-width:1100px){.fp:nth-child(n+3){grid-column:span 3}.fp:nth-child(5){grid-column:span 6}}
+"""
+
+CLS = {"happy-valley-ledger": "ledger", "old-main-record": "record", "nittany-notebook": "notebook",
+       "allen-street-social": "social", "lab-and-ladder": "lab"}
+NAV_LABEL = {"happy-valley-ledger": "The Happy Valley Ledger", "old-main-record": "The Old Main Record",
+             "nittany-notebook": "The Nittany Notebook", "allen-street-social": "Allen Street Social", "lab-and-ladder": "Lab &amp; Ladder"}
 
 
-def hub_page(title, desc, canonical, body):
-    head = head_block(title, desc, canonical, url("og.png"), feed=url("feed.xml"))
+def hub_page(title, desc, canonical, body, day=None):
+    head = head_block(title, desc, canonical, url("og.jpg"), feed=url("feed.xml"))
+    when = dt.date.fromisoformat(day).strftime("%A, %B %-d, %Y") if day else ""
+    stand = "".join(f'<a class="n-{CLS[p["slug"]]}" href="{e(url(p["slug"] + "/"))}">{NAV_LABEL[p["slug"]]}</a>' for p in SITE["papers"])
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            f"<title>{e(title)}</title>{head}<style>{HUB_CSS}</style></head><body>"
-            f'<header><div class="w"><a href="{e(url())}" style="text-decoration:none"><h1>{e(NET)}</h1></a><p>{e(SITE["network_tagline"])}</p></div></header>'
+            f'<title>{e(title)}</title>{head}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+            f'<link href="{HUB_FONTS}" rel="stylesheet"><style>{HUB_CSS}</style></head><body>'
+            f'<header class="w"><div class="strap"><span>{e(when)}</span><span>State College, Pa.</span><span>Five papers · new every morning at 7</span></div>'
+            f'<div class="mast"><a href="{e(url())}"><h1>{e(NET)}</h1></a><p>Five independent papers about Penn State and State College</p></div>'
+            f'<div class="dbl"></div><nav class="stand" aria-label="Our papers">{stand}</nav></header>'
             f"{body}<footer><div class=\"w\"><a href=\"{e(url())}\">All papers</a><a href=\"{e(url('about/'))}\">About the publisher</a>"
-            f"<a href=\"{e(url('feed.xml'))}\">RSS</a> Independent. Not affiliated with Penn State University.</div></footer></body></html>")
+            f"<a href=\"{e(url('feed.xml'))}\">RSS</a> Independent. Not affiliated with Penn State University. "
+            f"Photos are credited where they appear and used under their Creative Commons or public-domain licenses.</div></footer></body></html>")
+
+
+def front(p, a):
+    """One paper's front page on the newsstand, in that paper's own design."""
+    c = CLS[p["slug"]]
+    href = e(url(f'{p["slug"]}/{a["id"]}/'))
+    ph = a.get("photo")
+    img = (f'<img src="{e(url(p["slug"] + "/" + ph["src"]))}" alt="{e(ph["alt"])}" loading="lazy">' if ph else "")
+    cr = f'<div class="cr">{e(photolib.credit_text(ph, cropped=True))}</div>' if ph else ""
+    sec, h, dek = e(a.get("section")), e(a["headline"]), e(a.get("dek"))
+    spons = '<span class="sc">From the publisher</span> ' if is_sponsored(a) else ""
+    day = pub_time(a)
+    if c == "ledger":
+        return (f'<a class="fp ledger" href="{href}"><div class="ph"><span class="mn">The Happy Valley <b>Ledger</b></span>{img}</div>'
+                f'<div class="tx">{spons}<span class="sc">{sec}</span><h3>{h}</h3><p>{dek}</p>{cr}</div></a>')
+    if c == "record":
+        return (f'<a class="fp record" href="{href}"><div class="mn">The Old Main Record</div>'
+                f'<div class="dl"><span>State College, Pa.</span><span>{day:%B %-d, %Y}</span></div>{spons}<span class="sc">{sec}</span>'
+                f'<h3>{h}</h3><div class="ph">{img}</div>{cr}<p>{dek}</p></a>')
+    if c == "notebook":
+        return (f'<a class="fp notebook" href="{href}"><div class="mn">The Nittany <i>Notebook</i></div>'
+                f'<div class="ph">{img}<div class="cr">{e(photolib.credit_text(ph, True)) if ph else ""}</div></div>'
+                f'{spons}<span class="sc">{sec}</span><h3>{h}</h3></a>')
+    if c == "social":
+        return (f'<a class="fp social" href="{href}"><div class="ph">{img}</div><div class="mn">Allen Street <i>Social</i></div>'
+                f'<div><div class="tx">{spons}<span class="sc">{sec}</span><h3>{h}</h3></div>{cr}</div></a>')
+    return (f'<a class="fp lab" href="{href}"><div class="mn">Lab <i>&amp;</i> Ladder</div><div class="ph">{img}<b>FIG. 1</b></div>'
+            f'{cr}{spons}<span class="sc">§ {sec}</span><h3>{h}</h3></a>')
+
+
+def save_jpeg_variant(src, dest, w):
+    from PIL import Image
+    im = Image.open(src); im.thumbnail((w, w)); im.save(dest, "JPEG", quality=80, progressive=True)
 
 
 def main():
@@ -298,6 +378,7 @@ def main():
     OUT.mkdir()
     everything, sm = [], []
     papers = SITE["papers"]
+    photo_files = {}  # (slug, id) -> local photo path
     for p in papers:
         src = ROOT / "papers" / p["slug"]
         template = (src / "index.html").read_text()
@@ -306,20 +387,31 @@ def main():
         p["articles"] = arts
         d = OUT / p["slug"]
         d.mkdir()
-        shutil.copy(src / "articles.json", d / "articles.json")
-        og_image(p, p["tagline"], "Every morning at 7 a.m. ET", d / "og.png")
+        used = set()
+        for a in arts:
+            path, meta = attach_photo(p, a, d / a["id"], used)
+            if meta:
+                a["photo"] = meta
+                photo_files[(p["slug"], a["id"])] = path
+        (d / "articles.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1))
+        # paper-level share image
+        house_path, house = attach_photo(p, {"id": "_house", "section": None, "headline": p["name"]}, d / "_house", set())
+        brands.og_card(p, {"headline": p["tagline"], "section": p["beat"], "date": arts[0]["date"] if arts else "2026-01-01"},
+                       load_photo(house_path), house, d / "og.jpg", kicker="New every morning at 7 a.m. ET")
         feed = url(p["slug"] + "/feed.xml")
         ids = [a["id"] for a in arts]
-        home_head = head_block(f'{p["name"]}: {p["tagline"]}', p["description"], url(p["slug"] + "/"), url(p["slug"] + "/og.png"), paper=p, feed=feed)
+        home_head = head_block(f'{p["name"]}: {p["tagline"]}', p["description"], url(p["slug"] + "/"), url(p["slug"] + "/og.jpg"), paper=p, feed=feed)
         (d / "index.html").write_text(render(p, template, p["name"], home_head, static_list(arts, p), ids=ids))
         sm.append((url(p["slug"] + "/"), arts[0]["date"] if arts else None))
         for a in arts:
             ad = d / a["id"]
-            img = url(f'{p["slug"]}/{a["id"]}/og.png') if og_image(p, a["headline"], a.get("section", ""), ad / "og.png") else url(p["slug"] + "/og.png")
+            ad.mkdir(exist_ok=True)
+            ph_img = load_photo(photo_files.get((p["slug"], a["id"])))
+            brands.og_card(p, a, ph_img, a.get("photo"), ad / "og.jpg", kicker=a.get("section"))
+            brands.ig_slide(p, a, ph_img, a.get("photo"), ad / "ig.jpg")
+            img = url(f'{p["slug"]}/{a["id"]}/og.jpg')
             title = ("From the publisher: " if is_sponsored(a) else "") + a["headline"]
             head = head_block(f'{title} | {p["name"]}', a.get("dek", ""), url(f'{p["slug"]}/{a["id"]}/'), img, "article", a, p, feed)
-            ad.mkdir(exist_ok=True)
-            ig_article(p, a, ad / "ig.jpg")
             (ad / "index.html").write_text(render(p, template, f'{title} | {p["name"]}', head, static_article(a, p), a["id"], ids))
             sm.append((url(f'{p["slug"]}/{a["id"]}/'), a.get("updated", a["date"])[:10]))
             everything.append((p, a))
@@ -336,14 +428,14 @@ def main():
                 seen.add(p["slug"]); items.append((p, a))
         items.sort(key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
         if items:
-            ig_cover(day, items, OUT / "ig" / f"{day}.jpg")
+            brands.ig_cover(day, items, [load_photo(photo_files.get((p["slug"], a["id"]))) for p, a in items], OUT / "ig" / f"{day}.jpg")
             ig_index[day] = {"cover": url(f"ig/{day}.jpg"),
                              "items": [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
                                         "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
+                                        "photo_credit": (f'{a["photo"]["author"]} ({a["photo"]["license"]}, Wikimedia Commons)' if a.get("photo") else ""),
                                         "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')} for p, a in items]}
     (OUT / "ig").mkdir(exist_ok=True)
     (OUT / "ig" / "index.json").write_text(json.dumps(ig_index, indent=1))
-    sys.path.insert(0, str(ROOT / "build"))
     from instagram import caption as ig_caption
     blocks = []
     for day, pkg in ig_index.items():
@@ -359,21 +451,29 @@ def main():
         '.imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.imgs img{width:100%;border-radius:6px}textarea{width:100%;margin:12px 0;font:14px system-ui;padding:8px}'
         'button{font:600 18px system-ui;padding:14px;width:100%;border:0;border-radius:8px;background:#ffd23f}section{border-bottom:1px solid #333;padding-bottom:24px;margin-bottom:24px}</style></head><body>'
         '<h1>Instagram kit</h1>' + "".join(blocks) + '</body></html>')
-    # hub
-    cards = "".join(
-        f'<a class="p" href="{e(url(p["slug"] + "/"))}" style="background:{p["bg"]};color:{p["fg"]}"><span>{e(p["beat"])}</span>'
-        f'<b>{e(p["name"])}</b><span>{e(p["tagline"])}</span>'
-        + (f'<em>Today: {e(p["articles"][0]["headline"])}</em>' if p["articles"] else "") + "</a>" for p in papers)
-    latest = "".join(f'<a href="{e(url(p["slug"] + "/" + a["id"] + "/"))}"><small>{e(p["name"])} · {e(a["date"])}</small><b>{e(a["headline"])}</b></a>'
-                     for p, a in everything[:20])
-    body = f'<main class="w"><div class="g">{cards}</div><section class="t"><h2>Every morning in your inbox</h2><p>One email a day with the new stories from all five papers. Free; unsubscribe anytime.</p>{signup()}</section><section class="t"><h2>Latest from every paper</h2><div class="l">{latest}</div></section></main>'
-    (OUT / "index.html").write_text(hub_page(f"{NET}: {SITE['network_tagline']}", SITE["network_description"], url(), body))
-    og_image({"name": NET, "bg": "#16181d", "fg": "#ffffff", "accent": "#ffd23f", "font": "BarlowCondensed-ExtraBold.ttf"},
-             SITE["network_tagline"], "Five independent papers · every morning", OUT / "og.png")
+    # hub: today's newsstand + latest from every paper
+    today = everything[0][1]["date"] if everything else None
+    fronts = "".join(front(p, p["articles"][0]) for p in papers if p["articles"])
+    rows = "".join(
+        f'<a class="row {CLS[p["slug"]]}" href="{e(url(p["slug"] + "/" + a["id"] + "/"))}">'
+        + (f'<img src="{e(url(p["slug"] + "/" + a["photo"]["card"]))}" alt="" loading="lazy">' if a.get("photo") else '<span></span>')
+        + f'<span><small>{e(p["name"])} · {pub_time(a):%b %-d}</small><b>{e(a["headline"])}</b></span></a>'
+        for p, a in everything[:24])
+    plist = "".join(f'<a href="{e(url(p["slug"] + "/"))}"><b class="n-{CLS[p["slug"]]}">{NAV_LABEL[p["slug"]]}</b><span>{e(p["description"])}</span></a>' for p in papers)
+    body = (f'<main><div class="w"><h2 class="k">This morning\'s front pages</h2><div class="fronts">{fronts}</div>'
+            f'<h2 class="k">Latest from every paper</h2><div class="latest">{rows}</div></div>'
+            f'<section class="mail"><div class="w"><h2>The morning edition, by email</h2><p>One email a day with the new stories from all five papers. Free; unsubscribe anytime.</p>{signup()}</div></section>'
+            f'<div class="w"><h2 class="k">The papers</h2><div class="papers">{plist}</div></div></main>')
+    (OUT / "index.html").write_text(hub_page(f"{NET}: {SITE['network_tagline']}", SITE["network_description"], url(), body, today))
+    # network share image = today's newsstand cover, letterboxed to 1200x630
+    if today and (OUT / "ig" / f"{today}.jpg").exists():
+        from PIL import Image
+        cov = Image.open(OUT / "ig" / f"{today}.jpg"); bg = Image.new("RGB", (1200, 630), "#f3efe6")
+        cov.thumbnail((1200, 630)); bg.paste(cov, ((1200 - cov.width) // 2, 0)); bg.save(OUT / "og.jpg", "JPEG", quality=86)
     about = (ROOT / "about.html").read_text()
     (OUT / "about").mkdir()
-    (OUT / "about" / "index.html").write_text(hub_page(f"About the publisher | {NET}", "Who publishes these papers, how they are funded, and how sponsored content is labeled.", url("about/"), f'<main class="w page">{about}</main>'))
-    sm.insert(0, (url(), everything[0][1]["date"] if everything else None))
+    (OUT / "about" / "index.html").write_text(hub_page(f"About the publisher | {NET}", "Who publishes these papers, how they are funded, and how sponsored content is labeled.", url("about/"), f'<main class="w page">{about}</main>', today))
+    sm.insert(0, (url(), today))
     sm.insert(1, (url("about/"), None))
     (OUT / "feed.xml").write_text(rss(everything[:50], NET, url(), SITE["network_description"], url("feed.xml")))
     # sitemaps
@@ -391,7 +491,8 @@ def main():
     (OUT / ".nojekyll").write_text("")
     for f in ROOT.glob("google*.html"):
         shutil.copy(f, OUT / f.name)
-    print(f"Built {len(everything)} articles across {len(papers)} papers -> {OUT}")
+    n_ph = sum(1 for _, a in everything if a.get("photo"))
+    print(f"Built {len(everything)} articles ({n_ph} with photos) across {len(papers)} papers -> {OUT}")
 
 
 if __name__ == "__main__":

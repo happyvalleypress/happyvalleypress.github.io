@@ -146,7 +146,7 @@ def key_figure(a):
 def ledger(a, photo, W=1080, H=1350, footer=True):
     navy, blue, white = "#0b2148", "#5fb0ff", "#ffffff"
     im = Image.new("RGB", (W, H), navy)
-    ph_h = int(H * 0.60)
+    ph_h = int(H * 0.52)
     if photo:
         im.paste(cover(photo, W, ph_h + 120, 0.38), (0, 0))
         im = im.convert("RGBA")
@@ -172,7 +172,7 @@ def ledger(a, photo, W=1080, H=1350, footer=True):
     d.text((76, y0 + 6), sec, font=sf, fill=navy)
     # headline
     hf, lines, size = fit(d, a["headline"].upper(), lambda s: F("BarlowCondensed-ExtraBold.ttf", s), W - 112,
-                          5, 112, 58, 0.98, max_h=H - y0 - 120 - (110 if footer else 30))
+                          5, 124, 58, 0.98, max_h=H - (y0 + 84) - (130 if footer else 40))
     y = draw_lines(d, (56, y0 + 84), lines, hf, size, white, 0.98)
     if footer:
         lf = F("Barlow-SemiBold.ttf", 30)
@@ -419,21 +419,14 @@ def ig_slide(paper, a, photo_img, photo_meta, dest):
     im.save(dest, "JPEG", quality=90)
 
 
-def og_card(paper, a, photo_img, photo_meta, dest):
-    """1200x630 share image: the paper's slide treatment, recomposed for link previews."""
-    fn = STYLES.get(paper["slug"], ledger)
-    im, _, _ = fn(a, photo_img, W=1080, H=1350, footer=False)
-    # Use the top 1080x567 band (masthead + photo + start of headline) is not enough for every style,
-    # so build a split layout: photo left, the paper's typographic panel right.
+def og_card(paper, a, photo_img, photo_meta, dest, kicker=None):
+    """1200x630 link-preview image in the paper's own type and colours, with the photo."""
     W, H = 1200, 630
-    out = Image.new("RGB", (W, H), paper["bg"])
-    if photo_img:
-        out.paste(cover(photo_img, 560, H, 0.4), (0, 0))
-    panel = im.resize((round(1080 * H / 1350), H), Image.LANCZOS)
-    out.paste(panel.crop((0, 0, min(panel.width, W - 560), H)), (560, 0))
-    out = credit_on(out, (552, 12), "#ffffff", short_credit(photo_meta), size=14)
+    im = Image.new("RGB", (W, H), "#000000")
+    strip(im, paper, a, photo_img, 0, 0, W, H, ratio=0.46, scale=2.1, kicker=kicker)
+    im = credit_on(im, (W - 8, 12), "#ffffff", short_credit(photo_meta), size=14)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    out.save(dest, "JPEG", quality=86)
+    im.save(dest, "JPEG", quality=86)
     return True
 
 
@@ -450,9 +443,10 @@ def ig_cover(day, items, photos, dest):
     d.text(((W - d.textlength(t, font=mf)) / 2, 34), t, font=mf, fill=ink)
     sub = F("BodoniModa-Italic.ttf", 34, wght=400, opsz=28)
     s = "The morning edition · " + dt.date.fromisoformat(day).strftime("%A, %B %-d")
-    d.text(((W - d.textlength(s, font=sub)) / 2, 146), s, font=sub, fill=ink)
-    d.line([(M, 202), (W - M, 202)], fill=ink, width=3)
-    top, bottom = 224, H - 96
+    d.text(((W - d.textlength(s, font=sub)) / 2, 158), s, font=sub, fill=ink)
+    d.line([(M, 214), (W - M, 214)], fill=ink, width=3)
+    d.line([(M, 221), (W - M, 221)], fill=ink, width=1)
+    top, bottom = 240, H - 96
     n = max(1, len(items))
     gap = 14
     sh = (bottom - top - gap * (n - 1)) // n
@@ -482,20 +476,26 @@ SPEC = {
 }
 
 
-def strip(im, p, a, ph, x, y, w, h):
+def strip(im, p, a, ph, x, y, w, h, ratio=0.36, scale=1.0, kicker=None):
     sp = SPEC.get(p["slug"], SPEC["happy-valley-ledger"])
     d = ImageDraw.Draw(im)
     d.rectangle([x, y, x + w, y + h], fill=sp["bg"])
-    pw = int(w * 0.36)
+    pw = int(w * ratio)
     if ph:
         crop = cover(ph, pw, h, 0.4)
         if p["slug"] == "lab-and-ladder":
             crop = duotone(crop, "#072628", "#e9f1ee")
         im.paste(crop, (x + w - pw, y))
-    tx, tw = x + 24, w - pw - 48
-    nf = F(sp["name"][0], 26, **sp["name"][1])
-    d.text((tx, y + 16), sp["label"], font=nf, fill=sp["acc"])
+    pad = int(24 * scale)
+    tx, tw = x + pad, w - pw - 2 * pad
+    nf = F(sp["name"][0], int(26 * scale), **sp["name"][1])
+    d.text((tx, y + int(16 * scale)), sp["label"], font=nf, fill=sp["acc"])
+    top = y + int(54 * scale)
     text = a["headline"].upper() if sp["upper"] else a["headline"]
-    hf, lines, size = fit(d, text, lambda s: F(sp["head"][0], s, **sp["head"][1]), tw, 3, 40, 24, 1.06,
-                          max_h=h - 70)
-    draw_lines(d, (tx, y + 54), lines, hf, size, sp["fg"], 1.06)
+    room = h - (top - y) - int((70 if kicker else 18) * scale)
+    hf, lines, size = fit(d, text, lambda s: F(sp["head"][0], s, **sp["head"][1]), tw, 5 if scale > 1 else 3,
+                          int(40 * scale), int(22 * scale), 1.06, max_h=room)
+    draw_lines(d, (tx, top), lines, hf, size, sp["fg"], 1.06)
+    if kicker:
+        kf = F("IBMPlexSans.ttf", int(14 * scale), wght=600)
+        d.text((tx, y + h - int(44 * scale)), kicker, font=kf, fill=sp["acc"])

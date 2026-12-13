@@ -38,3 +38,15 @@ Independent digital newspaper covering Penn State sports. Not affiliated with Pe
 
 ## Replicating for another publication
 Copy index.html, change the name, tagline, colours and "What we cover" text; start a fresh articles.json; write a new editorial.md with its own coverage and sources; publish as a new artifact and create its own daily scheduled task.
+
+## Photo (required: `image` field on every article)
+The website shows a real photo on the article, the front page and the Instagram post. The build finds it on Wikimedia Commons and credits it automatically (author, license, link). You only say what to look for:
+- `image`: {"queries": ["most specific", "broader", "broadest"], "alt": "what the photo shows, for screen readers", "caption": "one factual sentence"}
+- Queries are 2–3 Wikimedia Commons search phrases naming a real, photographable place, building, team or object, most specific first. Good examples for this paper: "Beaver Stadium", "Rec Hall Penn State", "Bryce Jordan Center", "Pegula Ice Arena", "Penn State Nittany Lions football", "Penn State wrestling", or the opponent's stadium for away games (e.g. "Nissan Stadium Nashville"). Abstract ideas ("budget cuts", "student stress") find nothing.
+- If you found a specific Commons file that fits, give {"file": "File:Exact file name.jpg", "alt": "...", "caption": "..."} instead of queries.
+- Only Wikimedia Commons. Never take photos from news sites, team or university sites, Google Images or social media: they are copyrighted, and citing the source does not make them usable.
+- The caption must be true about the photo: add "(file photo)" when it is not from the event in the story and "(illustrative)" when it is a generic image. Never say a photo shows something it does not.
+- Do not write credit lines yourself; the site adds them.
+
+## Look
+Visual identity: the Ledger looks like a stadium broadcast: full-bleed action photo, angled navy cut, condensed caps headlines, sky-blue score-bug labels. The design lives in the website build (happyvalleypress/happyvalleypress.github.io); keep headlines specific and sections from the list above so the layouts work.
