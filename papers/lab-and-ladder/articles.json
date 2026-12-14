@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-12-14-clinicians-ai-readiness-survey",
+  "date": "2026-12-14",
+  "section": "Health & Medicine",
+  "headline": "Penn State Health survey finds clinicians willing to use AI but unsure how",
+  "dek": "In a PLOS One survey of 307 clinicians and medical students, 84.3% said they were at least moderately willing to use AI, yet 60.8% reported little or no confidence using it.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Most doctors, advanced practitioners and medical students at Penn State Health say they are open to using artificial intelligence in their work, but a majority do not feel confident doing so, according to a cross-sectional survey published Dec. 4 in PLOS One. The study, led by researchers at the Penn State College of Medicine and Penn State Health, measured what its authors call self-reported AI readiness across a single academic health system in Pennsylvania.",
+   "The headline gap is easy to state. Of 305 respondents who answered the question, 84.3% said they were at least moderately willing to use AI. Of 301 who rated their confidence, 60.8% said they were not at all or only slightly confident using it, and 64.5% reported low confidence discussing it, for example with patients or colleagues.",
+   "## Who answered, and how",
+   "The online survey ran from March 1 to June 30, 2024. Invitations went to 3,563 people, and 307 returned usable responses, a response rate of 8.6%. Physicians made up 166 of the respondents, advanced practitioners 85, medical students 46 and residents or fellows 10.",
+   "To summarize readiness in one number, the authors built an exploratory composite score they call ClAIR, the average of five items rated from 1 to 5: familiarity with AI, willingness to use it, general opinion of it, confidence using it and confidence discussing it. The mean score was 2.77. The authors note that a statistical check suggested the items fall into two groups, so they do not treat ClAIR as a validated single scale.",
+   "## Willing but not ready",
+   "The most telling subgroup is the one caught in the middle. Sixty-three of 300 respondents, or 21%, said they were very or extremely willing to use AI while reporting low confidence using it. A similar group, 72 of 299, was highly willing but lacked confidence discussing AI.",
+   "Familiarity was low across the board. Fifty-nine percent said they were not at all or only slightly familiar with AI, and 56% rated their own AI knowledge as low or very low. Yet 92.2% said it was likely or extremely likely that AI would eventually be required in their work.",
+   "In the authors' regression model, which explained about half of the variation in the readiness score, the strongest predictor was self-assessed AI knowledge. Expecting that AI will be required also raised scores. Physicians and advanced practitioners scored higher than medical students, and women scored lower than men on the composite. Age, prior AI training, AI experience and current AI use were not statistically significant predictors once the other factors were accounted for, although prior training was associated with higher confidence when examined on its own.",
+   "## Limits the authors flag",
+   "The paper is explicit about what it cannot show. It is a snapshot from one health system, built on self-reports, with a low response rate that may have drawn the most interested staff. The survey did not define AI strictly, only 10 residents responded, and the data were collected in 2024, before further shifts in AI tools and federal policy. The authors write that the findings \"characterize self-reported attitudes toward a broad category of AI rather than objective readiness for a specific clinical implementation.\"",
+   "Analysis: For hospitals rolling out AI tools, the practical takeaway is that enthusiasm is not the bottleneck; confidence and knowledge are. The study suggests that training aimed at what clinicians actually know about AI, and how to explain it to patients, may matter more than persuading them to try it. For medical students, who scored lowest on the composite even though they will practice longest alongside these tools, the result reads as a curriculum question as much as a technology one.",
+   "The paper lists 12 authors, most of them affiliated with Penn State units including the College of Medicine, Penn State Health Holy Spirit Medical Center and the School of Engineering Design and Innovation, with co-authors from Johns Hopkins University and the University of Cambridge. It is available under DOI 10.1371/journal.pone.0363481."
+  ],
+  "graphic": {
+   "left": {
+    "name": "84.3%",
+    "note": "at least moderately willing to use AI"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "60.8%",
+    "note": "not at all or slightly confident using it"
+   },
+   "facts": [
+    [
+     "Respondents",
+     "307 of 3,563 invited (8.6%)"
+    ],
+    [
+     "Physicians",
+     "166"
+    ],
+    [
+     "Advanced practitioners",
+     "85"
+    ],
+    [
+     "Medical students",
+     "46"
+    ],
+    [
+     "Survey window",
+     "March 1 to June 30, 2024"
+    ],
+    [
+     "Journal",
+     "PLOS One, Dec. 4, 2026"
+    ]
+   ],
+   "barsTitle": "Share of respondents (%)",
+   "bars": [
+    {
+     "k": "Expect AI will be required",
+     "v": 92.2
+    },
+    {
+     "k": "At least moderately willing",
+     "v": 84.3
+    },
+    {
+     "k": "Low confidence discussing AI",
+     "v": 64.5
+    },
+    {
+     "k": "Low confidence using AI",
+     "v": 60.8
+    },
+    {
+     "k": "Little or no familiarity",
+     "v": 59.0
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Penn State Hershey Medical Center",
+    "Milton S. Hershey Medical Center",
+    "Hershey Pennsylvania hospital"
+   ],
+   "alt": "Exterior of the Penn State Health Milton S. Hershey Medical Center campus",
+   "caption": "Penn State Health Milton S. Hershey Medical Center, the system's academic medical center in Hershey, Pa. (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Dryland soil microbes mostly stay asleep after rain",
+    "text": "A Penn State-led study in The ISME Journal found that six hours after biocrusts were wetted, only a small fraction of their bacteria had resumed making proteins, and older, more developed crusts had more active microbes. First author Raúl Román was a postdoctoral scholar in the Department of Ecosystem Science and Management.",
+    "source": "https://www.meadvilletribune.com/news/when-rain-finally-does-come-to-drylands-only-some-microbes-in-the-soil-awaken/article_b138b31f-1324-439b-9ba4-e5914647eb78.html"
+   },
+   {
+    "title": "AT&T executive and alumnus to lead Penn State's corporate partnerships",
+    "text": "Sam Brewer, a 2009 Penn State accounting graduate who spent nearly 15 years at AT&T, most recently as chief of staff to its chairman and CEO, was named associate vice president and chief corporate partnerships officer, effective March 1, 2027. The role coordinates business ties across research, talent development, commercialization and sponsorship.",
+    "source": "https://www.psu.edu/news/administration/story/brewer-named-penn-state-chief-corporate-partnerships-officer"
+   }
+  ],
+  "sources": [
+   {
+    "name": "PLOS One (via PubMed Central): Self-reported artificial intelligence readiness among healthcare professionals and medical trainees: A cross-sectional survey (Dec. 4, 2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838124"
+   },
+   {
+    "name": "PLOS One: the study, DOI 10.1371/journal.pone.0363481",
+    "url": "https://doi.org/10.1371/journal.pone.0363481"
+   },
+   {
+    "name": "Health Data Management: Penn State study finds a gap between AI willingness and confidence (Dec. 7, 2026)",
+    "url": "https://www.healthdatamanagement.com/articles/penn-state-study-finds-a-gap-between-ai-willingness-and-confidence/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-pollinators-nature-study-crop-yields",
   "date": "2026-12-13",
   "section": "Environment & Agriculture",

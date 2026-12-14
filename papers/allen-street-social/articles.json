@@ -1,5 +1,126 @@
 [
  {
+  "id": "2026-12-14-finals-week-fuel-guide-free-soup-coffee-dining-hours",
+  "date": "2026-12-14",
+  "section": "Guides",
+  "headline": "Finals week fuel guide: free soup tonight, free coffee at Pattee and when campus kitchens close",
+  "dek": "A free scratch-made soup dinner at Abba Java runs 5 to 7 p.m. Monday, Pattee serves free coffee through Tuesday, and Pollock keeps three meals a day as Penn State finals run Dec. 14–18.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Penn State's fall final exams run Monday, Dec. 14, through Friday, Dec. 18, and the cheapest meal of the week comes first: the Student Farm Club is serving a free, made-from-scratch soup dinner from 5 to 7 p.m. tonight at Abba Java Coffeehouse on Locust Lane, according to Penn State Sustainability's event listing. \"All are welcome,\" the listing says.",
+   "After that, the week is about knowing which counters are open, where the free coffee is and how late you can stay put. Here is what we could confirm.",
+   "## Free coffee and snacks in the libraries",
+   "University Libraries' De-Stress Fest sets up in the Leisure Reading Room of Pattee Library from 3 to 8 p.m. Sunday through Tuesday, with free coffee, snacks and crafts, Onward State reported in its finals-week guide. That makes today and Tuesday the last two afternoons to catch it.",
+   "Engineering students have their own station: the Engineering Library in the ECoRE Building is offering coffee, tea, snacks and Lego bricks Monday through Wednesday, per Onward State; hours were not listed. At the Physical and Mathematical Sciences Library in Davey Lab, snacks and drinks are out from 9 a.m. to 6 p.m. Monday through Thursday, alongside button-making and puzzles.",
+   "Supplies at these study breaks are usually limited, so the Social's advice is to go early in the window rather than at the end of it.",
+   "## Dining hall and food court hours this week",
+   "Pollock Dining Commons is keeping a full schedule Monday through Friday: breakfast 7 to 11 a.m., lunch 10:30 a.m. to 2 p.m. and dinner 4:30 to 8 p.m., according to Penn State's LiveOn dining page. On Saturday, Dec. 19, it serves lunch from 10:30 a.m. to 2 p.m. and dinner from 5 to 8 p.m.",
+   "Some food court counters run shorter finals hours. Amici Italian Market in the South Food District is open noon to 8 p.m. Sunday through Thursday and closed Friday and Saturday. In the East Food District, Bowls @ East runs 8 a.m. to 3 p.m. and Aloha Fresh Poke Bowls 11 a.m. to 4 p.m., both Monday through Thursday only, per LiveOn. Blue Burrito in the HUB-Robeson Center lists regular hours of 10 a.m. to 3 p.m. on weekdays; LiveOn did not post a separate finals schedule for it, so check before you go.",
+   "## Where you can stay late",
+   "If your study plan runs past dinner, Boucke, Hammond, Osmond, Thomas and Willard buildings are open 24 hours a day through 11 p.m. Friday, Dec. 18, and the HUB-Robeson Center stays open around the clock as usual, Onward State reported. No reservation is needed.",
+   "Pack your own snacks for the overnight hours: none of the campus dining schedules we checked lists late-night service this week, so the dinner window is the one to plan around.",
+   "## Before you leave for break",
+   "Most campus kitchens shut down once exams end. Aloha Fresh, Amici and Bowls @ East are listed as closed every day from Dec. 20 through Jan. 9, and Pollock is closed Monday through Saturday the week of Dec. 21 apart from a Sunday brunch, then closed through Jan. 3, according to LiveOn, which notes break hours are subject to change. If you still have dining dollars, this is the week to use them.",
+   "Allen Street Social will follow up with a guide to what is open downtown over winter break."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Free",
+    "note": "Soup dinner, 5–7 p.m. Monday"
+   },
+   "mid": "·",
+   "right": {
+    "name": "24/7",
+    "note": "Five buildings + HUB, through Dec. 18"
+   },
+   "facts": [
+    [
+     "Soup dinner",
+     "Mon. 5–7 p.m. · Abba Java, Locust Lane"
+    ],
+    [
+     "De-Stress Fest",
+     "3–8 p.m. through Tue. · Pattee Leisure Reading Room"
+    ],
+    [
+     "Pollock dinner",
+     "4:30–8 p.m. Mon.–Fri."
+    ],
+    [
+     "Finals",
+     "Dec. 14–18"
+    ]
+   ],
+   "barsTitle": "Hours open per day, Monday of finals week",
+   "bars": [
+    {
+     "k": "Pollock (3 meals)",
+     "v": 11
+    },
+    {
+     "k": "Amici Italian Market",
+     "v": 8
+    },
+    {
+     "k": "Bowls @ East",
+     "v": 7
+    },
+    {
+     "k": "Pattee De-Stress Fest",
+     "v": 5
+    },
+    {
+     "k": "Aloha Fresh Poke",
+     "v": 5
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Campus food courts dark Dec. 20 to Jan. 9",
+    "text": "Aloha Fresh Poke Bowls, Amici Italian Market and Bowls @ East are listed as closed throughout winter break, per Penn State's LiveOn dining hours.",
+    "source": "https://liveon.psu.edu/university-park/dining/location-hours"
+   },
+   {
+    "title": "Five buildings open around the clock",
+    "text": "Boucke, Hammond, Osmond, Thomas and Willard stay open 24 hours through 11 p.m. Friday, Dec. 18, Onward State reported.",
+    "source": "https://onwardstate.com/2026/12/07/five-academic-buildings-to-remain-open-24-7-for-finals-week-3/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Sustainability: Finals Week Free Soup Dinner",
+    "url": "https://sustainability.psu.edu/event/finals-week-free-soup-dinner/"
+   },
+   {
+    "name": "Onward State: A Guide To Surviving Finals Week At Penn State (Dec. 10, 2026)",
+    "url": "https://onwardstate.com/2026/12/10/how-to-get-through-finals-week-at-penn-state/"
+   },
+   {
+    "name": "Onward State: Five Academic Buildings To Remain Open 24/7 For Finals Week (Dec. 7, 2026)",
+    "url": "https://onwardstate.com/2026/12/07/five-academic-buildings-to-remain-open-24-7-for-finals-week-3/"
+   },
+   {
+    "name": "Penn State LiveOn: Pollock Commons hours",
+    "url": "https://liveon.psu.edu/university-park/dining/pollock"
+   },
+   {
+    "name": "Penn State LiveOn: University Park locations and hours",
+    "url": "https://liveon.psu.edu/university-park/dining/location-hours"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Pattee Library Penn State",
+    "Penn State University Park campus winter",
+    "Penn State University Park"
+   ],
+   "alt": "Pattee Library on Penn State's University Park campus",
+   "caption": "Pattee Library at University Park, home of the Libraries' De-Stress Fest (file photo)."
+  }
+ },
+ {
   "id": "2026-12-13-sunday-nutcracker-ice-show-darlene-love",
   "date": "2026-12-13",
   "section": "Weekend Guide",

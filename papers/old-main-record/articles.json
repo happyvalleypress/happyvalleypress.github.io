@@ -1,5 +1,129 @@
 [
  {
+  "id": "2026-12-14-borough-county-tax-increases-near-votes",
+  "date": "2026-12-14",
+  "section": "State College",
+  "headline": "State College property owners face borough and county tax increases with both votes days away",
+  "dek": "The borough proposes a 3-mill increase, about 12%, for a vote Dec. 21, while Centre County plans its first tax increase in 17 years, 2.6 mills, for adoption Dec. 22.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Property owners in State College are looking at two separate real estate tax increases for 2027, and both are scheduled for final votes within the next nine days. State College Borough Council plans to vote on its 2027 budget, which includes a proposed 3-mill increase, on Monday, Dec. 21, WPSU reported. Centre County's commissioners are scheduled to adopt their budget, with the county's first tax increase in 17 years, on Tuesday, Dec. 22, according to The Express of Lock Haven.",
+   "Neither increase is final. Both budgets are tentative, and the numbers below are the proposals as published, not the outcome of the votes.",
+   "## The borough: 3 mills and a 15% trash-rate increase",
+   "The borough's 2027 budget presentation, dated Nov. 6, proposes a 3-mill real estate tax increase that would raise $1,821,063. WPSU described the change as a 12% increase in real estate taxes. The same document puts General Fund spending at $46,406,761 against revenue of $43,768,022, and says the General Fund is structurally unbalanced by $2,090,038. Across all funds, the plan spends $72,249,482 and draws $9,891,943 from fund balance. It also proposes a 15% increase in refuse rates.",
+   "For a home with a $300,000 market value and the homestead exclusion, the borough estimates the increase at $72.54 a year, or $6.05 a month. Without the homestead exclusion, the estimate is $147.54 a year. Personnel spending rises 6.2% over the 2026 budget, according to the presentation.",
+   "WPSU reported that the borough attributes the gap in part to not raising taxes during the COVID-19 pandemic and then relying on one-time federal grants. Borough Manager Tom Fountaine said the General Fund is \"largely fixed cost,\" while Council President Evan Myers suggested delaying \"pieces of projects that we don't need to do right now,\" WPSU reported. WJAC noted that nearly half of the property in the borough is tax-exempt because it is owned by Penn State or other nonprofits.",
+   "This is the second year in a row that the borough has wrestled with a large increase. A year ago, staff proposed eight mills for 2026 and council informally agreed to cut that to two mills, StateCollege.com reported at the time.",
+   "## The county: 7.84 mills to 10.44 mills",
+   "Centre County's rate has been 7.84 mills since 2009. The proposed 2.6-mill increase would bring it to 10.44 mills, NorthcentralPA.com reported, which works out to about a 33% increase in the county rate. For a home with a $300,000 market value and a $50,000 assessed value, that is about $130 more a year, or $11 a month, according to the same report.",
+   "Commissioners approved the tentative 2027 budget 2-1 on Dec. 1, The Express reported, with chair Mark Higgins and vice chair Amber Concepcion voting yes and Steven Dershem voting no. The Express put the tentative budget at $128.7 million, including $122.5 million for operations and $6.2 million in capital reserves; an earlier NorthcentralPA.com report described a $127.1 million budget. Five county employees were let go, The Express reported.",
+   "Higgins pointed to \"federal cuts, state grants not keeping pace with inflation and the end of American rescue plan funding,\" as quoted by The Express. Concepcion listed the mandated roles the county must staff, such as \"corrections officers, 911 dispatchers, child protective services, probation officers.\" Dershem said, \"I don't think we understood the gravity of the deficiencies that we had in a timely manner.\"",
+   "Residents and township officials have pushed back. \"Before asking taxpayers to pay more, we deserve clear answers,\" Halfmoon Township's Michelle Schellberg said at the Dec. 1 meeting, The Express reported.",
+   "## What happens next",
+   "Borough council meets Dec. 21 to adopt its budget, and the commissioners meet Dec. 22. Higgins said the county budget \"must be approved by the last Tuesday of December.\" Either body can still change the rate before the final vote, as borough council did last year. Residents who want to comment can attend either meeting; agendas are posted on the borough and county websites. School district taxes are set separately, on the State College Area School District's own calendar, and are not part of these votes."
+  ],
+  "graphic": {
+   "left": {
+    "name": "3 mills",
+    "note": "Proposed State College borough increase"
+   },
+   "mid": "and",
+   "right": {
+    "name": "2.6 mills",
+    "note": "Proposed Centre County increase"
+   },
+   "facts": [
+    [
+     "Borough vote",
+     "Dec. 21"
+    ],
+    [
+     "County vote",
+     "Dec. 22"
+    ],
+    [
+     "Borough refuse rates",
+     "+15%"
+    ],
+    [
+     "County rate",
+     "7.84 to 10.44 mills"
+    ],
+    [
+     "Last county increase",
+     "2009"
+    ]
+   ],
+   "barsTitle": "Added tax per year on a $300,000 home (dollars, official and reported estimates)",
+   "bars": [
+    {
+     "k": "Borough, with homestead",
+     "v": 72.54
+    },
+    {
+     "k": "Borough, no homestead",
+     "v": 147.54
+    },
+    {
+     "k": "County (about)",
+     "v": 130
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "State College Municipal Building",
+    "Downtown State College Pennsylvania",
+    "State College Pennsylvania"
+   ],
+   "alt": "Downtown State College, Pennsylvania",
+   "caption": "Downtown State College (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Fall commencement at University Park is Sunday, Dec. 20",
+    "text": "Penn State moved its fall 2026 University Park ceremonies to Sunday, Dec. 20, to avoid a conflict with an on-campus College Football Playoff game; there will be three ceremonies, and they will be streamed online.",
+    "source": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"
+   },
+   {
+    "title": "Park Avenue speed limit drops to 25 mph",
+    "text": "State College Borough Council approved lowering the Park Avenue speed limit from 35 to 25 mph, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-08/state-college-borough-considering-12-property-tax-increase-to-offset-budget-shortfall"
+   }
+  ],
+  "sources": [
+   {
+    "name": "WPSU, \"State College borough considering 12% property tax increase to offset budget shortfall,\" Dec. 8, 2026",
+    "url": "https://radio.wpsu.org/2026-12-08/state-college-borough-considering-12-property-tax-increase-to-offset-budget-shortfall"
+   },
+   {
+    "name": "State College Borough, \"2027 Budget Presentation Transmittal & Executive Summary,\" Nov. 6, 2026",
+    "url": "https://content.civicplus.com/api/assets/pa-statecollege/31996b82-2481-4782-82d6-4db153b52210/20261106-transmittal-overview-detail-on-receipts-debt-service.pdf?sq=b81cd166-392a-7b1f-8738-a7dc123ad2be&scope=all"
+   },
+   {
+    "name": "WJAC, \"State College Borough proposes $72M budget; eyes real estate tax & trash rate hikes,\" Nov. 9, 2026",
+    "url": "https://wjactv.com/news/local/state-college-borough-proposes-72m-budget-eyes-real-estate-tax-trash-rate-hikes"
+   },
+   {
+    "name": "StateCollege.com, \"State College Moves Toward Reducing Proposed Tax Increase,\" Dec. 6, 2025",
+    "url": "https://www.statecollege.com/articles/local-news/state-college-moves-toward-reducing-proposed-tax-increase/"
+   },
+   {
+    "name": "The Express (Lock Haven), \"Centre County commissioners approve tentative budget with 2.6-mill tax increase,\" Dec. 3, 2026",
+    "url": "https://www.lockhaven.com/news/local-news/2026/12/centre-county-commissioners-approve-tentative-budget-with-2-6-mill-tax-increase/"
+   },
+   {
+    "name": "NorthcentralPA.com, \"Centre County budget would raise tax rate to 10.44 mills,\" Dec. 5, 2026",
+    "url": "https://www.northcentralpa.com/news/local/centre-county-proposes-10-44-mill-tax-rate-first-increase-in-17-years/article_0d3b7f90-2528-4ce4-8b55-abd79eddc192.html"
+   },
+   {
+    "name": "Penn State News, \"Fall 2026 commencement at University Park to take place Sunday, Dec. 20,\" Feb. 2, 2026",
+    "url": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-trustees-sell-three-closing-campuses-for-1",
   "date": "2026-12-13",
   "section": "Commonwealth Campuses",

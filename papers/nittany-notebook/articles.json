@@ -1,5 +1,138 @@
 [
  {
+  "id": "2026-12-14-winter-break-housing-checklist-spring-dates",
+  "date": "2026-12-14",
+  "section": "Housing & Dining",
+  "headline": "Leaving for winter break: the housing checklist to finish before Sunday at 4 p.m.",
+  "dek": "University Park residence halls close at 4 p.m. Sunday, Dec. 20, and reopen at 8 a.m. Saturday, Jan. 9, two days before spring classes begin on Jan. 11.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Penn State Housing has posted its winter-break closedown instructions for University Park, and the clock is short: residence halls close at 4 p.m. ET on Sunday, Dec. 20, according to the notice published Dec. 11 on LiveOn. Late stays past 4 p.m. are not allowed, and students without a Break Access/Holiday Housing contract must be out of their buildings by then.",
+   "With finals running Monday through Friday this week, most of the packing will happen between exams. Here is what the housing office asks you to do, and the dates that matter when you come back.",
+   "## Before you lock the door",
+   "If you are keeping the same room for spring, your belongings can stay over the break. The notice asks you to leave the room in a specific state:",
+   "Take out all trash and anything perishable. Keep items off the floor unless they are in plastic bins. Turn off the lights and unplug your electronics, but leave the refrigerator plugged in. Lock both your door and your window before you go.",
+   "Pick up any mail and packages waiting at your Commons Desk. Anything that arrives during the break will be held for pickup in January, according to the notice.",
+   "## Pack the things you cannot replace",
+   "The housing office lists the essentials to bring home: laptop, chargers, medications, glasses or contacts, wallet and travel documents. Because early arrivals are not allowed in January, anything you leave behind will stay out of reach until the halls reopen.",
+   "## Do not check out in eLiving",
+   "This is the step most likely to cause trouble later. If you are returning to the same room, the notice says not to check out in eLiving, because doing so affects your building and door access in January. Instead, use eLiving to schedule your departure time in advance.",
+   "The rules are different if you are changing rooms for spring or not returning to Penn State. In that case you must move out completely and check out by the end of the fall semester; the LiveOn page links to a separate Moving Out guide.",
+   "## Getting your things to the car",
+   "Moving carts can be signed out at your Commons Desk; they became available Friday, Dec. 11. Cars may park in a nearby student lot for up to 30 minutes with hazard lights on, according to the notice. If you need longer than that, use a parking deck.",
+   "If you cannot leave by the 4 p.m. deadline, the notice says you must arrange your own housing until you are able to depart.",
+   "## The dates for coming back",
+   "University Housing reopens at 8 a.m. ET on Saturday, Jan. 9, and there is no building access before then, the notice says. Spring 2027 classes begin on Monday, Jan. 11, according to the Registrar's 2026-27 academic calendar.",
+   "The first week of spring moves quickly. The regular drop deadline for full-semester courses is 11:59 p.m. ET on Saturday, Jan. 16, and the regular add deadline is 11:59 p.m. ET on Sunday, Jan. 17. There are no classes on Monday, Jan. 18, for Martin Luther King Jr. Day. Further out, spring break runs March 7 to 13, and spring final exams are May 3 to 7.",
+   "If you plan to adjust your schedule, it is worth looking at LionPATH over break rather than waiting for the first week, since the add and drop windows close less than a week after classes start.",
+   "## If you need a university office over break",
+   "Penn State's 2026 holiday schedule lists the University as closed on Dec. 24 and 25, Dec. 28 through 31, and Jan. 1, 2027. If you have a billing, financial aid or records question that needs an answer before spring, try to reach the office this week or next."
+  ],
+  "graphic": {
+   "title": "Winter break, by the numbers",
+   "items": [
+    {
+     "big": "4 p.m. Dec. 20",
+     "label": "Halls close"
+    },
+    {
+     "big": "8 a.m. Jan. 9",
+     "label": "Halls reopen"
+    }
+   ],
+   "facts": [
+    [
+     "Spring classes begin",
+     "Mon., Jan. 11"
+    ],
+    [
+     "Regular drop deadline",
+     "11:59 p.m. Sat., Jan. 16"
+    ],
+    [
+     "Regular add deadline",
+     "11:59 p.m. Sun., Jan. 17"
+    ],
+    [
+     "No classes (MLK Day)",
+     "Mon., Jan. 18"
+    ],
+    [
+     "Short-term parking at halls",
+     "Up to 30 minutes"
+    ]
+   ],
+   "barsTitle": "Days until...",
+   "bars": [
+    {
+     "k": "Halls close (Dec. 20)",
+     "v": 6
+    },
+    {
+     "k": "Halls reopen (Jan. 9)",
+     "v": 26
+    },
+    {
+     "k": "Spring classes (Jan. 11)",
+     "v": 28
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "East Halls Penn State",
+    "Pollock Halls Penn State",
+    "Penn State University Park residence hall"
+   ],
+   "alt": "A Penn State residence hall building at University Park",
+   "caption": "A residence hall at University Park (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Out of the Cold shelter welcomes student volunteers",
+    "text": "The State College shelter at 318 S. Atherton St. runs a day shelter from 8 a.m. to 8 p.m. and worked with 300 volunteers last year, the Daily Collegian reported. When temperatures drop below 25 degrees, a Code Blue lets everyone on its waitlist stay overnight.",
+    "source": "https://www.psucollegian.com/news/shelter-is-a-basic-human-right-as-winter-sets-in-out-of-the-cold-opens/article_639ca948-2a4d-4dcd-91b2-79a3a40ff9d9.html"
+   },
+   {
+    "title": "Solstice celebration at Shaver's Creek Dec. 19",
+    "text": "Shaver's Creek Environmental Center in Petersburg hosts a Solstice Celebration with hikes and activities from 2 to 5 p.m. Saturday, Dec. 19, according to Penn State News.",
+    "source": "https://www.psu.edu/news/campus-life/story/things-do-penn-state-dec-10-31"
+   },
+   {
+    "title": "Free nature sketching class Tuesday",
+    "text": "The Palmer Museum of Art holds a free Nature Sketching class for adults from 10 to 11:30 a.m. Tuesday, Dec. 15, at University Park.",
+    "source": "https://www.psu.edu/news/campus-life/story/things-do-penn-state-dec-10-31"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Housing (LiveOn): 2026 Winter Break, University Housing Closedown (Dec. 11, 2026)",
+    "url": "https://liveon.psu.edu/university-park/news/2026-winter-break-university-housing-closedown-0"
+   },
+   {
+    "name": "Penn State Housing: 2026 fall semester, University Housing closedown",
+    "url": "https://liveon.psu.edu/university-park/event/2026fallclosing"
+   },
+   {
+    "name": "Penn State Registrar: 2026-27 academic calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "Penn State News: Penn State HR announces 2026 holiday schedule",
+    "url": "https://www.psu.edu/news/human-resources/story/penn-state-hr-announces-2026-holiday-schedule"
+   },
+   {
+    "name": "The Daily Collegian: Out of the Cold shelter as winter sets in (Dec. 10, 2026)",
+    "url": "https://www.psucollegian.com/news/shelter-is-a-basic-human-right-as-winter-sets-in-out-of-the-cold-opens/article_639ca948-2a4d-4dcd-91b2-79a3a40ff9d9.html"
+   },
+   {
+    "name": "Penn State News: Things to Do at Penn State, Dec. 10-31 (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/campus-life/story/things-do-penn-state-dec-10-31"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-finals-week-survival-calendar",
   "date": "2026-12-13",
   "section": "Student Guide",
@@ -29,36 +162,99 @@
   "graphic": {
    "title": "The week at a glance",
    "items": [
-    {"big": "Dec. 14–18", "label": "Final exams"},
-    {"big": "4 p.m. Dec. 20", "label": "Housing closes"}
+    {
+     "big": "Dec. 14–18",
+     "label": "Final exams"
+    },
+    {
+     "big": "4 p.m. Dec. 20",
+     "label": "Housing closes"
+    }
    ],
    "facts": [
-    ["24/7 study buildings", "Boucke, Hammond, Osmond, Thomas, Willard"],
-    ["Open until", "11 p.m. Fri., Dec. 18"],
-    ["Free coffee", "Pattee, 3–8 p.m. Sun.–Tue."],
-    ["Fall commencement", "Sun., Dec. 20"]
+    [
+     "24/7 study buildings",
+     "Boucke, Hammond, Osmond, Thomas, Willard"
+    ],
+    [
+     "Open until",
+     "11 p.m. Fri., Dec. 18"
+    ],
+    [
+     "Free coffee",
+     "Pattee, 3–8 p.m. Sun.–Tue."
+    ],
+    [
+     "Fall commencement",
+     "Sun., Dec. 20"
+    ]
    ],
    "barsTitle": "De-Stress Fest days, by library",
    "bars": [
-    {"k": "Pattee (Sun.–Tue.)", "v": 3},
-    {"k": "Engineering (Mon.–Wed.)", "v": 3},
-    {"k": "Davey Lab (Mon.–Thu.)", "v": 4}
+    {
+     "k": "Pattee (Sun.–Tue.)",
+     "v": 3
+    },
+    {
+     "k": "Engineering (Mon.–Wed.)",
+     "v": 3
+    },
+    {
+     "k": "Davey Lab (Mon.–Thu.)",
+     "v": 4
+    }
    ]
   },
   "briefs": [
-   {"title": "THON 2027 is Feb. 19–21", "text": "The 46-hour dance marathon returns to the Bryce Jordan Center under the theme \"Where Our Imagination Shines.\" THON raised a record $18.8 million in 2026 for Four Diamonds.", "source": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"},
-   {"title": "Three campuses to be sold for $1 each", "text": "Trustees approved selling the Fayette, Mont Alto and New Kensington campuses to local and state entities. All three stay open through the end of the 2027 semester, and nursing students at Fayette and Mont Alto can finish through 2029.", "source": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"},
-   {"title": "Lion Ambassadors applications close Dec. 20", "text": "The Alumni Association's student group, which runs campus tours and the S-Zone at football games, takes applications until 11:59 p.m. Sunday. Applicants need three completed semesters.", "source": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"}
+   {
+    "title": "THON 2027 is Feb. 19–21",
+    "text": "The 46-hour dance marathon returns to the Bryce Jordan Center under the theme \"Where Our Imagination Shines.\" THON raised a record $18.8 million in 2026 for Four Diamonds.",
+    "source": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"
+   },
+   {
+    "title": "Three campuses to be sold for $1 each",
+    "text": "Trustees approved selling the Fayette, Mont Alto and New Kensington campuses to local and state entities. All three stay open through the end of the 2027 semester, and nursing students at Fayette and Mont Alto can finish through 2029.",
+    "source": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"
+   },
+   {
+    "title": "Lion Ambassadors applications close Dec. 20",
+    "text": "The Alumni Association's student group, which runs campus tours and the S-Zone at football games, takes applications until 11:59 p.m. Sunday. Applicants need three completed semesters.",
+    "source": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"
+   }
   ],
   "sources": [
-   {"name": "Onward State: A guide to surviving finals week at Penn State (Dec. 10, 2026)", "url": "https://onwardstate.com/2026/12/10/how-to-get-through-finals-week-at-penn-state/"},
-   {"name": "Onward State: Five academic buildings to remain open 24/7 for finals week (Dec. 7, 2026)", "url": "https://onwardstate.com/2026/12/07/five-academic-buildings-to-remain-open-24-7-for-finals-week-3/"},
-   {"name": "Penn State Housing: 2026 fall semester, University Housing closedown", "url": "https://liveon.psu.edu/university-park/event/2026fallclosing"},
-   {"name": "Penn State News: Fall 2026 commencement at University Park to take place Sunday, Dec. 20", "url": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"},
-   {"name": "Penn State News: THON Weekend 2027 to be held Feb. 19–21", "url": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"},
-   {"name": "Penn State News: 'Where Our Imagination Shines' announced as THON 2027 theme", "url": "https://www.psu.edu/news/campus-life/story/where-our-imagination-shines-announced-thon-2027-theme"},
-   {"name": "Onward State: Board of Trustees approves sale of three Commonwealth campuses (Dec. 11, 2026)", "url": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"},
-   {"name": "Onward State: Applications now open to join the Lion Ambassadors (Dec. 2, 2026)", "url": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"}
+   {
+    "name": "Onward State: A guide to surviving finals week at Penn State (Dec. 10, 2026)",
+    "url": "https://onwardstate.com/2026/12/10/how-to-get-through-finals-week-at-penn-state/"
+   },
+   {
+    "name": "Onward State: Five academic buildings to remain open 24/7 for finals week (Dec. 7, 2026)",
+    "url": "https://onwardstate.com/2026/12/07/five-academic-buildings-to-remain-open-24-7-for-finals-week-3/"
+   },
+   {
+    "name": "Penn State Housing: 2026 fall semester, University Housing closedown",
+    "url": "https://liveon.psu.edu/university-park/event/2026fallclosing"
+   },
+   {
+    "name": "Penn State News: Fall 2026 commencement at University Park to take place Sunday, Dec. 20",
+    "url": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"
+   },
+   {
+    "name": "Penn State News: THON Weekend 2027 to be held Feb. 19–21",
+    "url": "https://www.psu.edu/news/campus-life/story/thon-weekend-2027-be-held-feb-19-21"
+   },
+   {
+    "name": "Penn State News: 'Where Our Imagination Shines' announced as THON 2027 theme",
+    "url": "https://www.psu.edu/news/campus-life/story/where-our-imagination-shines-announced-thon-2027-theme"
+   },
+   {
+    "name": "Onward State: Board of Trustees approves sale of three Commonwealth campuses (Dec. 11, 2026)",
+    "url": "https://onwardstate.com/2026/12/11/penn-state-board-of-trustees-approve-sale-of-three-campuses/"
+   },
+   {
+    "name": "Onward State: Applications now open to join the Lion Ambassadors (Dec. 2, 2026)",
+    "url": "https://onwardstate.com/2026/12/02/applications-now-open-to-join-the-lion-ambassadors-2/"
+   }
   ]
  }
 ]
