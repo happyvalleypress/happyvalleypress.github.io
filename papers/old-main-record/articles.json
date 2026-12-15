@@ -1,5 +1,134 @@
 [
  {
+  "id": "2026-12-15-fall-commencement-4663-diplomas",
+  "date": "2026-12-15",
+  "section": "Campus Life",
+  "headline": "Penn State expects about 4,663 fall graduates as ceremonies run Dec. 17 through 20",
+  "dek": "University Park holds three ceremonies Sunday at the Bryce Jordan Center with free parking and a livestream, while six other locations hold their own ceremonies from Friday to Sunday.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Penn State's fall 2026 commencement runs from Thursday, Dec. 17, through Sunday, Dec. 20, with ceremonies at University Park, Penn State Altoona, Behrend, Berks, Harrisburg and York, plus Penn College, according to a university announcement published Monday, Dec. 14. The university said it expects to award \"approximately 4,663 diplomas to students University-wide.\"",
+   "For most families the main day is Sunday, when University Park holds three degree ceremonies at the Bryce Jordan Center. Parking is free, and every in-person University Park ceremony will be livestreamed, the university said.",
+   "## Three ceremonies Sunday at the Bryce Jordan Center",
+   "The J. Jeffrey and Ann Marie Fox Graduate School ceremony for master's and doctoral graduates starts at 9:30 a.m. A 1 p.m. baccalaureate and associate degree ceremony covers the College of Agricultural Sciences, Smeal College of Business, College of Earth and Mineral Sciences, College of Engineering and College of Information Sciences and Technology. A 4:30 p.m. ceremony covers the College of Arts and Architecture, Bellisario College of Communications, College of Education, College of Health and Human Development, College of the Liberal Arts, Nese College of Nursing and Eberly College of Science.",
+   "Two recognition events come first: the Military Honor Cord Ceremony at 5 p.m. Thursday at the Hintz Alumni Center, and the Schreyer Medals Ceremony at 5 p.m. Friday in Heritage Hall at the HUB-Robeson Center.",
+   "The university moved the University Park ceremonies to Sunday back in February, citing a \"potential conflict with a large-scale event\" on campus that weekend: a possible College Football Playoff game. That game will not happen. Penn State finished 7-5 and was selected for the Music City Bowl against Kentucky in Nashville, Onward State reported on Dec. 6. The ceremonies remain on Sunday as scheduled.",
+   "## Getting there",
+   "Penn State Transportation Services said parking is free in the designated areas, which University Police and event staff will assign. Jordan East, east of the Bryce Jordan Center, is reached from Porte Road (via Park Avenue or College Avenue) or Dauer Drive (via University Drive). Stadium West, west of Beaver Stadium, is reachable only from Park Avenue.",
+   "Accessible parking, which requires a state-issued placard or plate, is in parts of Jordan East and Stadium West along Curtin Road and in a small section of Orange F below the arena's guest entrance. Curtin Road will be closed to vehicles between University Drive and the Jordan East entrance for most of the ceremonies, and drivers are asked not to drop off or pick up guests outside the accessible areas. Questions go to parking@psu.edu; the livestream is at commencement.psu.edu.",
+   "## Across the commonwealth",
+   "Behrend's ceremony is at 6 p.m. Friday at the Junker Center, with Jana G. Goodrich, CEO of Seaway Manufacturing and a 1995 Behrend MBA graduate, as keynote speaker. York's is Friday from 6 to 8 p.m. at the Pullo Family Performing Arts Center. On Saturday, Altoona holds its ceremony at 11 a.m. in the Adler Athletic Complex arena, with Lt. Col. Amy Fowkes, a 1977 alumna the university describes as the nation's first female ROTC cadet, as speaker. Harrisburg holds two ceremonies at the Giant Center in Hershey, at 10 a.m. and 2 p.m., with keynotes by alumni Christyan Seay and journalist Cate Barron. Penn College's is at 11 a.m. Saturday at the Journey Bank Community Arts Center.",
+   "Berks is listed for 4:30 p.m. at Santander Arena, with alumna Ja'nique G. Jules, a legislative assistant in the U.S. House, as keynote. The announcement labels the date \"Saturday, Dec. 20,\" but Dec. 20 is a Sunday, so Berks families should confirm the day with the campus.",
+   "## The numbers behind the diplomas",
+   "By degree type, the university's estimates are 3,320 baccalaureate, 913 master's, 264 medical, 184 doctoral, 159 associate and 7 law degrees. The figures are estimates as of Dec. 14 and exclude Penn College. Those categories add up to 4,847, more than the 4,663 total in the same announcement; the university did not explain the difference, and the Record reports both figures as published.",
+   "## What to watch",
+   "Sunday's three ceremonies are back to back, so expect heavy traffic around the Bryce Jordan Center and on Park Avenue from mid-morning into the evening. Guests counting on campus buses should plan ahead: CATA runs \"Full Service Lite\" through Dec. 20, the Blue Loop has no service on Dec. 19 and 20, and reduced winter service on all routes begins Dec. 21, according to the university's winter break notice."
+  ],
+  "graphic": {
+   "left": {
+    "name": "4,663",
+    "note": "diplomas expected University-wide"
+   },
+   "mid": "·",
+   "right": {
+    "name": "3",
+    "note": "University Park ceremonies on Sunday"
+   },
+   "facts": [
+    [
+     "Commencement week",
+     "Dec. 17–20"
+    ],
+    [
+     "University Park venue",
+     "Bryce Jordan Center"
+    ],
+    [
+     "University Park times",
+     "9:30 a.m., 1 p.m., 4:30 p.m."
+    ],
+    [
+     "Parking",
+     "Free (Jordan East, Stadium West)"
+    ],
+    [
+     "Livestream",
+     "commencement.psu.edu"
+    ]
+   ],
+   "barsTitle": "Expected degrees by type (university estimates as of Dec. 14, excluding Penn College)",
+   "bars": [
+    {
+     "k": "Baccalaureate",
+     "v": 3320
+    },
+    {
+     "k": "Master's",
+     "v": 913
+    },
+    {
+     "k": "Medical",
+     "v": 264
+    },
+    {
+     "k": "Doctoral",
+     "v": 184
+    },
+    {
+     "k": "Associate",
+     "v": 159
+    },
+    {
+     "k": "Law",
+     "v": 7
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Bryce Jordan Center",
+    "Bryce Jordan Center Penn State",
+    "Old Main Pennsylvania State University"
+   ],
+   "alt": "The Bryce Jordan Center arena at Penn State University Park",
+   "caption": "The Bryce Jordan Center, site of Sunday's University Park ceremonies (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Former Penn State employee charged over $38,000 in card purchases",
+    "text": "Penn State police charged Eric J. Miller, 23, of Harris Township, with felony access device fraud, alleging he spent more than $38,000 in university funds on personal purchases with a university purchasing card between November 2025 and September 2026; a preliminary hearing is set for Dec. 23, StateCollege.com reported.",
+    "source": "https://www.statecollege.com/articles/local-news/police-crime/former-penn-state-employee-spent-38k-in-university-funds-on-personal-purchases-police-say/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News, \"Penn State to celebrate fall 2026 commencement ceremonies Dec. 17-20,\" Dec. 14, 2026",
+    "url": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
+   },
+   {
+    "name": "Penn State News, \"2026 Fall Commencement parking information announced for Dec. 20,\" Dec. 9, 2026",
+    "url": "https://psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
+   },
+   {
+    "name": "Penn State News, \"Fall 2026 commencement at University Park to take place Sunday, Dec. 20,\" Feb. 2, 2026",
+    "url": "https://www.psu.edu/news/campus-life/story/fall-2026-commencement-university-park-take-place-sunday-dec-20"
+   },
+   {
+    "name": "Onward State, \"Penn State Football To Play Kentucky In Music City Bowl,\" Dec. 6, 2026",
+    "url": "https://onwardstate.com/2026/12/06/penn-state-football-to-play-kentucky-in-music-city-bowl/"
+   },
+   {
+    "name": "Penn State News, \"Changes to parking and transit services at University Park during winter break,\" Dec. 10, 2026",
+    "url": "https://psu.edu/news/finance-and-business/story/changes-parking-and-transit-services-university-park-during-winter-break"
+   },
+   {
+    "name": "StateCollege.com, \"Former Penn State Employee Spent $38K in University Funds on Personal Purchases, Police Say,\" Dec. 14, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/police-crime/former-penn-state-employee-spent-38k-in-university-funds-on-personal-purchases-police-say/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-borough-county-tax-increases-near-votes",
   "date": "2026-12-14",
   "section": "State College",
