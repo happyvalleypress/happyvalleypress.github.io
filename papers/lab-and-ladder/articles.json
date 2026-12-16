@@ -1,345 +1,463 @@
 [
-  {
-    "id": "2026-12-15-breazeale-reactor-fuel-return",
-    "date": "2026-12-15",
-    "section": "Engineering & AI",
-    "headline": "Breazeale Reactor returns 62 used fuel elements, first U.S. transfer of its kind in 16 years",
-    "dek": "Returning 62 legacy TRIGA fuel elements to the Department of Energy frees storage room at the 71-year-old reactor, in the first domestic transfer of used TRIGA fuel in 16 years.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "Penn State's Breazeale Reactor has returned 62 legacy fuel elements to the U.S. Department of Energy, the University announced Dec. 11. Penn State described it as the first domestic transfer of used TRIGA fuel in 16 years, a step that clears space for fresh fuel at what the University and the federal government both call the nation's longest continuously operating university research reactor.",
-      "The reactor, run by the Radiation Science and Engineering Center at University Park, first went critical in 1955. It is a TRIGA design, short for Training, Research, Isotopes, General Atomics, which uses a zirconium-hydride fuel that makes the reactor's power self-regulating. Penn State News called the fuel \"inherently safe.\"",
-      "## What moved, and where it goes",
-      "Penn State's announcement gives the count, 62 elements, but not the shipping date, route or method. It lists the partners involved: the Department of Energy, Idaho National Laboratory, the Nuclear Regulatory Commission, NAC International, Secure Transportation Services and \"numerous state and local partners.\"",
-      "Federal records fill in the destination. In April, the Department of Energy's Office of Environmental Management said a used-fuel shipment from a Penn State reactor was expected in 2026 and would be stored at the Idaho National Laboratory Site. Crews from Idaho Cleanup Project contractor Idaho Environmental Coalition built and load-tested four stainless steel canisters to hold TRIGA fuel, according to that announcement.",
-      "Idaho was not an option until recently. In April 2025, the Energy Department and the state of Idaho signed a waiver to the 1995 Idaho Settlement Agreement, which sets cleanup milestones at the laboratory site, allowing used TRIGA fuel to be received and stored there for the first time in decades, the department said.",
-      "## Why it matters for a 71-year-old reactor",
-      "University research reactors keep their fuel for decades, and spent elements take up storage positions that new fuel also needs. Kenan Ünlü, director of the Radiation Science and Engineering Center and professor of nuclear engineering, framed the return in exactly those terms: \"This milestone supports the long-term mission of the Breazeale Reactor by creating capacity for future fuel needs.\" He added: \"The return of these legacy fuel elements represents the successful culmination of years of collaboration.\"",
-      "The return closes a loop that opened three years ago. In September 2023, Penn State received 30 new TRIGA fuel elements, which the Energy Department called the first new TRIGA fuel shipped to the United States since 2012. The sole supplier, TRIGA International, is a joint venture of General Atomics and Framatome, and the department said at the time it had spent nearly $16 million to upgrade the fuel plant in Romans, France, and expected to buy more than 660 new elements for U.S. TRIGA reactors.",
-      "The reactor itself has grown over time. It was built in 1955 at 100 kilowatts and raised to one megawatt in 1965, according to Penn State. Its core sits in a 24-foot-deep pool holding about 71,000 gallons of demineralized water, and it can be pulsed to briefly reach far higher power, the center's website says.",
-      "## The workforce angle",
-      "The Energy Department counts 17 TRIGA reactors in the United States, 12 of them at universities, where they are used mainly for training, research and isotope production. Penn State says its reactor supports work in materials science, forensics, medicine, space technology and environmental science, including past projects on cancer, the identification of historical artifacts and electronics for space missions.",
-      "Jeff Geuther, the center's associate director for operations, put the student stake plainly: \"Most importantly, it helps to ensure that future generations of students and researchers will continue to benefit.\"",
-      "Analysis: The milestone is logistical rather than scientific, but logistics have been the binding constraint for small university reactors. For more than a decade the United States had neither a new TRIGA fuel supply nor a place to send used TRIGA fuel. With both channels now working again at Penn State, the question for students considering nuclear engineering shifts from whether the Breazeale Reactor can keep running to what it will be used for next. Penn State has not said whether more used fuel will follow."
+ {
+  "id": "2026-12-16-selenoprotein-w-gut-inflammation",
+  "date": "2026-12-16",
+  "section": "Health & Medicine",
+  "headline": "Selenium-built protein helps immune cells switch off gut inflammation, Penn State mouse study finds",
+  "dek": "In mice and human immune cells, selenoprotein W let macrophages clear dead cells and turn on COX-1, an enzyme long dismissed as \"housekeeping\"; without it, colitis did not resolve.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A protein the body builds from selenium, a trace mineral in Brazil nuts, seafood and eggs, acts as a switch that helps immune cells end inflammation in the gut, according to Penn State researchers. The study, led by first author Tai-Jung Lee and senior author K. Sandeep Prabhu, was published Dec. 11 in the journal Science Advances under the title \"Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation.\"",
+   "The work is preclinical. It was done in human immune cells and in mice, including a mouse model of colitis, with a supporting look at publicly available tissue data from people with ulcerative colitis. The published summaries do not give sample sizes.",
+   "## Calming is not the same as finishing",
+   "Most anti-inflammatory drugs aim to turn inflammation down. Prabhu's group studies the other half of the process: how the body brings an inflammatory episode to a close and returns tissue to normal. \"Addressing inflammation involves understanding both how to reduce it and how to resolve the inflammatory state,\" said Prabhu, head of the Department of Veterinary and Biomedical Sciences and the John T. and Paige S. Smith professor of immunology and molecular toxicology. \"These are two distinct, complex processes in the body.\"",
+   "The cells at the center of the study are macrophages, the immune system's cleanup crew. During resolution, a macrophage's membrane forms a temporary \"cup\" around a dead cell and swallows it, clearing debris and recycling cellular material. Biologists call this efferocytosis.",
+   "## What the team found",
+   "According to Penn State's announcement, selenoprotein W regulates a protein called Rac1, which helps macrophages build those cups. That step, in turn, switches on COX-1, an enzyme that produces anti-inflammatory molecules. COX-1 is a close relative of the enzyme that ibuprofen blocks, and it \"had largely been written off as an unimportant housekeeping enzyme,\" the release said.",
+   "\"It turns out that without COX-1, you're not going to resolve inflammation,\" Prabhu said.",
+   "The mouse results point the same way. In the colitis model, when macrophages did not express selenoprotein W, gut inflammation remained unresolved, the researchers reported.",
+   "The human data were observational. In publicly available tissue samples from ulcerative colitis patients, lower levels of selenoprotein W and COX-1 were associated with active disease rather than remission. That is a correlation, not proof that the protein drives recovery in people.",
+   "Prabhu's group has seen similar pathways in other settings, including leukemia and infection models, according to the reports on the study. The trigger for inflammation differed across those models, but the mechanism, he said, \"isn't just specific to a certain stimulus,\" adding that \"inflammation is one of the most fundamental organismal phenomena that happens in every disease.\"",
+   "## Why it matters, and what it does not show",
+   "Inflammatory bowel disease, which includes ulcerative colitis, affects up to three million people in the United States, according to the Centers for Disease Control and Prevention. Current treatments largely suppress inflammation. Prabhu sees resolution as a separate target. \"If we can understand these mechanisms, we may have a much better cure for some inflammatory diseases,\" he said. \"We could be more specific and pinpoint the cause rather than just treat the symptom with drugs that may have side effects.\"",
+   "Analysis: The finding does not mean that eating more Brazil nuts or taking selenium supplements will heal colitis, and the researchers do not claim that. The study shows a mechanism in cells and mice; no human trial was involved. Its more interesting implication is conceptual: an enzyme long treated as background machinery turns out to have a job in ending inflammation, which may matter for how future drugs are designed around the COX family. Prabhu has said a therapy targeting the pathway would require more research.",
+   "Next, the team plans to keep investigating the specific signaling mechanisms by which selenoproteins regulate inflammation in macrophages.",
+   "The 14-author paper was funded by the National Institutes of Health's National Institute of Diabetes and Digestive and Kidney Diseases (awards DK077152 and DK119865) and by U.S. Department of Agriculture National Institute of Food and Agriculture Hatch projects (PEN04932 and PEN04948)."
+  ],
+  "graphic": {
+   "left": {
+    "name": "3M",
+    "note": "Americans with inflammatory bowel disease, upper estimate (CDC)"
+   },
+   "mid": "and",
+   "right": {
+    "name": "2",
+    "note": "distinct processes: reducing inflammation and resolving it"
+   },
+   "facts": [
+    [
+     "Journal",
+     "Science Advances"
     ],
-    "graphic": {
-      "left": {
-        "name": "62",
-        "note": "legacy fuel elements returned to the Energy Department"
-      },
-      "mid": "after",
-      "right": {
-        "name": "16 yrs",
-        "note": "since the last domestic transfer of used TRIGA fuel"
-      },
-      "facts": [
-        [
-          "Reactor first critical",
-          "1955"
-        ],
-        [
-          "Power",
-          "1 MW (100 kW until 1965)"
-        ],
-        [
-          "Pool",
-          "24 ft deep, ~71,000 gallons"
-        ],
-        [
-          "New fuel received",
-          "30 elements, Sept. 2023"
-        ],
-        [
-          "Storage canisters built in Idaho",
-          "4"
-        ],
-        [
-          "Announced",
-          "Dec. 11, 2026"
-        ]
-      ],
-      "barsTitle": "TRIGA research reactors (Energy Department count)",
-      "bars": [
-        {
-          "k": "Worldwide",
-          "v": 35
-        },
-        {
-          "k": "United States",
-          "v": 17
-        },
-        {
-          "k": "U.S. universities",
-          "v": 12
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Breazeale Nuclear Reactor",
-        "Penn State Breazeale Reactor",
-        "TRIGA reactor core"
-      ],
-      "alt": "The Breazeale Nuclear Reactor building or reactor pool at Penn State University Park",
-      "caption": "Penn State's Breazeale Reactor at University Park, which first went critical in 1955 (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Summer internship turns into a Navy research job",
-        "text": "Payge Yaple, a senior in materials science and engineering, will join the Naval Surface Warfare Center Carderock Division in Bethesda, Md., as an engineer after graduating in May, following a summer as a naval research scholar there studying metal failure and testing materials, Penn State News reported Dec. 8.",
-        "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/internship-effort-leads-research-job-naval-lab"
-      },
-      {
-        "title": "Shaver's Creek program trains future wildlife professionals",
-        "text": "Students in the Wildlife Career Development Program at Shaver's Creek Environmental Center can stay up to three semesters and complete 10 learning modules on animal care, training and education in their first; staff say alumni have gone on to zoos, wildlife education centers and veterinary school.",
-        "source": "https://www.psu.edu/news/outreach/story/bird-hand-shavers-creek-gives-students-career-building-experiences"
-      }
+    [
+     "Published",
+     "Dec. 11, 2026"
     ],
-    "sources": [
-      {
-        "name": "Penn State News: Fuel management milestone supports future of Penn State's Breazeale Reactor (Dec. 11, 2026)",
-        "url": "https://www.psu.edu/news/research/story/fuel-management-milestone-supports-future-penn-states-breazeale-reactor"
-      },
-      {
-        "name": "U.S. Department of Energy, Office of Environmental Management: Idaho to receive used fuel, supporting nuclear energy and medical research (April 14, 2026)",
-        "url": "https://www.energy.gov/em/articles/idaho-receive-used-fuel-supporting-nuclear-energy-and-medical-research"
-      },
-      {
-        "name": "American Nuclear Society, Nuclear Newswire: Idaho to receive spent TRIGA fuel from Penn State (April 21, 2026)",
-        "url": "https://www.ans.org/news/article-7963/idaho-to-receive-spent-triga-fuel-from-penn-state/"
-      },
-      {
-        "name": "U.S. Department of Energy, Office of Nuclear Energy: Penn State receives world's first new TRIGA fuel shipment in more than a decade (Sept. 28, 2023)",
-        "url": "https://www.energy.gov/ne/articles/penn-state-receives-worlds-first-new-triga-fuel-shipment-more-decade"
-      },
-      {
-        "name": "Penn State Radiation Science and Engineering Center: Penn State Breazeale Reactor",
-        "url": "https://www.rsec.psu.edu/penn_state_breazeale_reactor.aspx"
-      },
-      {
-        "name": "Penn State News: Breazeale Reactor to receive $1.36 million upgrade (Dec. 11, 2013)",
-        "url": "https://www.psu.edu/news/research/story/breazeale-reactor-receive-136-million-upgrade"
-      }
+    [
+     "DOI",
+     "10.1126/sciadv.adw8641"
+    ],
+    [
+     "Study type",
+     "Preclinical: human immune cells and mice"
+    ],
+    [
+     "Key enzyme",
+     "COX-1"
+    ],
+    [
+     "Authors",
+     "14"
     ]
+   ],
+   "barsTitle": "Funding awards behind the study",
+   "bars": [
+    {
+     "k": "NIH (NIDDK)",
+     "v": 2
+    },
+    {
+     "k": "USDA NIFA Hatch",
+     "v": 2
+    }
+   ]
   },
-  {
-    "id": "2026-12-14-clinicians-ai-readiness-survey",
-    "date": "2026-12-14",
-    "section": "Health & Medicine",
-    "headline": "Penn State Health survey finds clinicians willing to use AI but unsure how",
-    "dek": "In a PLOS One survey of 307 clinicians and medical students, 84.3% said they were at least moderately willing to use AI, yet 60.8% reported little or no confidence using it.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "Most doctors, advanced practitioners and medical students at Penn State Health say they are open to using artificial intelligence in their work, but a majority do not feel confident doing so, according to a cross-sectional survey published Dec. 4 in PLOS One. The study, led by researchers at the Penn State College of Medicine and Penn State Health, measured what its authors call self-reported AI readiness across a single academic health system in Pennsylvania.",
-      "The headline gap is easy to state. Of 305 respondents who answered the question, 84.3% said they were at least moderately willing to use AI. Of 301 who rated their confidence, 60.8% said they were not at all or only slightly confident using it, and 64.5% reported low confidence discussing it, for example with patients or colleagues.",
-      "## Who answered, and how",
-      "The online survey ran from March 1 to June 30, 2024. Invitations went to 3,563 people, and 307 returned usable responses, a response rate of 8.6%. Physicians made up 166 of the respondents, advanced practitioners 85, medical students 46 and residents or fellows 10.",
-      "To summarize readiness in one number, the authors built an exploratory composite score they call ClAIR, the average of five items rated from 1 to 5: familiarity with AI, willingness to use it, general opinion of it, confidence using it and confidence discussing it. The mean score was 2.77. The authors note that a statistical check suggested the items fall into two groups, so they do not treat ClAIR as a validated single scale.",
-      "## Willing but not ready",
-      "The most telling subgroup is the one caught in the middle. Sixty-three of 300 respondents, or 21%, said they were very or extremely willing to use AI while reporting low confidence using it. A similar group, 72 of 299, was highly willing but lacked confidence discussing AI.",
-      "Familiarity was low across the board. Fifty-nine percent said they were not at all or only slightly familiar with AI, and 56% rated their own AI knowledge as low or very low. Yet 92.2% said it was likely or extremely likely that AI would eventually be required in their work.",
-      "In the authors' regression model, which explained about half of the variation in the readiness score, the strongest predictor was self-assessed AI knowledge. Expecting that AI will be required also raised scores. Physicians and advanced practitioners scored higher than medical students, and women scored lower than men on the composite. Age, prior AI training, AI experience and current AI use were not statistically significant predictors once the other factors were accounted for, although prior training was associated with higher confidence when examined on its own.",
-      "## Limits the authors flag",
-      "The paper is explicit about what it cannot show. It is a snapshot from one health system, built on self-reports, with a low response rate that may have drawn the most interested staff. The survey did not define AI strictly, only 10 residents responded, and the data were collected in 2024, before further shifts in AI tools and federal policy. The authors write that the findings \"characterize self-reported attitudes toward a broad category of AI rather than objective readiness for a specific clinical implementation.\"",
-      "Analysis: For hospitals rolling out AI tools, the practical takeaway is that enthusiasm is not the bottleneck; confidence and knowledge are. The study suggests that training aimed at what clinicians actually know about AI, and how to explain it to patients, may matter more than persuading them to try it. For medical students, who scored lowest on the composite even though they will practice longest alongside these tools, the result reads as a curriculum question as much as a technology one.",
-      "The paper lists 12 authors, most of them affiliated with Penn State units including the College of Medicine, Penn State Health Holy Spirit Medical Center and the School of Engineering Design and Innovation, with co-authors from Johns Hopkins University and the University of Cambridge. It is available under DOI 10.1371/journal.pone.0363481."
-    ],
-    "graphic": {
-      "left": {
-        "name": "84.3%",
-        "note": "at least moderately willing to use AI"
-      },
-      "mid": "vs.",
-      "right": {
-        "name": "60.8%",
-        "note": "not at all or slightly confident using it"
-      },
-      "facts": [
-        [
-          "Respondents",
-          "307 of 3,563 invited (8.6%)"
-        ],
-        [
-          "Physicians",
-          "166"
-        ],
-        [
-          "Advanced practitioners",
-          "85"
-        ],
-        [
-          "Medical students",
-          "46"
-        ],
-        [
-          "Survey window",
-          "March 1 to June 30, 2024"
-        ],
-        [
-          "Journal",
-          "PLOS One, Dec. 4, 2026"
-        ]
-      ],
-      "barsTitle": "Share of respondents (%)",
-      "bars": [
-        {
-          "k": "Expect AI will be required",
-          "v": 92.2
-        },
-        {
-          "k": "At least moderately willing",
-          "v": 84.3
-        },
-        {
-          "k": "Low confidence discussing AI",
-          "v": 64.5
-        },
-        {
-          "k": "Low confidence using AI",
-          "v": 60.8
-        },
-        {
-          "k": "Little or no familiarity",
-          "v": 59.0
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Penn State Hershey Medical Center",
-        "Milton S. Hershey Medical Center",
-        "Hershey Pennsylvania hospital"
-      ],
-      "alt": "Exterior of the Penn State Health Milton S. Hershey Medical Center campus",
-      "caption": "Penn State Health Milton S. Hershey Medical Center, the system's academic medical center in Hershey, Pa. (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Dryland soil microbes mostly stay asleep after rain",
-        "text": "A Penn State-led study in The ISME Journal found that six hours after biocrusts were wetted, only a small fraction of their bacteria had resumed making proteins, and older, more developed crusts had more active microbes. First author Raúl Román was a postdoctoral scholar in the Department of Ecosystem Science and Management.",
-        "source": "https://www.meadvilletribune.com/news/when-rain-finally-does-come-to-drylands-only-some-microbes-in-the-soil-awaken/article_b138b31f-1324-439b-9ba4-e5914647eb78.html"
-      },
-      {
-        "title": "AT&T executive and alumnus to lead Penn State's corporate partnerships",
-        "text": "Sam Brewer, a 2009 Penn State accounting graduate who spent nearly 15 years at AT&T, most recently as chief of staff to its chairman and CEO, was named associate vice president and chief corporate partnerships officer, effective March 1, 2027. The role coordinates business ties across research, talent development, commercialization and sponsorship.",
-        "source": "https://www.psu.edu/news/administration/story/brewer-named-penn-state-chief-corporate-partnerships-officer"
-      }
-    ],
-    "sources": [
-      {
-        "name": "PLOS One (via PubMed Central): Self-reported artificial intelligence readiness among healthcare professionals and medical trainees: A cross-sectional survey (Dec. 4, 2026)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838124"
-      },
-      {
-        "name": "PLOS One: the study, DOI 10.1371/journal.pone.0363481",
-        "url": "https://doi.org/10.1371/journal.pone.0363481"
-      },
-      {
-        "name": "Health Data Management: Penn State study finds a gap between AI willingness and confidence (Dec. 7, 2026)",
-        "url": "https://www.healthdatamanagement.com/articles/penn-state-study-finds-a-gap-between-ai-willingness-and-confidence/"
-      }
-    ]
+  "image": {
+   "queries": [
+    "macrophage",
+    "macrophage phagocytosis",
+    "Brazil nuts"
+   ],
+   "alt": "Microscope image of a macrophage, the immune cell studied",
+   "caption": "A macrophage, the type of immune cell at the center of the study (illustrative)."
   },
-  {
-    "id": "2026-12-13-pollinators-nature-study-crop-yields",
-    "date": "2026-12-13",
-    "section": "Environment & Agriculture",
-    "headline": "Penn State-led study finds pollinators lift yields for nearly 90% of the world's crops",
-    "dek": "A meta-analysis of 893 studies across 80 countries, published Dec. 9 in Nature, credits animal pollinators with 13.4% of global crop production, far above the previous 5% to 8% estimate.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 5,
-    "body": [
-      "Animals that pollinate crops matter to the world's food supply far more than scientists had estimated, according to a study published Wednesday, Dec. 9, in the journal Nature by a team whose senior author is Penn State entomologist Heather Grab. The analysis found that about 89% of crops produce higher yields when animal pollinators are present, and that pollinators account for 13.4% of global annual crop production.",
-      "That share works out to 1.46 billion metric tons of food a year for the 2012 to 2022 period, Penn State News reported. The previous widely used estimate put the pollinator contribution at 5% to 8% of production.",
-      "## How the estimate was built",
-      "The team screened nearly 29,000 scientific publications and kept 893 studies from 80 countries, covering 436 crops. It measured both yield and quality, the two ways pollination shows up on a farm and in a market. According to Penn State, the assessment covers more than twice as many crops as earlier yield assessments and three times as many as earlier studies of crop quality.",
-      "The last comprehensive assessment, published in 2006, had found that 75% of crops benefited from animal pollination. The new figure of about 89% is the headline change, and it comes mainly from adding crops that earlier work had never measured.",
-      "On average, the study found, crop yield fell 55% and quality fell 30% when pollinators were absent.",
-      "## Regional crops carry the weight",
-      "The most consequential finding may be where the dependence sits. Regionally important crops, grown and eaten in specific parts of the world rather than traded globally, depend on pollinators for about 30% of their yield, nearly twice the 17% measured for globally distributed crops, according to the paper as summarized by Penn State.",
-      "Regional oilseeds such as tallowtree seed and camellia showed larger pollinator contributions than global oil crops like oilseed rape and linseed. Pollinator-dependent crop production also grew 21% between 2012 and 2022, which means the world is leaning harder on pollinators at the same time that many pollinator populations are under pressure.",
-      "The research also maps what is still unknown. The team found no quantitative pollinator estimates at all for 386 crops, more than 80% of them regional. Diana Obregon, the study's lead author and a project coordinator at ABC Colombia, said of the regional crops the team could evaluate that \"nearly half have been examined in just one study.\"",
-      "## Why it matters beyond the lab",
-      "Grab, the Lorenzo L. Langstroth Early Career Professor in Entomology and a researcher at the Huck Institutes' Center for Pollinator Research, framed the result as a food-security finding rather than a conservation one. She said the study shows \"our reliance on pollinators is even greater than we realized,\" according to Penn State News, adding: \"Protecting pollinators is not simply about conserving wildlife.\"",
-      "Analysis: The practical reading for policymakers is that pollinator losses are an agricultural production risk, and that the risk is concentrated in regional food systems that global commodity statistics tend to overlook. For students, the study is also a reminder that Penn State's pollinator research is one of its most internationally visible programs: the author list spans the University of Massachusetts Amherst, the University of Florida, Cornell University, the Centers for Disease Control and Prevention and the Xerces Society for Invertebrate Conservation.",
-      "The work was funded by the U.S. National Science Foundation, including Graduate Research Fellowships and Postdoctoral Research Fellowships in Biology, Penn State said. The paper is available from Nature under DOI 10.1038/s41586-026-11389-4."
+  "briefs": [
+   {
+    "title": "Mouse siblings groom off ticks, study finds",
+    "text": "In lab trials with eight sibling pairs of white-footed mice exposed to blacklegged ticks and eight unexposed pairs, tick-infested pairs groomed each other nearly twice as often, and well-groomed mice had an average tick attachment rate of about 8%, Penn State entomologists led by Erika Machtinger reported in the Journal of Zoology.",
+    "source": "https://www.eurekalert.org/news-releases/1154854"
+   },
+   {
+    "title": "About 4,663 degrees at fall commencement",
+    "text": "Penn State expects to award about 4,663 degrees this fall, including 184 doctoral and 264 medical degrees, with University Park ceremonies on Sunday, Dec. 20, at the Bryce Jordan Center and a livestream at commencement.psu.edu.",
+    "source": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Lee, T.-J., et al. Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation. Science Advances (Dec. 11, 2026). DOI: 10.1126/sciadv.adw8641",
+    "url": "https://doi.org/10.1126/sciadv.adw8641"
+   },
+   {
+    "name": "EurekAlert! (Penn State news release): Protein made from trace dietary mineral acts as switch to resolve gut inflammation (Dec. 11, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1155299"
+   },
+   {
+    "name": "News-Medical: Selenium protein helps macrophages resolve gut inflammation (Dec. 12, 2026)",
+    "url": "https://www.news-medical.net/news/20261212/Selenium-protein-helps-macrophages-resolve-gut-inflammation.aspx"
+   },
+   {
+    "name": "EurekAlert! (Penn State news release): white-footed mouse social grooming and ticks (Dec. 7, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1154854"
+   },
+   {
+    "name": "Penn State News: Penn State to celebrate fall 2026 commencement ceremonies Dec. 17-20 (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-breazeale-reactor-fuel-return",
+  "date": "2026-12-15",
+  "section": "Engineering & AI",
+  "headline": "Breazeale Reactor returns 62 used fuel elements, first U.S. transfer of its kind in 16 years",
+  "dek": "Returning 62 legacy TRIGA fuel elements to the Department of Energy frees storage room at the 71-year-old reactor, in the first domestic transfer of used TRIGA fuel in 16 years.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Penn State's Breazeale Reactor has returned 62 legacy fuel elements to the U.S. Department of Energy, the University announced Dec. 11. Penn State described it as the first domestic transfer of used TRIGA fuel in 16 years, a step that clears space for fresh fuel at what the University and the federal government both call the nation's longest continuously operating university research reactor.",
+   "The reactor, run by the Radiation Science and Engineering Center at University Park, first went critical in 1955. It is a TRIGA design, short for Training, Research, Isotopes, General Atomics, which uses a zirconium-hydride fuel that makes the reactor's power self-regulating. Penn State News called the fuel \"inherently safe.\"",
+   "## What moved, and where it goes",
+   "Penn State's announcement gives the count, 62 elements, but not the shipping date, route or method. It lists the partners involved: the Department of Energy, Idaho National Laboratory, the Nuclear Regulatory Commission, NAC International, Secure Transportation Services and \"numerous state and local partners.\"",
+   "Federal records fill in the destination. In April, the Department of Energy's Office of Environmental Management said a used-fuel shipment from a Penn State reactor was expected in 2026 and would be stored at the Idaho National Laboratory Site. Crews from Idaho Cleanup Project contractor Idaho Environmental Coalition built and load-tested four stainless steel canisters to hold TRIGA fuel, according to that announcement.",
+   "Idaho was not an option until recently. In April 2025, the Energy Department and the state of Idaho signed a waiver to the 1995 Idaho Settlement Agreement, which sets cleanup milestones at the laboratory site, allowing used TRIGA fuel to be received and stored there for the first time in decades, the department said.",
+   "## Why it matters for a 71-year-old reactor",
+   "University research reactors keep their fuel for decades, and spent elements take up storage positions that new fuel also needs. Kenan Ünlü, director of the Radiation Science and Engineering Center and professor of nuclear engineering, framed the return in exactly those terms: \"This milestone supports the long-term mission of the Breazeale Reactor by creating capacity for future fuel needs.\" He added: \"The return of these legacy fuel elements represents the successful culmination of years of collaboration.\"",
+   "The return closes a loop that opened three years ago. In September 2023, Penn State received 30 new TRIGA fuel elements, which the Energy Department called the first new TRIGA fuel shipped to the United States since 2012. The sole supplier, TRIGA International, is a joint venture of General Atomics and Framatome, and the department said at the time it had spent nearly $16 million to upgrade the fuel plant in Romans, France, and expected to buy more than 660 new elements for U.S. TRIGA reactors.",
+   "The reactor itself has grown over time. It was built in 1955 at 100 kilowatts and raised to one megawatt in 1965, according to Penn State. Its core sits in a 24-foot-deep pool holding about 71,000 gallons of demineralized water, and it can be pulsed to briefly reach far higher power, the center's website says.",
+   "## The workforce angle",
+   "The Energy Department counts 17 TRIGA reactors in the United States, 12 of them at universities, where they are used mainly for training, research and isotope production. Penn State says its reactor supports work in materials science, forensics, medicine, space technology and environmental science, including past projects on cancer, the identification of historical artifacts and electronics for space missions.",
+   "Jeff Geuther, the center's associate director for operations, put the student stake plainly: \"Most importantly, it helps to ensure that future generations of students and researchers will continue to benefit.\"",
+   "Analysis: The milestone is logistical rather than scientific, but logistics have been the binding constraint for small university reactors. For more than a decade the United States had neither a new TRIGA fuel supply nor a place to send used TRIGA fuel. With both channels now working again at Penn State, the question for students considering nuclear engineering shifts from whether the Breazeale Reactor can keep running to what it will be used for next. Penn State has not said whether more used fuel will follow."
+  ],
+  "graphic": {
+   "left": {
+    "name": "62",
+    "note": "legacy fuel elements returned to the Energy Department"
+   },
+   "mid": "after",
+   "right": {
+    "name": "16 yrs",
+    "note": "since the last domestic transfer of used TRIGA fuel"
+   },
+   "facts": [
+    [
+     "Reactor first critical",
+     "1955"
     ],
-    "graphic": {
-      "left": {
-        "name": "89%",
-        "note": "of crops yield more with pollinators"
-      },
-      "mid": "and",
-      "right": {
-        "name": "13.4%",
-        "note": "of global crop production"
-      },
-      "facts": [
-        [
-          "Studies analyzed",
-          "893 in 80 countries"
-        ],
-        [
-          "Crops covered",
-          "436"
-        ],
-        [
-          "Food attributed to pollinators",
-          "1.46 billion metric tons a year"
-        ],
-        [
-          "Yield drop without pollinators",
-          "55% on average"
-        ],
-        [
-          "Journal",
-          "Nature, Dec. 9, 2026"
-        ]
-      ],
-      "barsTitle": "Share of crops that benefit from pollinators (%)",
-      "bars": [
-        {
-          "k": "2006 assessment",
-          "v": 75
-        },
-        {
-          "k": "2026 Nature study",
-          "v": 89
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "title": "Behrend to open an AI research center in Erie",
-        "text": "Penn State Behrend announced the Center for Emerging Technology and Artificial Intelligence, led by associate professor Chris Shelton. It will serve as the Erie hub of Penn State's AIMI center, offer seed grants and help industry partners adopt AI, and is expected to involve about 20 undergraduates a year.",
-        "source": "https://www.psu.edu/news/behrend/story/behrend-launch-new-ai-research-center"
-      },
-      {
-        "title": "New semiconductor tools at the Millennium Science Complex",
-        "text": "Penn State and the Midwest Microelectronics Consortium opened about $4.3 million in new semiconductor research equipment, funded partly through the federal Microelectronics Commons, with hands-on training aimed at students and postdocs heading into chip-industry jobs.",
-        "source": "https://www.psu.edu/news/materials-research-institute/story/penn-state-unveils-new-semiconductor-research-capabilities"
-      },
-      {
-        "title": "Fall commencement is next Sunday",
-        "text": "University Park's fall 2026 commencement is Sunday, Dec. 20, at the Bryce Jordan Center. The university has posted parking information for graduates and families.",
-        "source": "https://www.psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
-      }
+    [
+     "Power",
+     "1 MW (100 kW until 1965)"
     ],
-    "sources": [
-      {
-        "name": "Penn State News: Pollinators increase the yield of nearly 90% of crops, study finds (Dec. 9, 2026)",
-        "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds"
-      },
-      {
-        "name": "Nature: the study, DOI 10.1038/s41586-026-11389-4",
-        "url": "https://doi.org/10.1038/s41586-026-11389-4"
-      },
-      {
-        "name": "UA.News: Pollinators account for 13.4% of global crop production (Nature)",
-        "url": "https://ua.news/en/dovkolo-svitu/zapiliuvachi-zabezpechuiut-13-4-svitovogo-virobnitstva-silgospkultur-nature"
-      }
+    [
+     "Pool",
+     "24 ft deep, ~71,000 gallons"
+    ],
+    [
+     "New fuel received",
+     "30 elements, Sept. 2023"
+    ],
+    [
+     "Storage canisters built in Idaho",
+     "4"
+    ],
+    [
+     "Announced",
+     "Dec. 11, 2026"
     ]
-  }
+   ],
+   "barsTitle": "TRIGA research reactors (Energy Department count)",
+   "bars": [
+    {
+     "k": "Worldwide",
+     "v": 35
+    },
+    {
+     "k": "United States",
+     "v": 17
+    },
+    {
+     "k": "U.S. universities",
+     "v": 12
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Breazeale Nuclear Reactor",
+    "Penn State Breazeale Reactor",
+    "TRIGA reactor core"
+   ],
+   "alt": "The Breazeale Nuclear Reactor building or reactor pool at Penn State University Park",
+   "caption": "Penn State's Breazeale Reactor at University Park, which first went critical in 1955 (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Summer internship turns into a Navy research job",
+    "text": "Payge Yaple, a senior in materials science and engineering, will join the Naval Surface Warfare Center Carderock Division in Bethesda, Md., as an engineer after graduating in May, following a summer as a naval research scholar there studying metal failure and testing materials, Penn State News reported Dec. 8.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/internship-effort-leads-research-job-naval-lab"
+   },
+   {
+    "title": "Shaver's Creek program trains future wildlife professionals",
+    "text": "Students in the Wildlife Career Development Program at Shaver's Creek Environmental Center can stay up to three semesters and complete 10 learning modules on animal care, training and education in their first; staff say alumni have gone on to zoos, wildlife education centers and veterinary school.",
+    "source": "https://www.psu.edu/news/outreach/story/bird-hand-shavers-creek-gives-students-career-building-experiences"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Fuel management milestone supports future of Penn State's Breazeale Reactor (Dec. 11, 2026)",
+    "url": "https://www.psu.edu/news/research/story/fuel-management-milestone-supports-future-penn-states-breazeale-reactor"
+   },
+   {
+    "name": "U.S. Department of Energy, Office of Environmental Management: Idaho to receive used fuel, supporting nuclear energy and medical research (April 14, 2026)",
+    "url": "https://www.energy.gov/em/articles/idaho-receive-used-fuel-supporting-nuclear-energy-and-medical-research"
+   },
+   {
+    "name": "American Nuclear Society, Nuclear Newswire: Idaho to receive spent TRIGA fuel from Penn State (April 21, 2026)",
+    "url": "https://www.ans.org/news/article-7963/idaho-to-receive-spent-triga-fuel-from-penn-state/"
+   },
+   {
+    "name": "U.S. Department of Energy, Office of Nuclear Energy: Penn State receives world's first new TRIGA fuel shipment in more than a decade (Sept. 28, 2023)",
+    "url": "https://www.energy.gov/ne/articles/penn-state-receives-worlds-first-new-triga-fuel-shipment-more-decade"
+   },
+   {
+    "name": "Penn State Radiation Science and Engineering Center: Penn State Breazeale Reactor",
+    "url": "https://www.rsec.psu.edu/penn_state_breazeale_reactor.aspx"
+   },
+   {
+    "name": "Penn State News: Breazeale Reactor to receive $1.36 million upgrade (Dec. 11, 2013)",
+    "url": "https://www.psu.edu/news/research/story/breazeale-reactor-receive-136-million-upgrade"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-clinicians-ai-readiness-survey",
+  "date": "2026-12-14",
+  "section": "Health & Medicine",
+  "headline": "Penn State Health survey finds clinicians willing to use AI but unsure how",
+  "dek": "In a PLOS One survey of 307 clinicians and medical students, 84.3% said they were at least moderately willing to use AI, yet 60.8% reported little or no confidence using it.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Most doctors, advanced practitioners and medical students at Penn State Health say they are open to using artificial intelligence in their work, but a majority do not feel confident doing so, according to a cross-sectional survey published Dec. 4 in PLOS One. The study, led by researchers at the Penn State College of Medicine and Penn State Health, measured what its authors call self-reported AI readiness across a single academic health system in Pennsylvania.",
+   "The headline gap is easy to state. Of 305 respondents who answered the question, 84.3% said they were at least moderately willing to use AI. Of 301 who rated their confidence, 60.8% said they were not at all or only slightly confident using it, and 64.5% reported low confidence discussing it, for example with patients or colleagues.",
+   "## Who answered, and how",
+   "The online survey ran from March 1 to June 30, 2024. Invitations went to 3,563 people, and 307 returned usable responses, a response rate of 8.6%. Physicians made up 166 of the respondents, advanced practitioners 85, medical students 46 and residents or fellows 10.",
+   "To summarize readiness in one number, the authors built an exploratory composite score they call ClAIR, the average of five items rated from 1 to 5: familiarity with AI, willingness to use it, general opinion of it, confidence using it and confidence discussing it. The mean score was 2.77. The authors note that a statistical check suggested the items fall into two groups, so they do not treat ClAIR as a validated single scale.",
+   "## Willing but not ready",
+   "The most telling subgroup is the one caught in the middle. Sixty-three of 300 respondents, or 21%, said they were very or extremely willing to use AI while reporting low confidence using it. A similar group, 72 of 299, was highly willing but lacked confidence discussing AI.",
+   "Familiarity was low across the board. Fifty-nine percent said they were not at all or only slightly familiar with AI, and 56% rated their own AI knowledge as low or very low. Yet 92.2% said it was likely or extremely likely that AI would eventually be required in their work.",
+   "In the authors' regression model, which explained about half of the variation in the readiness score, the strongest predictor was self-assessed AI knowledge. Expecting that AI will be required also raised scores. Physicians and advanced practitioners scored higher than medical students, and women scored lower than men on the composite. Age, prior AI training, AI experience and current AI use were not statistically significant predictors once the other factors were accounted for, although prior training was associated with higher confidence when examined on its own.",
+   "## Limits the authors flag",
+   "The paper is explicit about what it cannot show. It is a snapshot from one health system, built on self-reports, with a low response rate that may have drawn the most interested staff. The survey did not define AI strictly, only 10 residents responded, and the data were collected in 2024, before further shifts in AI tools and federal policy. The authors write that the findings \"characterize self-reported attitudes toward a broad category of AI rather than objective readiness for a specific clinical implementation.\"",
+   "Analysis: For hospitals rolling out AI tools, the practical takeaway is that enthusiasm is not the bottleneck; confidence and knowledge are. The study suggests that training aimed at what clinicians actually know about AI, and how to explain it to patients, may matter more than persuading them to try it. For medical students, who scored lowest on the composite even though they will practice longest alongside these tools, the result reads as a curriculum question as much as a technology one.",
+   "The paper lists 12 authors, most of them affiliated with Penn State units including the College of Medicine, Penn State Health Holy Spirit Medical Center and the School of Engineering Design and Innovation, with co-authors from Johns Hopkins University and the University of Cambridge. It is available under DOI 10.1371/journal.pone.0363481."
+  ],
+  "graphic": {
+   "left": {
+    "name": "84.3%",
+    "note": "at least moderately willing to use AI"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "60.8%",
+    "note": "not at all or slightly confident using it"
+   },
+   "facts": [
+    [
+     "Respondents",
+     "307 of 3,563 invited (8.6%)"
+    ],
+    [
+     "Physicians",
+     "166"
+    ],
+    [
+     "Advanced practitioners",
+     "85"
+    ],
+    [
+     "Medical students",
+     "46"
+    ],
+    [
+     "Survey window",
+     "March 1 to June 30, 2024"
+    ],
+    [
+     "Journal",
+     "PLOS One, Dec. 4, 2026"
+    ]
+   ],
+   "barsTitle": "Share of respondents (%)",
+   "bars": [
+    {
+     "k": "Expect AI will be required",
+     "v": 92.2
+    },
+    {
+     "k": "At least moderately willing",
+     "v": 84.3
+    },
+    {
+     "k": "Low confidence discussing AI",
+     "v": 64.5
+    },
+    {
+     "k": "Low confidence using AI",
+     "v": 60.8
+    },
+    {
+     "k": "Little or no familiarity",
+     "v": 59.0
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Penn State Hershey Medical Center",
+    "Milton S. Hershey Medical Center",
+    "Hershey Pennsylvania hospital"
+   ],
+   "alt": "Exterior of the Penn State Health Milton S. Hershey Medical Center campus",
+   "caption": "Penn State Health Milton S. Hershey Medical Center, the system's academic medical center in Hershey, Pa. (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Dryland soil microbes mostly stay asleep after rain",
+    "text": "A Penn State-led study in The ISME Journal found that six hours after biocrusts were wetted, only a small fraction of their bacteria had resumed making proteins, and older, more developed crusts had more active microbes. First author Raúl Román was a postdoctoral scholar in the Department of Ecosystem Science and Management.",
+    "source": "https://www.meadvilletribune.com/news/when-rain-finally-does-come-to-drylands-only-some-microbes-in-the-soil-awaken/article_b138b31f-1324-439b-9ba4-e5914647eb78.html"
+   },
+   {
+    "title": "AT&T executive and alumnus to lead Penn State's corporate partnerships",
+    "text": "Sam Brewer, a 2009 Penn State accounting graduate who spent nearly 15 years at AT&T, most recently as chief of staff to its chairman and CEO, was named associate vice president and chief corporate partnerships officer, effective March 1, 2027. The role coordinates business ties across research, talent development, commercialization and sponsorship.",
+    "source": "https://www.psu.edu/news/administration/story/brewer-named-penn-state-chief-corporate-partnerships-officer"
+   }
+  ],
+  "sources": [
+   {
+    "name": "PLOS One (via PubMed Central): Self-reported artificial intelligence readiness among healthcare professionals and medical trainees: A cross-sectional survey (Dec. 4, 2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838124"
+   },
+   {
+    "name": "PLOS One: the study, DOI 10.1371/journal.pone.0363481",
+    "url": "https://doi.org/10.1371/journal.pone.0363481"
+   },
+   {
+    "name": "Health Data Management: Penn State study finds a gap between AI willingness and confidence (Dec. 7, 2026)",
+    "url": "https://www.healthdatamanagement.com/articles/penn-state-study-finds-a-gap-between-ai-willingness-and-confidence/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-pollinators-nature-study-crop-yields",
+  "date": "2026-12-13",
+  "section": "Environment & Agriculture",
+  "headline": "Penn State-led study finds pollinators lift yields for nearly 90% of the world's crops",
+  "dek": "A meta-analysis of 893 studies across 80 countries, published Dec. 9 in Nature, credits animal pollinators with 13.4% of global crop production, far above the previous 5% to 8% estimate.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 5,
+  "body": [
+   "Animals that pollinate crops matter to the world's food supply far more than scientists had estimated, according to a study published Wednesday, Dec. 9, in the journal Nature by a team whose senior author is Penn State entomologist Heather Grab. The analysis found that about 89% of crops produce higher yields when animal pollinators are present, and that pollinators account for 13.4% of global annual crop production.",
+   "That share works out to 1.46 billion metric tons of food a year for the 2012 to 2022 period, Penn State News reported. The previous widely used estimate put the pollinator contribution at 5% to 8% of production.",
+   "## How the estimate was built",
+   "The team screened nearly 29,000 scientific publications and kept 893 studies from 80 countries, covering 436 crops. It measured both yield and quality, the two ways pollination shows up on a farm and in a market. According to Penn State, the assessment covers more than twice as many crops as earlier yield assessments and three times as many as earlier studies of crop quality.",
+   "The last comprehensive assessment, published in 2006, had found that 75% of crops benefited from animal pollination. The new figure of about 89% is the headline change, and it comes mainly from adding crops that earlier work had never measured.",
+   "On average, the study found, crop yield fell 55% and quality fell 30% when pollinators were absent.",
+   "## Regional crops carry the weight",
+   "The most consequential finding may be where the dependence sits. Regionally important crops, grown and eaten in specific parts of the world rather than traded globally, depend on pollinators for about 30% of their yield, nearly twice the 17% measured for globally distributed crops, according to the paper as summarized by Penn State.",
+   "Regional oilseeds such as tallowtree seed and camellia showed larger pollinator contributions than global oil crops like oilseed rape and linseed. Pollinator-dependent crop production also grew 21% between 2012 and 2022, which means the world is leaning harder on pollinators at the same time that many pollinator populations are under pressure.",
+   "The research also maps what is still unknown. The team found no quantitative pollinator estimates at all for 386 crops, more than 80% of them regional. Diana Obregon, the study's lead author and a project coordinator at ABC Colombia, said of the regional crops the team could evaluate that \"nearly half have been examined in just one study.\"",
+   "## Why it matters beyond the lab",
+   "Grab, the Lorenzo L. Langstroth Early Career Professor in Entomology and a researcher at the Huck Institutes' Center for Pollinator Research, framed the result as a food-security finding rather than a conservation one. She said the study shows \"our reliance on pollinators is even greater than we realized,\" according to Penn State News, adding: \"Protecting pollinators is not simply about conserving wildlife.\"",
+   "Analysis: The practical reading for policymakers is that pollinator losses are an agricultural production risk, and that the risk is concentrated in regional food systems that global commodity statistics tend to overlook. For students, the study is also a reminder that Penn State's pollinator research is one of its most internationally visible programs: the author list spans the University of Massachusetts Amherst, the University of Florida, Cornell University, the Centers for Disease Control and Prevention and the Xerces Society for Invertebrate Conservation.",
+   "The work was funded by the U.S. National Science Foundation, including Graduate Research Fellowships and Postdoctoral Research Fellowships in Biology, Penn State said. The paper is available from Nature under DOI 10.1038/s41586-026-11389-4."
+  ],
+  "graphic": {
+   "left": {
+    "name": "89%",
+    "note": "of crops yield more with pollinators"
+   },
+   "mid": "and",
+   "right": {
+    "name": "13.4%",
+    "note": "of global crop production"
+   },
+   "facts": [
+    [
+     "Studies analyzed",
+     "893 in 80 countries"
+    ],
+    [
+     "Crops covered",
+     "436"
+    ],
+    [
+     "Food attributed to pollinators",
+     "1.46 billion metric tons a year"
+    ],
+    [
+     "Yield drop without pollinators",
+     "55% on average"
+    ],
+    [
+     "Journal",
+     "Nature, Dec. 9, 2026"
+    ]
+   ],
+   "barsTitle": "Share of crops that benefit from pollinators (%)",
+   "bars": [
+    {
+     "k": "2006 assessment",
+     "v": 75
+    },
+    {
+     "k": "2026 Nature study",
+     "v": 89
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Behrend to open an AI research center in Erie",
+    "text": "Penn State Behrend announced the Center for Emerging Technology and Artificial Intelligence, led by associate professor Chris Shelton. It will serve as the Erie hub of Penn State's AIMI center, offer seed grants and help industry partners adopt AI, and is expected to involve about 20 undergraduates a year.",
+    "source": "https://www.psu.edu/news/behrend/story/behrend-launch-new-ai-research-center"
+   },
+   {
+    "title": "New semiconductor tools at the Millennium Science Complex",
+    "text": "Penn State and the Midwest Microelectronics Consortium opened about $4.3 million in new semiconductor research equipment, funded partly through the federal Microelectronics Commons, with hands-on training aimed at students and postdocs heading into chip-industry jobs.",
+    "source": "https://www.psu.edu/news/materials-research-institute/story/penn-state-unveils-new-semiconductor-research-capabilities"
+   },
+   {
+    "title": "Fall commencement is next Sunday",
+    "text": "University Park's fall 2026 commencement is Sunday, Dec. 20, at the Bryce Jordan Center. The university has posted parking information for graduates and families.",
+    "source": "https://www.psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Pollinators increase the yield of nearly 90% of crops, study finds (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds"
+   },
+   {
+    "name": "Nature: the study, DOI 10.1038/s41586-026-11389-4",
+    "url": "https://doi.org/10.1038/s41586-026-11389-4"
+   },
+   {
+    "name": "UA.News: Pollinators account for 13.4% of global crop production (Nature)",
+    "url": "https://ua.news/en/dovkolo-svitu/zapiliuvachi-zabezpechuiut-13-4-svitovogo-virobnitstva-silgospkultur-nature"
+   }
+  ]
+ }
 ]
