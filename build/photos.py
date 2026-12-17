@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "build" / ".cache" / "photos"
 API = "https://commons.wikimedia.org/w/api.php"
+PATIENCE = 3  # API attempts; build/photo_bank.py raises it because Commons rate-limits shared IPs
 UA = "HappyValleyPressBuild/1.0 (https://happyvalleypress.github.io/about/; static site builder)"
 OK_LICENSE = re.compile(r"^(cc0|cc[- ]zero|public domain|pd|cc[- ]by([- ]sa)?[- ]?\d(\.\d)?)", re.I)
 BAD_LICENSE = re.compile(r"nc|nd|gfdl only", re.I)
@@ -27,17 +28,24 @@ def _get(params):
     q = urllib.parse.urlencode({**params, "format": "json", "formatversion": "2"})
     key = CACHE / "api" / (hashlib.sha1(q.encode()).hexdigest() + ".json")
     if key.exists() and time.time() - key.stat().st_mtime < 7 * 86400:
-        return json.loads(key.read_text())
+        data = json.loads(key.read_text())
+        if "error" not in data:  # older builds cached error answers
+            return data
     req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": UA})
-    for attempt in range(3):
+    for attempt in range(PATIENCE):
         try:
             with urllib.request.urlopen(req, timeout=25) as r:
                 data = json.loads(r.read())
+            if "error" in data:  # e.g. cirrussearch-too-busy-error: retry, never cache it
+                raise RuntimeError(data["error"].get("code"))
             key.parent.mkdir(parents=True, exist_ok=True)
             key.write_text(json.dumps(data))
             return data
-        except Exception:
-            time.sleep(2 * (attempt + 1))
+        except Exception as err:
+            wait = 2 * (attempt + 1)
+            if PATIENCE > 3 and (getattr(err, "code", 0) == 429 or "busy" in str(err)):
+                wait = 15 + 10 * attempt
+            time.sleep(wait)
     return None
 
 
