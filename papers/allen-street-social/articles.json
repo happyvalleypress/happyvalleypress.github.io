@@ -1,5 +1,128 @@
 [
  {
+  "id": "2026-12-17-popeyes-126-w-college-ave-former-diner",
+  "date": "2026-12-17",
+  "section": "Openings & Closings",
+  "headline": "Popeyes leases the old Diner and Hello Bistro space at 126 W. College Ave.",
+  "dek": "Popeyes has signed a lease for the 3,700-square-foot building at 126 W. College Ave., empty since Hello Bistro closed in May 2023; no opening date has been announced.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Popeyes is coming to downtown State College. The fried chicken chain has signed a lease for 126 W. College Ave., the 3,700-square-foot building across from campus that was most recently Hello Bistro and, for decades before that, The Diner, StateCollege.com reported Wednesday, Dec. 16. No opening date, hours or menu details have been announced.",
+   "## What we know, and what we don't",
+   "The news came from Kandy Weader of Bennett Williams, the commercial Realtor for the property, who announced the lease in a social media post, according to StateCollege.com's Geoff Rushton. Weader wrote that the location \"will bring another nationally recognized restaurant brand\" to downtown, and described the site as being in the heart of downtown State College, across from Penn State, Onward State reported in its version of the story. Popeyes had not responded to requests for comment when both outlets published.",
+   "So for now there is no opening date, no word on hours (late-night or otherwise) and no confirmation of the menu or prices at this location. We will update when the company or the town's permit filings say more. Until then, treat any specific opening date you see on social media with caution.",
+   "For a sense of scale: Popeyes was founded in New Orleans in 1972 and has more than 5,000 locations worldwide, according to StateCollege.com. Its closest restaurants to State College today are in Altoona, Williamsport and Lewisburg, so a College Avenue store would save a fairly long drive.",
+   "## A storied corner of College Avenue",
+   "The address carries a lot of Penn State memory. The Diner, which ran there for nearly 80 years under various names, including Ye Olde College Diner, closed in April 2018, with proprietor Dan Rallis citing skyrocketing rent, Onward State reported at the time. In January 2018, Rallis said rent had nearly tripled over 30 years. The Diner was best known for its \"grilled stickies,\" sticky buns grilled and served with a scoop of vanilla Creamery ice cream.",
+   "The building sold that spring for $1.5 million to 126 College Ave Partners LLP, a company whose members include Eat'n Park's CEO, according to county deed records cited by Onward State. Eat'n Park's fast-casual spinoff, Hello Bistro, opened there in October 2019 with a salad bar, burgers, sandwiches and soups. It closed permanently on Mother's Day, May 14, 2023, per StateCollege.com. The space has been dark since: more than three and a half years.",
+   "## Chicken is crowded downtown, and getting more so",
+   "Popeyes would join a long list. StateCollege.com counts KFC, Big Chicken, Raising Cane's, Tasty K, Pelicana, Sher Hot Chicken, The Koop, 98K and Cluck and Catch among the area's chicken options. Dave's Hot Chicken expects to open in the second quarter of 2027 at 1688 N. Atherton St. in the Village Square plaza, and Big Dean's Hot Chicken recently closed downtown as its owners plan a new concept, as the Social reported on Dec. 13.",
+   "Our take: a national brand filling one of downtown's most visible vacancies is good news for foot traffic on the 100 block of West College, which already has Zeno's Pub at the corner of Allen Street. Whether it becomes a late-night stop for students will depend on hours that haven't been announced yet.",
+   "## If you're out this weekend",
+   "Zeno's Pub, 100 W. College Ave., a few doors from the future Popeyes, has live music all weekend, per its events calendar: DJs Timmy Tatts and Lower Case J on Thursday, Dec. 17, from 8:30 p.m.; La Fiesta Band on Friday, Dec. 18, from 9 p.m.; Ma'aM and Old Lady on Saturday, Dec. 19, from 9:30 p.m.; and a Not-So-Mainstream Record Spin and VHS Spectacular on Sunday, Dec. 20, from 7 to 10:30 p.m. Cover charges are not listed; check before you go."
+  ],
+  "graphic": {
+   "left": {
+    "name": "126 W. College",
+    "note": "Future Popeyes, former Diner and Hello Bistro"
+   },
+   "mid": "·",
+   "right": {
+    "name": "3,700 sq ft",
+    "note": "Size of the building"
+   },
+   "facts": [
+    [
+     "Opening date",
+     "Not announced"
+    ],
+    [
+     "Hours and menu",
+     "Not announced"
+    ],
+    [
+     "Lease announced by",
+     "Bennett Williams Realtor, Dec. 16"
+    ],
+    [
+     "Hello Bistro closed",
+     "May 14, 2023"
+    ],
+    [
+     "The Diner closed",
+     "April 2018"
+    ],
+    [
+     "Nearest Popeyes now",
+     "Altoona, Williamsport, Lewisburg"
+    ]
+   ],
+   "barsTitle": "How long each tenant held the space (years, approx.)",
+   "bars": [
+    {
+     "k": "The Diner, various names",
+     "v": 80
+    },
+    {
+     "k": "Hello Bistro",
+     "v": 3.6
+    },
+    {
+     "k": "Vacant since",
+     "v": 3.6
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Dave's Hot Chicken still aimed at spring",
+    "text": "Dave's Hot Chicken expects to open in the second quarter of 2027 at 1688 N. Atherton St. in the Village Square plaza, StateCollege.com reported in its Popeyes story.",
+    "source": "https://www.statecollege.com/articles/business/popeyes-to-open-downtown-state-college-location/"
+   },
+   {
+    "title": "Zeno's weekend lineup",
+    "text": "La Fiesta Band plays Zeno's Pub on Friday, Dec. 18, at 9 p.m. and Ma'aM and Old Lady on Saturday, Dec. 19, at 9:30 p.m.; cover not listed.",
+    "source": "https://www.zenospub.com/events"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com: Popeyes to Open Downtown State College Location (Dec. 16, 2026)",
+    "url": "https://www.statecollege.com/articles/business/popeyes-to-open-downtown-state-college-location/"
+   },
+   {
+    "name": "Onward State: Popeyes To Open Downtown State College Location (Dec. 16, 2026)",
+    "url": "https://onwardstate.com/2026/12/16/popeyes-to-open-downtown-state-college-location/"
+   },
+   {
+    "name": "StateCollege.com: Hello Bistro Closing State College Location",
+    "url": "https://www.statecollege.com/articles/business/hello-bistro-closing-state-college-location/"
+   },
+   {
+    "name": "Onward State: Eat'n Park-affiliated Hello Bistro to open in former location of The Diner (May 25, 2018)",
+    "url": "https://onwardstate.com/2018/05/25/eatn-park-affiliated-hello-bistro-to-open-in-former-location-of-the-diner/"
+   },
+   {
+    "name": "Onward State: Ye Olde College Diner facing closure unless new owner steps in (Jan. 16, 2018)",
+    "url": "https://onwardstate.com/2018/01/16/ye-olde-college-diner-facing-closure-unless-new-owner-steps-in/"
+   },
+   {
+    "name": "Zeno's Pub: Events",
+    "url": "https://www.zenospub.com/events"
+   }
+  ],
+  "image": {
+   "queries": [
+    "College Avenue State College",
+    "Downtown State College PA",
+    "Popeyes Louisiana Kitchen"
+   ],
+   "alt": "College Avenue in downtown State College",
+   "caption": "College Avenue in downtown State College, where Popeyes plans to open at No. 126 (file photo)."
+  }
+ },
+ {
   "id": "2026-12-16-winter-break-state-college-parking-creamery-movies",
   "date": "2026-12-16",
   "section": "Guides",

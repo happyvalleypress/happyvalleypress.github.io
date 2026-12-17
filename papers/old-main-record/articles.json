@@ -1,5 +1,137 @@
 [
   {
+    "id": "2026-12-17-health-premiums-rise-amid-124m-shortfall",
+    "date": "2026-12-17",
+    "section": "Budget & Tuition",
+    "headline": "Penn State employees pay more for health coverage Jan. 1 as $124 million budget gap lingers",
+    "dek": "Payroll health contributions rise by up to $165 a month on Jan. 1, as Penn State works through a $124 million shortfall driven by $87 million in lost tuition and $37 million in health costs.",
+    "byline": "Jose R. Cisneros",
+    "readMinutes": 4,
+    "body": [
+      "Penn State employees will see larger health insurance deductions in their paychecks starting Friday, Jan. 1, 2027, when payroll contributions rise by about $4.25 to $165 a month depending on salary, plan and coverage level, according to Penn State News. The increase arrives as the university works through a projected $124 million shortfall in its 2026-27 education and general budget, which pays for teaching and core operations at University Park and the Commonwealth Campuses. Rising health care costs account for $37 million of that gap.",
+      "With the fall semester ending and commencement ceremonies running through Sunday, the two pieces of news, announced weeks apart, now meet on the first paycheck of the new year.",
+      "## What changes on Jan. 1",
+      "Penn State Human Resources announced on Sept. 17 that the three employee medical plans, Lion Traditional, Lion Advantage HSA and Lion Advantage Flex, would stay the same in 2027 apart from federally required adjustments to deductibles and out-of-pocket maximums on the Lion Advantage plans. The university keeps paying 75% of the cost and employees 25%, but because the total cost is rising, so is the employee share.",
+      "Penn State News gave examples for an employee earning $75,000: on Lion Traditional, contributions rise $20 per pay period for individual coverage or $61.88 for family coverage; on Lion Advantage, they rise $10.63 for individual coverage or $31.88 for family coverage. Highmark Blue Shield stays as the medical administrator and CVS Caremark as the pharmacy provider. Open enrollment ran Nov. 2 to 13.",
+      "The university projects that its medical and prescription costs will rise $60 million in 2027, on top of more than $300 million it already spends each year, according to the same announcement. \"We know how important health care is to our employees and their families,\" Jennifer Wilkes, vice president for Human Resources, said in the release, adding that \"we have chosen stability in our plan offerings.\"",
+      "## Where the $124 million gap comes from",
+      "Penn State disclosed the shortfall on Nov. 9 in a $2.2 billion education and general budget. The university attributed $87 million to lower tuition and fee revenue and $37 million to health insurance costs above projections, after claims grew 15.7% from August 2025 to August 2026, according to Penn State News and the university's budget office.",
+      "Enrollment drives the revenue side. Fall 2026 enrollment was 83,499, down 3,058 from a year earlier, Higher Ed Dive reported, with 2,384 fewer out-of-state students, 922 fewer international students and 742 fewer graduate students. About half of the decline came from the seven Commonwealth Campuses set to close, a drop the university expected, according to Higher Ed Dive. Penn State said the closures' enrollment effects were not included in its original budget modeling.",
+      "## How the university plans to close it",
+      "Penn State's budget office lists the measures: a cut to the president's strategic funds; capturing salary and benefit savings from vacant positions back to July 1, 2026; a smaller budget for the vice president for Commonwealth Campuses, with one-time closure costs paid from investment income; average cuts of about 1.25% to most units' budgets, to be found through non-personnel means and returned by June 30, 2027; preapproval by the provost and chief financial officer for capital projects funded by the education and general budget; and returning all year-end surpluses to the central budget. The office's FAQ says there are \"no current plans\" to change hiring practices.",
+      "The university also said tuition and fees already approved for 2026-27 and 2027-28 will not change. In July, trustees approved 2027-28 increases of 2.5% for in-state and 4% for out-of-state undergraduates at University Park, with no increase for Pennsylvania undergraduates at the Commonwealth Campuses, a package projected to raise about $59 million, The Times Leader reported. State support for 2026-27 was more than $246 million, including more than $4 million in new performance-based funding, the first increase since 2019-20, according to Penn State News.",
+      "## What to watch",
+      "Units have until June 30, 2027, to return their savings. The next tests are spring enrollment figures and the university's 2027-28 state appropriation request. The Record has not seen Penn State publish an updated estimate of the shortfall since Nov. 9."
+    ],
+    "graphic": {
+      "left": {
+        "name": "$124M",
+        "note": "projected 2026-27 budget gap"
+      },
+      "mid": "·",
+      "right": {
+        "name": "$165",
+        "note": "top monthly rise in employee health contributions"
+      },
+      "facts": [
+        [
+          "Contributions rise",
+          "Jan. 1, 2027"
+        ],
+        [
+          "Cost split",
+          "75% university / 25% employee"
+        ],
+        [
+          "Health claims growth",
+          "15.7% (Aug. 2025 to Aug. 2026)"
+        ],
+        [
+          "Fall 2026 enrollment",
+          "83,499 (down 3,058)"
+        ],
+        [
+          "Unit cuts due",
+          "June 30, 2027"
+        ]
+      ],
+      "barsTitle": "Sources of the shortfall and related figures ($ millions)",
+      "bars": [
+        {
+          "k": "Lost tuition and fee revenue",
+          "v": 87
+        },
+        {
+          "k": "Projected 2027 rise in medical and Rx costs",
+          "v": 60
+        },
+        {
+          "k": "Health costs above projections (in gap)",
+          "v": 37
+        },
+        {
+          "k": "State performance-based funding, 2026-27",
+          "v": 4
+        }
+      ]
+    },
+    "image": {
+      "queries": [
+        "Old Main Pennsylvania State University",
+        "Pennsylvania State University University Park campus",
+        "State College Pennsylvania"
+      ],
+      "alt": "Old Main, the Penn State administration building at University Park",
+      "caption": "Old Main, home of Penn State's central administration, at University Park (file photo)."
+    },
+    "briefs": [
+      {
+        "title": "Popeyes leases former Hello Bistro space downtown",
+        "text": "Popeyes Louisiana Chicken has leased about 3,700 square feet at 126 W. College Ave., the former Hello Bistro and The Diner space, for what would be its first Centre County location; no opening date was given, StateCollege.com reported Dec. 16.",
+        "source": "https://www.statecollege.com/articles/business/popeyes-to-open-downtown-state-college-location/"
+      },
+      {
+        "title": "Penn State names first University Ombuds director",
+        "text": "Bina Patel, most recently chief ombuds at the Department of Defense, will become the inaugural director of the University Ombuds Office on Jan. 11, 2027, a confidential resource for staff, faculty and postdoctoral scholars, Penn State News reported Dec. 15.",
+        "source": "https://psu.edu/news/administration/story/bina-patel-named-director-university-ombuds-office"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Penn State News, \"Employee health plans to remain unchanged for 2027, contributions to increase,\" Sept. 17, 2026",
+        "url": "https://www.psu.edu/news/human-resources/story/employee-health-plans-remain-unchanged-2027-contributions-increase"
+      },
+      {
+        "name": "Penn State News, \"University taking proactive steps to address projected budget shortfall,\" Nov. 9, 2026",
+        "url": "https://www.psu.edu/news/story/university-taking-proactive-steps-address-projected-budget-shortfall"
+      },
+      {
+        "name": "Penn State Budget and Finance, \"FY 2026-27 E&G Budget Update\"",
+        "url": "https://budgetandfinance.psu.edu/fy-2026-27-eg-budget-update"
+      },
+      {
+        "name": "Higher Ed Dive, \"Penn State wrestles with $124M budget hole,\" Nov. 10, 2026",
+        "url": "https://www.highereddive.com/news/penn-state-wrestles-with-124m-budget-hole/874301/"
+      },
+      {
+        "name": "The Times Leader, \"Penn State tuition will be higher in 2027 as university grapples with lost revenue, higher personnel costs,\" July 22, 2026",
+        "url": "https://www.timesleader.com/news/1749739/penn-state-tuition-will-be-higher-in-2027-as-university-grapples-with-lost-revenue-higher-personnel-costs"
+      },
+      {
+        "name": "Penn State News, \"Penn State to receive performance-based funding in 2026-27 state budget,\" July 12, 2026",
+        "url": "https://www.psu.edu/news/administration/story/penn-state-receive-performance-based-funding-2026-27-state-budget"
+      },
+      {
+        "name": "StateCollege.com, \"Popeyes to Open Downtown State College Location,\" Dec. 16, 2026",
+        "url": "https://www.statecollege.com/articles/business/popeyes-to-open-downtown-state-college-location/"
+      },
+      {
+        "name": "Penn State News, \"Bina Patel named director of University Ombuds Office,\" Dec. 15, 2026",
+        "url": "https://psu.edu/news/administration/story/bina-patel-named-director-university-ombuds-office"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-wpsu-400000-local-news-grant",
     "date": "2026-12-16",
     "section": "State College",
