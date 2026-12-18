@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-18-judge-lets-trustee-speech-lawsuit-proceed",
+    "date": "2026-12-18",
+    "section": "Administration",
+    "headline": "Federal judge lets newsrooms' lawsuit over Penn State trustee speech rules move forward",
+    "dek": "Chief Judge Matthew Brann's 19-page opinion rejects the board's argument that a July bylaw change ended the case, but leaves the restrictions on Penn State's 38 active trustees in place for now.",
+    "byline": "Jose R. Cisneros",
+    "readMinutes": 4,
+    "body": [
+      "A federal judge has ruled that a lawsuit challenging limits on what Penn State trustees may say in public can go forward, rejecting the board leaders' argument that a July bylaw change made the case moot. Chief Judge Matthew Brann of the U.S. District Court for the Middle District of Pennsylvania issued the 19-page opinion on Wednesday, Dec. 16, Onward State reported. He also declined, for now, to block the restrictions while the case proceeds.",
+      "The suit was filed in late May by three newsrooms, Spotlight PA, the Centre Daily Times and StateCollege.com, against board Chair David Kleppinger, Vice Chair Richard Sokolov and governance committee Chair Daniel Onorato in their official capacities. The outlets are represented by the Reporters Committee for Freedom of the Press and the Cornell Law School First Amendment Clinic, according to Spotlight PA's report published on StateCollege.com.",
+      "## What the bylaws say",
+      "The newsrooms call the rules a \"gag policy.\" A July 2024 amendment says \"negative or critical public statements about the Board\" do not serve the university's interests, according to Onward State and Spotlight PA. A November 2025 amendment requires trustees to coordinate press contact with the Board Office and to accept media-relations guidance from the Office of Strategic Communications. Under a separate rule cited by Onward State, board leaders may disqualify incumbent or prospective trustees from election if their online presence is \"inconsistent with the Code of Conduct and/or Penn State Values.\"",
+      "The plaintiffs argue the policy is unconstitutional and cuts the public and the press off from information about how Penn State is governed.",
+      "## Why the case was not moot",
+      "On July 17, the board voted unanimously to exempt emeriti trustees, former long-serving members who hold honorary, nonvoting titles, from the speech restrictions, Spotlight PA reported in August. The board's lawyers then argued the plaintiffs no longer had a live injury. That argument mattered because one emerita trustee, Alice Pope, received a warning letter from board leaders in May 2025 after publicly criticizing plans to close seven of Penn State's 20 Commonwealth Campuses; in a court declaration she described it as a formal reprimand, according to Spotlight PA.",
+      "Brann disagreed with the mootness argument. He noted that the restrictions still apply to active and prospective trustees, and that the board had not shown it could not reinstate them for emeriti later, according to both outlets. Onward State reported that he also wrote that the change appeared to be motivated by the lawsuit, and that courts are generally reluctant to treat a challenge as moot when a policy is altered during litigation. The restrictions still cover the board's 38 active members, according to the newsrooms' August brief as reported by Spotlight PA.",
+      "## Why the restrictions stay in place for now",
+      "The judge denied the preliminary injunction the newsrooms had requested. He found they \"have not demonstrated a presently imminent threat of irreparable harm,\" according to Spotlight PA. The plaintiffs did not offer a sworn statement from an active trustee who wants to speak publicly but holds back for fear of discipline, and the possibility that Pope could seek a board seat again was too uncertain to justify emergency relief, the reports said.",
+      "Paula Knudsen Burke, the Reporters Committee's Pennsylvania attorney, told Onward State that \"this gag policy is an obstacle to the public getting information that they need\" and that \"we're looking forward to further proceedings.\"",
+      "## What happens next",
+      "Under the judge's order, the three trustee leaders have 30 days to answer the complaint, which puts the deadline in mid-January. The case then moves into ordinary litigation over whether the bylaws violate the First Amendment. The ruling does not decide that question. The Record found no public response from the board to the opinion in the coverage it reviewed."
+    ],
+    "graphic": {
+      "left": {
+        "name": "19",
+        "note": "pages in Judge Brann's Dec. 16 opinion"
+      },
+      "mid": "·",
+      "right": {
+        "name": "30",
+        "note": "days for trustee leaders to answer the complaint"
+      },
+      "facts": [
+        [
+          "Court",
+          "U.S. District Court, Middle District of Pa."
+        ],
+        [
+          "Plaintiffs",
+          "Spotlight PA, Centre Daily Times, StateCollege.com"
+        ],
+        [
+          "Lawsuit filed",
+          "Late May 2026"
+        ],
+        [
+          "Emeriti exemption",
+          "Voted July 17, 2026"
+        ],
+        [
+          "Mootness argument",
+          "Rejected"
+        ],
+        [
+          "Preliminary injunction",
+          "Denied"
+        ]
+      ],
+      "barsTitle": "The case in numbers",
+      "bars": [
+        {
+          "k": "Active trustees still covered by the rules",
+          "v": 38
+        },
+        {
+          "k": "Days to answer the complaint",
+          "v": 30
+        },
+        {
+          "k": "Pages in the opinion",
+          "v": 19
+        },
+        {
+          "k": "Newsrooms suing",
+          "v": 3
+        }
+      ]
+    },
+    "briefs": [
+      {
+        "title": "Centre County budget vote set for Dec. 22",
+        "text": "Centre County commissioners are scheduled to vote Dec. 22 on a $127.1 million 2027 budget that would raise the county rate from 7.84 to 10.44 mills, the first increase since 2010; a $50,000 assessed home would pay about $130 more a year, StateCollege.com reported after a Dec. 16 Q&A in Bellefonte.",
+        "source": "https://www.statecollege.com/articles/local-news/centre-county-residents-commissioners-talk-proposed-tax-increase-spending-cuts-and-oversight-at-qa/"
+      },
+      {
+        "title": "CATA tests a new red bus design",
+        "text": "CATA has put a new exterior design, mostly red with white accents and chrome wheels, on two buses and is asking riders and residents for feedback through an online survey that stays open through the spring, StateCollege.com reported Dec. 17.",
+        "source": "https://www.statecollege.com/articles/local-news/cata-seeking-feedback-on-new-bus-design-concept/"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Onward State, \"Federal Judge Allows First Amendment Lawsuit Against Board Of Trustees To Proceed,\" Dec. 17, 2026",
+        "url": "https://onwardstate.com/2026/12/17/federal-judge-allows-first-amendment-lawsuit-against-penn-state-trustees-to-proceed/"
+      },
+      {
+        "name": "Spotlight PA via StateCollege.com, \"Judge Rejects Penn State's Argument That Trustees' Bylaw Changes Should End Media Outlets' Lawsuit,\" Dec. 17, 2026",
+        "url": "https://www.statecollege.com/articles/psu-news/judge-rejects-penn-states-argument-that-trustees-bylaw-changes-should-end-media-outlets-lawsuit/"
+      },
+      {
+        "name": "Spotlight PA, \"Penn State trustees updated bylaws amid free speech lawsuit,\" Aug. 18, 2026",
+        "url": "https://www.spotlightpa.org/statecollege/2026/08/penn-state-trustees-bylaws-first-amendment-lawsuit-preliminary-injunction/"
+      },
+      {
+        "name": "StateCollege.com, \"Centre County Residents, Commissioners Talk Proposed Tax Increase, Spending Cuts and Oversight at Q&A,\" Dec. 17, 2026",
+        "url": "https://www.statecollege.com/articles/local-news/centre-county-residents-commissioners-talk-proposed-tax-increase-spending-cuts-and-oversight-at-qa/"
+      },
+      {
+        "name": "StateCollege.com, \"CATA Seeking Feedback on New Bus Design Concept,\" Dec. 17, 2026",
+        "url": "https://www.statecollege.com/articles/local-news/cata-seeking-feedback-on-new-bus-design-concept/"
+      }
+    ],
+    "image": {
+      "queries": [
+        "Old Main Pennsylvania State University",
+        "Old Main bell tower Penn State",
+        "Pennsylvania State University University Park campus"
+      ],
+      "alt": "Old Main, the Penn State administration building at University Park",
+      "caption": "Old Main, where Penn State's central administration is based, at University Park (file photo)."
+    }
+  },
+  {
     "id": "2026-12-17-health-premiums-rise-amid-124m-shortfall",
     "date": "2026-12-17",
     "section": "Budget & Tuition",

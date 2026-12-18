@@ -1,5 +1,129 @@
 [
  {
+  "id": "2026-12-18-students-justify-ai-use",
+  "date": "2026-12-18",
+  "section": "Discoveries",
+  "headline": "Penn State study maps 23 ways college students justify using AI on their writing",
+  "dek": "Interviews with 20 students found 23 distinct justifications for using generative AI, and 16 of the 20 changed their reasoning mid-interview, a Penn State IST study reports.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "When does using AI on a college paper cross the line? For many students, the answer depends less on the syllabus than on their own reasoning, according to a study led by Penn State College of Information Sciences and Technology doctoral student Jiyoon Kim. The paper was presented in October at the 2026 Conference on AI, Ethics and Society (AIES), which the Association for the Advancement of Artificial Intelligence and the Association for Computing Machinery organize, and is published in the conference proceedings. Penn State News described the work on Dec. 16.",
+   "The researchers interviewed 20 students from universities across the United States. Twelve of them also shared their AI chat histories, syllabi and submitted assignments, so the team could compare what students said with what they actually did. From those conversations, the researchers catalogued 23 distinct ways students justified using generative AI in academic writing, including in cases where they knew it might break course rules.",
+   "## Twenty-three justifications",
+   "Some of the reasons were practical. Students said AI saved time or helped them juggle competing deadlines. Some called blanket bans unrealistic, and some argued that knowing how to use AI is itself a career skill. Others made arguments about authorship: that AI-written text is not plagiarism because it synthesizes many sources and no single author loses credit, or that the output becomes their own because they steered it with prompts.",
+   "Kim said that whether a policy is clear or vague, \"many students end up deciding for themselves what is acceptable.\" The chat logs showed a common pattern: many students gave the AI the assignment and its rubric, then used the first draft it produced as a starting point.",
+   "The reasoning was also unstable. Sixteen of the 20 students revised their explanations during the interviews, sometimes holding conflicting views at the same time.",
+   "## Five places where rules and behavior split",
+   "The team identified five points where expectations and behavior can diverge: what the instructor intends, what the formal policy says, how the student interprets that policy, what the student personally believes is appropriate, and what the student actually does. An instructor might mean for AI to help with brainstorming but not drafting, while a syllabus line saying AI can \"generate ideas\" is read as permission to use AI-written text. Students may also not know a policy exists, misremember it or find it too strict.",
+   "\"I do not interpret our findings as a moral failure on students' parts,\" Kim said, framing the problem as systemic. Her recommendation is aimed at institutions: \"Universities need to clearly explain the educational reasoning behind course learning goals and AI policies.\" Co-authors were John M. Carroll, distinguished professor emeritus in the College of IST; Kentaro Toyama of the University of Michigan; and Sangmi Kim of the University of Miami. Penn State funded the research.",
+   "The study is small and qualitative, so it maps the kinds of reasoning students use rather than measuring how common each one is across campuses.",
+   "## A different approach in Penn State's physics courses",
+   "Across campus, the Eberly College of Science is testing what an AI built around learning goals looks like. In a Dec. 14 Q&A, physics faculty described QUANTA, an AI tutor hosted as a web app on a Penn State server. Students can type questions, write equations on a digital whiteboard, upload a photo or use a camera while working on paper. Each course adds an instructor layer with its goals, schedule, exam topics and homework with answers, which Sarah Shandera, professor of physics, said gives the tutor \"a lot of context to work with.\"",
+   "The design goal is coaching rather than answering. Chatbots \"usually just give answers, which is exactly what a teacher should not do,\" said Louis Leblond, teaching professor of physics. The tool is being piloted in three courses: an introductory course taught by Eric Hudson, an upper-level quantum physics course taught by Shandera and a graduate quantum mechanics course taught by Leblond, with a larger course planned for spring. It is optional, instructors cannot see student conversations, and unless students opt in to share transcripts for research, \"everything is private and nothing is collected or used to train AI models,\" Leblond said. The team plans to survey students on when they used it, whether it helped and how use relates to performance.",
+   "Analysis: Read together, the two projects point at the same gap from opposite ends. The IST study suggests students fill vague or unexplained AI rules with their own logic, often under deadline pressure. QUANTA is an attempt to build the course's intent into the tool itself. Whether that changes behavior is still an open question; the physics team's planned semester-long surveys will be the first evidence."
+  ],
+  "graphic": {
+   "left": {
+    "name": "23",
+    "note": "distinct justifications students gave for AI use"
+   },
+   "mid": "from",
+   "right": {
+    "name": "20",
+    "note": "college students interviewed"
+   },
+   "facts": [
+    [
+     "Lead author",
+     "Jiyoon Kim, doctoral student, Penn State College of IST"
+    ],
+    [
+     "Venue",
+     "2026 Conference on AI, Ethics and Society (AIES)"
+    ],
+    [
+     "Method",
+     "Interviews plus AI chat histories, syllabi and assignments"
+    ],
+    [
+     "Chat logs reviewed",
+     "12 of 20 students"
+    ],
+    [
+     "Funding",
+     "Penn State"
+    ],
+    [
+     "Announced",
+     "Dec. 16, 2026"
+    ]
+   ],
+   "barsTitle": "What the study counted",
+   "bars": [
+    {
+     "k": "Students interviewed",
+     "v": 20
+    },
+    {
+     "k": "Distinct justifications",
+     "v": 23
+    },
+    {
+     "k": "Changed reasoning mid-interview",
+     "v": 16
+    },
+    {
+     "k": "Shared chat histories",
+     "v": 12
+    },
+    {
+     "k": "Divergence points",
+     "v": 5
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Westgate Building Penn State",
+    "Penn State IST building",
+    "Pattee Library Penn State"
+   ],
+   "alt": "A Penn State academic building on the University Park campus",
+   "caption": "Penn State's University Park campus, home of the College of Information Sciences and Technology (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Dried-out tardigrades could last a millennium on Mars, study estimates",
+    "text": "Researchers including Penn State Altoona microbiologist Corien Bakermans exposed nearly 6,000 dehydrated tardigrades to Martian regolith simulant, UV radiation and a simulated carbon dioxide atmosphere for 28 days. The atmosphere had no significant effect, while radiation and regolith reduced survival. The team estimates dormant, UV-shielded tardigrades could survive more than 1,000 years on Mars. The study appeared in Astrobiology.",
+    "source": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+   },
+   {
+    "title": "Simple lab tests predict how complex 3D-printed metal parts fail",
+    "text": "A model built by Allison Beese, professor of materials science and engineering and mechanical engineering, and Erik Furton, who earned his doctorate in 2025, combines pore size with local stress to predict failure in complex 3D-printed metal parts. Validated on printed titanium brackets, it showed pores reduced strength and consistency in complex parts while barely affecting simple test coupons. The work, funded by the Office of Naval Research, was published in Additive Manufacturing.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Beliefs versus behavior: Study reveals how students justify AI use (Dec. 16, 2026)",
+    "url": "https://www.psu.edu/news/information-sciences-and-technology/story/beliefs-versus-behavior-study-reveals-how-students-0"
+   },
+   {
+    "name": "Penn State News: Q&A: Penn State team builds AI tutor to help physics students study (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/eberly-college-science/story/qa-penn-state-team-builds-ai-tutor-help-physics-students-study"
+   },
+   {
+    "name": "Penn State News: Dehydrated 'water bears' may be able to survive a millennium on Mars (Dec. 2, 2026)",
+    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+   },
+   {
+    "name": "Penn State News: Model built on lab tests predicts how complex 3D-printed metal parts will fail (Dec. 7, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   }
+  ]
+ },
+ {
   "id": "2026-12-17-pittsburgh-connect-networking-summit",
   "date": "2026-12-17",
   "section": "Careers & Internships",
