@@ -19,7 +19,7 @@ BASE = os.environ.get("SITE_BASE_URL", SITE["base_url"]).rstrip("/")          # 
 PATH = SITE.get("base_path", "").rstrip("/")  # e.g. "" or "/repo-name"
 NET = SITE["network_name"]
 sys.path.insert(0, str(ROOT / "build"))
-import brands, photos as photolib
+import brands, ig_order, photos as photolib
 PINS = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
@@ -418,30 +418,64 @@ def main():
         (d / "feed.xml").write_text(rss([(p, a) for a in arts[:30]], p["name"], url(p["slug"] + "/"), p["description"], feed))
 
     everything.sort(key=lambda x: x[1]["date"], reverse=True)
-    # Instagram daily package: cover + one slide per paper (newest article of that day)
-    days = sorted({a["date"] for _, a in everything}, reverse=True)[:3]
-    ig_index = {}
-    for day in days:
+    # Instagram daily package: one slide per paper (newest article of that day) + the newsstand
+    # summary. ig_order picks the lead story and where the summary goes, so the grid varies.
+    all_days = sorted({a["date"] for _, a in everything}, reverse=True)
+    days_items = {}
+    for day in all_days[:14]:
         seen, items = set(), []
         for p, a in everything:
             if a["date"] == day and p["slug"] not in seen and not a.get("no_social"):
                 seen.add(p["slug"]); items.append((p, a))
-        items.sort(key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
         if items:
-            brands.ig_cover(day, items, [load_photo(photo_files.get((p["slug"], a["id"]))) for p, a in items], OUT / "ig" / f"{day}.jpg")
-            ig_index[day] = {"cover": url(f"ig/{day}.jpg"),
-                             "items": [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
-                                        "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
-                                        "photo_credit": (f'{a["photo"]["author"]} ({a["photo"]["license"]}, Wikimedia Commons)' if a.get("photo") else ""),
-                                        "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')} for p, a in items]}
+            days_items[day] = items
+    ig_plan = ig_order.plan(days_items)
+    days = all_days[:3]
+    ig_index = {}
+    from instagram import caption as ig_caption
+    for day in days:
+        if day not in ig_plan:
+            continue
+        pl = ig_plan[day]
+        # the summary keeps the papers' usual order; the carousel uses the planned order
+        items = sorted(days_items[day], key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
+        brands.ig_cover(day, items, [load_photo(photo_files.get((p["slug"], a["id"]))) for p, a in items], OUT / "ig" / f"{day}.jpg")
+        story_items = [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
+                        "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
+                        "photo_credit": (f'{a["photo"]["author"]} ({a["photo"]["license"]}, Wikimedia Commons)' if a.get("photo") else ""),
+                        "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')}
+                       for p, a in pl["stories"]]
+        slides = [{"kind": "story", "slug": it["slug"], "label": it["paper"], "image": it["image"],
+                   "src": f'{it["slug"]}/{it["id"]}/ig.jpg'} for it in story_items]
+        slides.insert(pl["summary_pos"] - 1, {"kind": "summary", "slug": "portada", "label": "Resumen (portada con los 5 periódicos)",
+                                              "image": url(f"ig/{day}.jpg"), "src": f"ig/{day}.jpg"})
+        for i, sl in enumerate(slides, 1):
+            sl["n"] = i
+            sl["file"] = f'{i}-{sl["slug"]}.jpg'
+        cap = ig_caption(day, story_items, tag=False)
+        orden = "; ".join(f'{sl["n"]} = {sl["label"]}' for sl in slides)
+        agent = (f"Publica en Instagram @happyvalleypress un carrusel con las {len(slides)} imágenes adjuntas, "
+                 f"en este orden exacto (por el número del nombre de archivo): {orden}. "
+                 "No cambies el orden ni pongas otra imagen primero. Usa esta descripción:\n\n" + cap)
+        ig_index[day] = {"cover": url(f"ig/{day}.jpg"), "items": story_items, "slides": slides,
+                         "lead": story_items[0]["slug"], "summary_position": pl["summary_pos"],
+                         "scores": pl["scores"], "caption": cap, "agent_text": agent}
+        # ready-to-send kit: numbered images in carousel order + caption + agent block
+        kit = OUT / "ig" / day
+        kit.mkdir(parents=True, exist_ok=True)
+        for sl in slides:
+            shutil.copyfile(OUT / sl["src"], kit / sl["file"])
+        (kit / "texto.txt").write_text(cap + "\n")
+        (kit / "agente.txt").write_text(agent + "\n")
     (OUT / "ig").mkdir(exist_ok=True)
     (OUT / "ig" / "index.json").write_text(json.dumps(ig_index, indent=1))
-    from instagram import caption as ig_caption
     blocks = []
     for day, pkg in ig_index.items():
-        imgs = [pkg["cover"]] + [it["image"] for it in pkg["items"]]
-        cap = ig_caption(day, pkg["items"], tag=False)
-        blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
+        imgs = [sl["image"] for sl in pkg["slides"]]
+        cap = pkg["caption"]
+        order = " · ".join(f'{sl["n"]}. {sl["label"]}' for sl in pkg["slides"])
+        blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in this order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
+                      f'<p>Order: {e(order)}</p>'
                       f'<div class="imgs">' + "".join(f'<a href="{e(u)}" download><img src="{e(u)}" alt="slide {i+1}"></a>' for i, u in enumerate(imgs)) + '</div>'
                       f'<textarea id="c-{e(day)}" rows="14">{e(cap)}</textarea>'
                       f'<button onclick="navigator.clipboard.writeText(document.getElementById(\'c-{e(day)}\').value).then(()=>this.textContent=\'Copied!\')">Copy caption</button></section>')
