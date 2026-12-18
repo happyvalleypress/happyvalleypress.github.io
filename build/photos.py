@@ -179,6 +179,83 @@ def resolve(article, paper, pins, used):
     return None
 
 
+BANK_FILE = ROOT / "photo_bank.json"
+BANK = json.loads(BANK_FILE.read_text()) if BANK_FILE.exists() else {}
+REPEAT_WINDOWS = (28, 14, 7, 0)  # days a photo rests before any paper may use it again; relaxed only if a pool runs dry
+
+
+SPORTS = {"football", "basketball", "volleyball", "wrestling", "hockey", "soccer", "baseball", "softball",
+          "lacrosse", "gymnastics", "fencing", "swimming", "tennis", "golf", "track"}
+
+
+def _words(text):
+    return {w[:-1] if len(w) > 4 and w.endswith("s") else w
+            for w in re.findall(r"[a-z0-9]+", (text or "").lower()) if w not in STOP and len(w) > 1}
+
+
+def topic_score(article, info):
+    """How well a photo fits the story: shared words between the article (headline, dek,
+    section, requested alt text) and the photo's topic tags (strong) or Commons title (weak)."""
+    req = article.get("image") if isinstance(article.get("image"), dict) else {}
+    text = _words(" ".join([article.get("headline", ""), article.get("dek", ""), article.get("section") or "",
+                            req.get("alt") or "", " ".join(req.get("queries") or [])]))
+    tags = _words(" ".join(info.get("tags", [])))
+    title = _words(info["file"].replace("File:", "") + " " + info.get("description", ""))
+    score = 3 * len(text & tags) + len(text & (title - tags))
+    # a wrestling photo must not illustrate a volleyball story, and so on
+    if title & SPORTS and not title & SPORTS & text:
+        score -= 12
+    return score
+
+
+def _days(a, b):
+    from datetime import date
+    return abs((date.fromisoformat(a[:10]) - date.fromisoformat(b[:10])).days)
+
+
+def pick(article, paper, pins, history):
+    """Chooses a photo that fits the story and that no paper has used recently.
+
+    Articles must be picked oldest first; `history` maps each Commons file to the dates it was
+    used, so every new day gets photos that did not run in the previous weeks. Candidates are
+    the story's own requested searches (when Commons answers) plus the paper's photo bank;
+    the best topic match wins and ties are broken per article, so equal photos still rotate."""
+    req = article.get("image") or {}
+    if isinstance(req, str):
+        req = {"queries": [req]}
+    pin = pins.get(article["id"]) or {}
+    meta = {k: v for k, v in {"alt": req.get("alt") or pin.get("alt"), "caption": req.get("caption") or pin.get("caption")}.items() if v}
+    day = article.get("date", "")[:10]
+    for f in [pin.get("file"), req.get("file")]:
+        if f:
+            i = by_file(f)
+            if i:
+                return {**i, **meta}
+    queries = list(req.get("queries") or ([req["query"]] if req.get("query") else []))
+    if not BANK.get(paper["slug"]):  # no bank yet: fall back to the section/default searches
+        queries += (paper.get("photo_sections") or {}).get(article.get("section"), []) + paper.get("photo_defaults", [])
+    cands = {}
+    for rank, q in enumerate(queries):
+        for i in search(q, limit=30):
+            cands.setdefault(i["file"], (i, 6 - min(rank, 3)))  # asked-for photos get a bonus
+    for i in BANK.get(paper["slug"], []):
+        cands.setdefault(i["file"], (i, 0))
+    if not cands:
+        return resolve(article, paper, pins, set())
+    salt = lambda f: hashlib.sha1((article["id"] + f).encode()).hexdigest()
+    for window in REPEAT_WINDOWS:
+        fresh = [(i, bonus) for f, (i, bonus) in cands.items()
+                 if not any(_days(day, d) <= window for d in history.get(f, []))] if window else list(cands.values())
+        if fresh:
+            i, _ = max(fresh, key=lambda c: (topic_score(article, c[0]) + c[1], salt(c[0]["file"])))
+            # captions written for a specific place only fit the photo that was asked for
+            keep = meta if (cands[i["file"]][1] or not req.get("queries")) else {k: v for k, v in meta.items() if k != "caption"}
+            if "alt" in keep and not cands[i["file"]][1] and req.get("queries"):
+                keep = {k: v for k, v in keep.items() if k != "alt"}
+            return {**i, **keep}
+    return None
+
+
 def credit_text(p, cropped=False):
     lic = p["license"]
     s = f'Photo: {p["author"]} / Wikimedia Commons, {lic}'

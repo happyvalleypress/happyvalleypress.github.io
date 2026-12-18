@@ -7,7 +7,8 @@ each paper rotates through (see photos.pick). Run by hand when the pool needs ne
 
 It reads build/photo_bank_queries.json, searches Commons slowly (the API rate-limits shared
 IPs), keeps only reusable licenses (photos.search already filters them) and stores the
-credit data with topic tags. The daily build then needs no Commons searches to vary photos.
+credit data with topic tags. Files listed under "_exclude" (wrong place,
+logos, other schools) are never added. The daily build then needs no Commons searches to vary photos.
 """
 import json, re, sys, time
 from pathlib import Path
@@ -24,7 +25,7 @@ def main(only):
     for slug, entries in QUERIES.items():
         if slug.startswith("_") or (only and slug not in only):
             continue
-        taken = {i["file"] for s, items in bank.items() if s != slug for i in items}
+        taken = {i["file"] for s, items in bank.items() if s != slug for i in items} | set(QUERIES.get("_exclude", []))
         pool, seen = [], set()
         for ent in entries:
             got = 0
