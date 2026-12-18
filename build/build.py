@@ -59,10 +59,17 @@ def attach_photo(p, a, dest_dir, history):
     except Exception as err:
         print(f"photo lookup failed for {a.get('id')}: {err}")
         info = None
-    if not info:
-        return None, None
     dest = dest_dir / "photo.jpg"
-    if not photolib.download(info, dest):
+    for _ in range(3):  # a failed download (Commons rate limits) moves on to the next best photo
+        if not info:
+            return None, None
+        if photolib.download(info, dest):
+            break
+        if a["id"] == "_house":
+            return None, None
+        history = {**history, info["file"]: [a["date"]]}
+        info = photolib.pick(a, p, PINS, history)
+    else:
         return None, None
     from PIL import Image
     im = Image.open(dest)
