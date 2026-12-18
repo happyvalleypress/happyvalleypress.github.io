@@ -50,20 +50,27 @@ def load_photo(path):
         return None
 
 
-def attach_photo(p, a, dest_dir, used):
+def attach_photo(p, a, dest_dir, history):
     """Finds an openly licensed photo for an article, saves photo.jpg + card.jpg next to it and
     returns (local path, public metadata) or (None, None)."""
     try:
-        info = photolib.resolve(a, p, PINS, used)
+        info = (photolib.resolve(a, p, PINS, set()) if a["id"] == "_house"
+                else photolib.pick(a, p, PINS, history))
     except Exception as err:
         print(f"photo lookup failed for {a.get('id')}: {err}")
         info = None
-    if not info:
-        return None, None
     dest = dest_dir / "photo.jpg"
-    if not photolib.download(info, dest):
+    for _ in range(3):  # a failed download (Commons rate limits) moves on to the next best photo
+        if not info:
+            return None, None
+        if photolib.download(info, dest):
+            break
+        if a["id"] == "_house":
+            return None, None
+        history = {**history, info["file"]: [a["date"]]}
+        info = photolib.pick(a, p, PINS, history)
+    else:
         return None, None
-    used.add(info["file"])
     from PIL import Image
     im = Image.open(dest)
     card = im.copy(); card.thumbnail((720, 720)); card.save(dest_dir / "card.jpg", "JPEG", quality=80, progressive=True)
@@ -380,22 +387,29 @@ def main():
     papers = SITE["papers"]
     photo_files = {}  # (slug, id) -> local photo path
     for p in papers:
+        arts = json.loads((ROOT / "papers" / p["slug"] / "articles.json").read_text())
+        p["articles"] = sorted(arts, key=lambda a: a["date"], reverse=True)
+    # Photos are chosen oldest story first across all papers, so each day avoids every photo
+    # used in the weeks before it (any paper) and the daily carousel never looks like yesterday's.
+    history = {}  # Commons file -> dates used
+    queue = [(p, a) for p in papers for a in p["articles"]]
+    queue.sort(key=lambda x: (x[1]["date"], papers.index(x[0])))
+    for p, a in queue:
+        path, meta = attach_photo(p, a, OUT / p["slug"] / a["id"], history)
+        if meta:
+            a["photo"] = meta
+            photo_files[(p["slug"], a["id"])] = path
+            history.setdefault(meta["file"], []).append(a["date"])
+
+    for p in papers:
         src = ROOT / "papers" / p["slug"]
         template = (src / "index.html").read_text()
-        arts = json.loads((src / "articles.json").read_text())
-        arts = sorted(arts, key=lambda a: a["date"], reverse=True)
-        p["articles"] = arts
+        arts = p["articles"]
         d = OUT / p["slug"]
-        d.mkdir()
-        used = set()
-        for a in arts:
-            path, meta = attach_photo(p, a, d / a["id"], used)
-            if meta:
-                a["photo"] = meta
-                photo_files[(p["slug"], a["id"])] = path
+        d.mkdir(exist_ok=True)
         (d / "articles.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1))
         # paper-level share image
-        house_path, house = attach_photo(p, {"id": "_house", "section": None, "headline": p["name"]}, d / "_house", set())
+        house_path, house = attach_photo(p, {"id": "_house", "section": None, "headline": p["name"]}, d / "_house", {})
         brands.og_card(p, {"headline": p["tagline"], "section": p["beat"], "date": arts[0]["date"] if arts else "2026-01-01"},
                        load_photo(house_path), house, d / "og.jpg", kicker="New every morning at 7 a.m. ET")
         feed = url(p["slug"] + "/feed.xml")
