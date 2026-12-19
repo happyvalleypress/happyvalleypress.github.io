@@ -1,5 +1,139 @@
 [
  {
+  "id": "2026-12-19-doe-5-million-mining-program",
+  "date": "2026-12-19",
+  "section": "Rankings & Campus",
+  "headline": "Energy Department awards Penn State $5 million to grow its mining and minerals pipeline",
+  "dek": "Penn State won one of twelve $5 million PROSPECT Implementation Prizes on Dec. 17, and more than half of its award will go directly to undergraduates in five mining and energy majors.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "The U.S. Department of Energy has awarded Penn State $5 million to expand the number of students and professionals trained for mining, minerals and energy careers. Energy Secretary Chris Wright and Assistant Secretary Audrey Robertson announced $70 million for 16 university mining programs on Thursday, Dec. 17, and Penn State News reported the university's share on Dec. 18. The money comes from the PROSPECT Implementation Prize, run by the department's Office of Critical Minerals and Energy Innovation.",
+   "PROSPECT stands for Providing Opportunities for Specialized Education in Critical Technologies. Its stated goal is ambitious: double the number of graduates with mining, minerals and supply chain degrees within two years.",
+   "## Where the money goes",
+   "According to Penn State News, more than half of the award will go directly to undergraduates in mining engineering, environmental systems engineering, energy engineering, materials science and engineering, and geosciences. The college plans to use the funds for scholarships, summer research, educational programs and recruiting events.",
+   "The award also pays for new credentials. Penn State says it will create a mineral processing and extractive metallurgy certificate and minor, a new online graduate certificate program and a vertically integrated research experience. A new mining engineering minor will be marketed to students across the university, not only in the College of Earth and Mineral Sciences.",
+   "Barbara Arnold, undergraduate program chair of mining engineering and professor of practice, said, \"This will help us provide even more opportunities to students that will enable them to succeed.\" She added that new and existing partners in industry and national laboratories will expand the pool of internships and jobs open to students.",
+   "John Mauro, interim John Leone Dean of the College of Earth and Mineral Sciences, framed the award around everyday technology: \"Critical minerals are essential to the technologies and infrastructure we rely on every day.\" Executive Vice President and Provost Fotis Sotiropoulos said, \"This initiative aligns strongly with Penn State's educational and research mission.\"",
+   "## A national bet on a small field",
+   "The Department of Energy split the $70 million among 16 schools. Twelve, including Penn State, Colorado School of Mines, Virginia Tech and West Virginia University, received $5 million each. Four, including Columbia University and the University of Texas at El Paso, received $2.5 million each. The department calls these awards Phase 1 of the Implementation Prize, and says Phase 2 submissions open June 23, 2027, and close July 19, 2027.",
+   "The department says the U.S. will need an estimated 6,000 new mining engineers over the next decade. The current supply is far smaller. During an August visit to University Park, Robertson told WPSU that 126 mining engineers graduated in the U.S. last year, compared with about 6,000 in China. \"We are at a crisis in our supply chain,\" she said.",
+   "Wright's statement put the effort in industrial terms: \"Critical minerals are the foundation of modern technology and American industry.\" The department describes PROSPECT, with up to $100 million committed overall, as its largest-ever workforce investment.",
+   "## How Penn State got here",
+   "The award is the third step this year. In August, the department announced up to $100 million for 14 accredited and two nearly accredited mining engineering programs, and Penn State's program, which dates to 1890, was among them. In October, Penn State received a $1 million PROSPECT Planning Prize. The December award moves the college from planning to spending.",
+   "Penn State's mining engineering program is ranked second in the nation and sixth worldwide by QS, and first in the nation and ninth globally by the Academic Ranking of World Universities, according to Penn State News.",
+   "Analysis: For students, the most concrete changes are the money and the menu. Scholarships and paid summer research lower the cost of trying a field that few high school students have heard of, and a university-wide minor lets an engineering, chemistry or business student add minerals training without switching majors. What the announcements do not say is how many students Penn State expects to enroll or graduate as a result, so the doubling goal is a national target, not a published Penn State number. Whether the pipeline actually grows will show up in enrollment and graduation counts over the next two years.",
+   "Students interested in the new minors or certificates can watch the John and Willie Leone Family Department of Energy and Mineral Engineering, which houses the mining program, for details as the offerings launch."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$5M",
+    "note": "Penn State's PROSPECT Implementation Prize award"
+   },
+   "mid": "of",
+   "right": {
+    "name": "$70M",
+    "note": "awarded to 16 university mining programs on Dec. 17"
+   },
+   "facts": [
+    [
+     "Funder",
+     "U.S. Department of Energy, Office of Critical Minerals and Energy Innovation"
+    ],
+    [
+     "Program",
+     "PROSPECT Implementation Prize, Phase 1"
+    ],
+    [
+     "Share to undergraduates",
+     "More than half"
+    ],
+    [
+     "Majors covered",
+     "Mining, environmental systems, energy, materials science and engineering; geosciences"
+    ],
+    [
+     "National goal",
+     "Double related graduates within two years"
+    ],
+    [
+     "Earlier award",
+     "$1 million Planning Prize (October)"
+    ],
+    [
+     "Announced",
+     "Dec. 17-18, 2026"
+    ]
+   ],
+   "barsTitle": "U.S. mining engineering, by the numbers",
+   "bars": [
+    {
+     "k": "Schools awarded",
+     "v": 16
+    },
+    {
+     "k": "Schools at $5 million",
+     "v": 12
+    },
+    {
+     "k": "U.S. mining engineering graduates last year",
+     "v": 126
+    },
+    {
+     "k": "New mining engineers needed next decade",
+     "v": 6000
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Hosler Building Penn State",
+    "Deike Building Penn State",
+    "Penn State University Park campus"
+   ],
+   "alt": "A building on Penn State's University Park campus",
+   "caption": "Penn State's University Park campus, home of the College of Earth and Mineral Sciences (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Edge-grown contacts could let ultrathin transistors stack in 3D",
+    "text": "A team led by Saptarshi Das, Ackley Professor of Engineering, grew electrical contacts along the edges of atom-thin semiconductor sheets instead of on their surfaces, freeing space on the chip. They tested 200 transistors and built 20 inverters, and in a proof of concept one titanium nitride edge contact reached all three sheets in a stack. The work appeared in Nature Electronics.",
+    "source": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
+   },
+   {
+    "title": "Roy Awards honor six materials researchers",
+    "text": "The Materials Research Institute's 2026 Rustum and Della Roy Innovation in Materials Research Awards went to six researchers, from graduate students to early-career faculty. Their work ranges from hair-like brain sensors (Tao Zhou) and wafer-scale two-dimensional semiconductors (Chen Chen) to durable 3D-printed concrete for affordable housing (Hanbin Cheng).",
+    "source": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Department of Energy awards Penn State mining program $5 million (Dec. 18, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/department-energy-awards-penn-state-mining-program-5-million"
+   },
+   {
+    "name": "U.S. Department of Energy: Energy Department Awards $70 Million to Rebuild America's Critical Minerals Workforce (Dec. 17, 2026)",
+    "url": "https://www.energy.gov/node/4861957"
+   },
+   {
+    "name": "Penn State News: Energy Department plans investment in Penn State mining program (Aug. 12, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/energy-department-plans-investment-penn-state-mining-program"
+   },
+   {
+    "name": "WPSU: Penn State part of federal DOE program aimed at increasing grads in mining, critical minerals (Aug. 19, 2026)",
+    "url": "https://radio.wpsu.org/2026-08-19/penn-state-federal-doe-program-increasing-grads-mining-critical-minerals"
+   },
+   {
+    "name": "Penn State News: New way to connect ultrathin transistors could fit more computing power on a chip (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
+   },
+   {
+    "name": "Penn State News: 2026 Roy Awards honor research from brain sensors to 3D-printed concrete (Dec. 18, 2026)",
+    "url": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ]
+ },
+ {
   "id": "2026-12-18-students-justify-ai-use",
   "date": "2026-12-18",
   "section": "Discoveries",
