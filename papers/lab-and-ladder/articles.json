@@ -1,972 +1,1073 @@
 [
-  {
-    "id": "2026-12-20-flood-gauges-miss-trends",
-    "date": "2026-12-20",
-    "section": "Environment & Agriculture",
-    "headline": "Penn State model finds river gauges miss rising flood risk for half a billion people",
-    "dek": "Of the roughly 850 million people living where river floods are becoming more frequent, about 500 million are in places a typical stream gauge would not flag, a PNAS study reports.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "A Penn State-led team says the world's river gauges are quietly missing much of the change in flood risk. In a study published Dec. 7 in the Proceedings of the National Academy of Sciences, titled \"Strong yet hidden changes in riverine floods across the globe,\" the researchers estimate that about 850 million people live where river floods are becoming more frequent, and that roughly 500 million of them live in places where a typical gauge would not detect the trend. The work was led by Chaopeng Shen, professor of civil and environmental engineering at Penn State and the paper's corresponding author.",
-      "Penn State co-authors include Haoyu Ji, Jianna Martinez, now at Johns Hopkins, and Kathryn Lawson. Ming Pan of the Scripps Institution of Oceanography at UC San Diego also contributed.",
-      "## Why a single gauge is not enough",
-      "A stream gauge is a measuring station that records water height or streamflow at one segment of one river. Flood trends, however, can differ from reach to reach within the same basin, and year-to-year swings can hide a slow shift at any single point. According to Penn State News, gauges miss flood trends across the entire river basin about half of the time.",
-      "Coverage is also uneven. \"These gauges are in only a small fraction of the river systems on Earth,\" Shen said in the university's announcement. Most stations are concentrated in North America, Europe and South America, which leaves large parts of Africa and Asia with sparse records and, in ungauged reaches, essentially no flood prediction at all.",
-      "## How the team built the map",
-      "To see past those gaps, the researchers trained a hybrid model that combines physical hydrology with artificial intelligence on historical gauge records from 1980 to 2020. The model calculates \"flood density,\" the average number of days per year that a river reach exceeds its flood threshold, and then maps whether that number is rising or falling across 41,683 river basins, including reaches with no gauge. The team checked the model against regions that have dense gauge networks and reported that its predictions matched the observations.",
-      "\"The transformative idea here is to look at floods from a regional perspective,\" Shen said. He added that earlier models could not handle datasets this large. \"Just in the four decades we studied, climate patterns have changed substantially,\" he said.",
-      "## Who is exposed",
-      "The study names several large cities that sit in basins with hidden rising trends: Lagos, Guangzhou, Houston, Tampa and Baltimore, which together are home to more than 27 million people. The picture is not uniformly worse. The model shows decreasing flood frequency in the Congo Basin, western South America, northeastern Brazil, Central Asia and the southwestern United States.",
-      "Shen warned that falling frequency is not the same as falling danger. Penn State News reports that in regions where flood risk is decreasing, he expects a possible \"whiplash effect,\" in which the floods that still happen become much more intense as a warmer atmosphere produces longer, heavier storms.",
-      "## What it means for planners",
-      "The practical advice is direct. \"City planners should treat a flat record at one nearby gauge with caution,\" Shen said, according to the EurekAlert release. He said basin-wide maps can be used to update flood maps, stormwater design and zoning.",
-      "The authors are clear about the limits. The study looks only at historical data from 1980 to 2020 and does not forecast future floods, and its estimates are less certain where gauges are scarce. The team says it plans to add detail to the model and bring in current data so it can make projections. The data and code are publicly available on Zenodo, according to Nature World News.",
-      "Analysis: The finding reframes what looks like good news. A gauge that shows no change can be read as reassurance, but this study suggests that for hundreds of millions of people it is closer to a blind spot. For Pennsylvania communities that rely on a handful of long-running stations, the takeaway is that the absence of a trend in one record is not evidence that the river around them has stayed the same.",
-      "The research was funded by the U.S. National Science Foundation, the U.S. Department of Energy, the U.S. Army Corps of Engineers and NOAA's Cooperative Institute for Research to Operations in Hydrology."
+ {
+  "id": "2026-12-21-airbnb-data-predict-evictions",
+  "date": "2026-12-21",
+  "section": "Engineering & AI",
+  "headline": "Penn State model uses Airbnb listings to flag neighborhoods at high risk of eviction",
+  "dek": "With no federal eviction database, a Penn State-led team trained a machine-learning model on Airbnb and rent-burden data and found it could rank New York City neighborhoods by eviction risk.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Evictions are hard to prevent when nobody can say where they are happening. A Penn State-led team thinks short-term rental listings can help fill that gap. In a study published Oct. 21 in ACM Transactions on Intelligent Systems and Technology, titled \"Leveraging Airbnb Data to Predict Evictions in the United States under Lack of Ground-Truth Labels,\" the researchers describe a machine-learning model that uses Airbnb data and census rent figures to estimate which neighborhoods face the highest eviction risk. Penn State announced the work on Dec. 15.",
+   "The authors are J. Andrew Petersen, associate professor of marketing at the Penn State Smeal College of Business; Dongwon Lee, professor and Frymoyer Chair in the College of Information Sciences and Technology; and Anusha Abdulla and Maryam Tabar of the University of Texas at San Antonio. Tabar earned her Penn State doctorate in informatics in 2023, advised by Lee.",
+   "## The missing map",
+   "There is no federal eviction database in the United States, and the release notes that state-level restrictions limit what eviction data can be collected. \"In many places, public eviction data either does not exist or is difficult to gather,\" Petersen said. The need is real: citing the Federal Reserve, the release reports that \"nearly one in four renters fell behind on their rent at some point in 2025.\"",
+   "Without a map, help can land in the wrong place. Petersen argued that a federal agency handing out funds blind risks sending money to areas that need it less, so that \"the areas where it's needed the most are left behind.\"",
+   "## How the model works",
+   "The team pulled Airbnb data from Inside Airbnb covering four consecutive quarters ending in June 2023. Beyond counting listings, the model used price, availability and user feedback on listing locations. It paired those signals with a census proxy for rent burden: the share of households spending at least 30% of their income on rent.",
+   "The researchers first worked in New York City, which publishes eviction records, and laid grids of different sizes over the city, with squares ranging from a few city blocks to nearly a third of Central Park. They tested three established model families and then built a tailored version that clusters areas with similar characteristics and ranks them by risk using the rent-burden data. According to the release, \"the total number of listings in an area was the most valuable Airbnb data point for predicting evictions.\"",
+   "To test whether the approach travels, the team trained models on data from Boston, Seattle and Chicago and checked them against New York's real eviction records. Those models still worked, though with somewhat lower accuracy than training on New York itself.",
+   "## How good is it?",
+   "The release does not give a single accuracy number. It reports rank correlations between predicted and actual eviction levels that were \"strong to very strong\" at medium and large grid sizes and \"moderate\" at the smallest. In other words, the model is better at telling neighborhoods apart than individual blocks, and the authors say local training data gives the best results.",
+   "\"With this approach, basically all we need is the Airbnb data in those markets, along with publicly available Census data,\" Petersen said. The team suggests the output could feed a dashboard or heat map showing eviction-risk severity across neighborhoods, giving policymakers a way to target the millions of dollars in program funding, legal aid and counseling services available to help.",
+   "Analysis: The appeal is cost. Eviction court records are patchy and expensive to assemble, while Airbnb listings and census tables are already public. The catch is coverage. Airbnb activity is dense in big cities and thin elsewhere, which is why the smallest grids performed worst and why the method is likely strongest in exactly the urban markets that already have more data. The study also measures where evictions are concentrated, not why; Airbnb listings are a proxy signal, and the paper does not claim that short-term rentals cause evictions.",
+   "The research was funded by the U.S. National Science Foundation and a 2023 seed grant from Penn State's Center for Socially Responsible AI."
+  ],
+  "graphic": {
+   "left": {
+    "name": "1 in 4",
+    "note": "U.S. renters fell behind on rent at some point in 2025 (Federal Reserve)"
+   },
+   "mid": "but",
+   "right": {
+    "name": "0",
+    "note": "federal eviction databases to show where it happens"
+   },
+   "facts": [
+    [
+     "Journal",
+     "ACM Transactions on Intelligent Systems and Technology, Oct. 21, 2026"
     ],
-    "graphic": {
-      "left": {
-        "name": "850M",
-        "note": "people living where river floods are becoming more frequent"
-      },
-      "mid": "of whom",
-      "right": {
-        "name": "500M",
-        "note": "live where a typical gauge would miss the trend"
-      },
-      "facts": [
-        [
-          "Journal",
-          "PNAS, Dec. 7, 2026"
-        ],
-        [
-          "Basins mapped",
-          "41,683"
-        ],
-        [
-          "Data period",
-          "1980–2020"
-        ],
-        [
-          "Gauges miss basin-wide trends",
-          "About half the time"
-        ],
-        [
-          "Cities named",
-          "Lagos, Guangzhou, Houston, Tampa, Baltimore"
-        ]
-      ],
-      "barsTitle": "People affected (millions)",
-      "bars": [
-        {
-          "k": "Live where floods are rising",
-          "v": 850
-        },
-        {
-          "k": "Where a gauge would miss it",
-          "v": 500
-        },
-        {
-          "k": "In five named cities",
-          "v": 27
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "USGS stream gauge",
-        "river gauging station",
-        "river flood"
-      ],
-      "alt": "A river stream-gauging station beside flowing water",
-      "caption": "A river gauging station of the kind that records water levels at a single point (illustrative)."
-    },
-    "briefs": [
-      {
-        "title": "Model predicts where 3D-printed titanium parts will fail",
-        "text": "Materials scientists led by Allison Beese, with first author Erik Furton, built a model that uses data from simple test samples to predict where complex 3D-printed titanium brackets will break and how much load they can carry. It accounts for pore size and the stress around each pore, was validated on printed brackets and then run on more than 1,000 simulated ones. The study appeared Dec. 7 in Additive Manufacturing.",
-        "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
-      },
-      {
-        "title": "Roy Awards honor six materials researchers",
-        "text": "The Materials Research Institute's 2026 Rustum and Della Roy Innovation in Materials Research Awards went to six researchers in four categories, for work ranging from light-based computing and 3D-printed concrete to wafer-scale 2D semiconductors and soft bioelectronics. Winners were announced at Materials Day on Nov. 4; Penn State News reported them Dec. 18.",
-        "source": "https://www.psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
-      }
+    [
+     "Training city",
+     "New York City"
     ],
-    "sources": [
-      {
-        "name": "Penn State News: Flood patterns are changing — water monitoring gauges may miss warning signs (Dec. 7, 2026)",
-        "url": "https://www.psu.edu/news/research/story/flood-patterns-are-changing-water-monitoring-gauges-may-miss-warning-signs"
-      },
-      {
-        "name": "PNAS paper, DOI 10.1073/pnas.2627100123",
-        "url": "https://doi.org/10.1073/pnas.2627100123"
-      },
-      {
-        "name": "EurekAlert! news release",
-        "url": "https://www.eurekalert.org/news-releases/1154470"
-      },
-      {
-        "name": "Nature World News: About 500 million people live where river floods are rising (Dec. 8, 2026)",
-        "url": "https://www.natureworldnews.com/articles/74305/20261208/about-500-million-people-live-where-river-floods-are-rising-gauges-would-miss-it-study-finds.htm"
-      },
-      {
-        "name": "Penn State News: Model built on lab tests predicts how complex 3D-printed metal parts will fail",
-        "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
-      },
-      {
-        "name": "Penn State News: 2026 Roy Awards honor research from brain sensors to 3D-printed concrete",
-        "url": "https://www.psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
-      }
+    [
+     "Transfer tests",
+     "Boston, Seattle, Chicago"
+    ],
+    [
+     "Airbnb data",
+     "Four quarters ending June 2023"
+    ],
+    [
+     "Best predictor",
+     "Total listings in an area"
+    ],
+    [
+     "Rent-burden line",
+     "30% of income on rent"
     ]
+   ]
   },
-  {
-    "id": "2026-12-19-doe-5-million-mining-program",
-    "date": "2026-12-19",
-    "section": "Rankings & Campus",
-    "headline": "Energy Department awards Penn State $5 million to grow its mining and minerals pipeline",
-    "dek": "Penn State won one of twelve $5 million PROSPECT Implementation Prizes on Dec. 17, and more than half of its award will go directly to undergraduates in five mining and energy majors.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "The U.S. Department of Energy has awarded Penn State $5 million to expand the number of students and professionals trained for mining, minerals and energy careers. Energy Secretary Chris Wright and Assistant Secretary Audrey Robertson announced $70 million for 16 university mining programs on Thursday, Dec. 17, and Penn State News reported the university's share on Dec. 18. The money comes from the PROSPECT Implementation Prize, run by the department's Office of Critical Minerals and Energy Innovation.",
-      "PROSPECT stands for Providing Opportunities for Specialized Education in Critical Technologies. Its stated goal is ambitious: double the number of graduates with mining, minerals and supply chain degrees within two years.",
-      "## Where the money goes",
-      "According to Penn State News, more than half of the award will go directly to undergraduates in mining engineering, environmental systems engineering, energy engineering, materials science and engineering, and geosciences. The college plans to use the funds for scholarships, summer research, educational programs and recruiting events.",
-      "The award also pays for new credentials. Penn State says it will create a mineral processing and extractive metallurgy certificate and minor, a new online graduate certificate program and a vertically integrated research experience. A new mining engineering minor will be marketed to students across the university, not only in the College of Earth and Mineral Sciences.",
-      "Barbara Arnold, undergraduate program chair of mining engineering and professor of practice, said, \"This will help us provide even more opportunities to students that will enable them to succeed.\" She added that new and existing partners in industry and national laboratories will expand the pool of internships and jobs open to students.",
-      "John Mauro, interim John Leone Dean of the College of Earth and Mineral Sciences, framed the award around everyday technology: \"Critical minerals are essential to the technologies and infrastructure we rely on every day.\" Executive Vice President and Provost Fotis Sotiropoulos said, \"This initiative aligns strongly with Penn State's educational and research mission.\"",
-      "## A national bet on a small field",
-      "The Department of Energy split the $70 million among 16 schools. Twelve, including Penn State, Colorado School of Mines, Virginia Tech and West Virginia University, received $5 million each. Four, including Columbia University and the University of Texas at El Paso, received $2.5 million each. The department calls these awards Phase 1 of the Implementation Prize, and says Phase 2 submissions open June 23, 2027, and close July 19, 2027.",
-      "The department says the U.S. will need an estimated 6,000 new mining engineers over the next decade. The current supply is far smaller. During an August visit to University Park, Robertson told WPSU that 126 mining engineers graduated in the U.S. last year, compared with about 6,000 in China. \"We are at a crisis in our supply chain,\" she said.",
-      "Wright's statement put the effort in industrial terms: \"Critical minerals are the foundation of modern technology and American industry.\" The department describes PROSPECT, with up to $100 million committed overall, as its largest-ever workforce investment.",
-      "## How Penn State got here",
-      "The award is the third step this year. In August, the department announced up to $100 million for 14 accredited and two nearly accredited mining engineering programs, and Penn State's program, which dates to 1890, was among them. In October, Penn State received a $1 million PROSPECT Planning Prize. The December award moves the college from planning to spending.",
-      "Penn State's mining engineering program is ranked second in the nation and sixth worldwide by QS, and first in the nation and ninth globally by the Academic Ranking of World Universities, according to Penn State News.",
-      "Analysis: For students, the most concrete changes are the money and the menu. Scholarships and paid summer research lower the cost of trying a field that few high school students have heard of, and a university-wide minor lets an engineering, chemistry or business student add minerals training without switching majors. What the announcements do not say is how many students Penn State expects to enroll or graduate as a result, so the doubling goal is a national target, not a published Penn State number. Whether the pipeline actually grows will show up in enrollment and graduation counts over the next two years.",
-      "Students interested in the new minors or certificates can watch the John and Willie Leone Family Department of Energy and Mineral Engineering, which houses the mining program, for details as the offerings launch."
-    ],
-    "graphic": {
-      "left": {
-        "name": "$5M",
-        "note": "Penn State's PROSPECT Implementation Prize award"
-      },
-      "mid": "of",
-      "right": {
-        "name": "$70M",
-        "note": "awarded to 16 university mining programs on Dec. 17"
-      },
-      "facts": [
-        [
-          "Funder",
-          "U.S. Department of Energy, Office of Critical Minerals and Energy Innovation"
-        ],
-        [
-          "Program",
-          "PROSPECT Implementation Prize, Phase 1"
-        ],
-        [
-          "Share to undergraduates",
-          "More than half"
-        ],
-        [
-          "Majors covered",
-          "Mining, environmental systems, energy, materials science and engineering; geosciences"
-        ],
-        [
-          "National goal",
-          "Double related graduates within two years"
-        ],
-        [
-          "Earlier award",
-          "$1 million Planning Prize (October)"
-        ],
-        [
-          "Announced",
-          "Dec. 17-18, 2026"
-        ]
-      ],
-      "barsTitle": "U.S. mining engineering, by the numbers",
-      "bars": [
-        {
-          "k": "Schools awarded",
-          "v": 16
-        },
-        {
-          "k": "Schools at $5 million",
-          "v": 12
-        },
-        {
-          "k": "U.S. mining engineering graduates last year",
-          "v": 126
-        },
-        {
-          "k": "New mining engineers needed next decade",
-          "v": 6000
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Hosler Building Penn State",
-        "Deike Building Penn State",
-        "Penn State University Park campus"
-      ],
-      "alt": "A building on Penn State's University Park campus",
-      "caption": "Penn State's University Park campus, home of the College of Earth and Mineral Sciences (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Edge-grown contacts could let ultrathin transistors stack in 3D",
-        "text": "A team led by Saptarshi Das, Ackley Professor of Engineering, grew electrical contacts along the edges of atom-thin semiconductor sheets instead of on their surfaces, freeing space on the chip. They tested 200 transistors and built 20 inverters, and in a proof of concept one titanium nitride edge contact reached all three sheets in a stack. The work appeared in Nature Electronics.",
-        "source": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
-      },
-      {
-        "title": "Roy Awards honor six materials researchers",
-        "text": "The Materials Research Institute's 2026 Rustum and Della Roy Innovation in Materials Research Awards went to six researchers, from graduate students to early-career faculty. Their work ranges from hair-like brain sensors (Tao Zhou) and wafer-scale two-dimensional semiconductors (Chen Chen) to durable 3D-printed concrete for affordable housing (Hanbin Cheng).",
-        "source": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State News: Department of Energy awards Penn State mining program $5 million (Dec. 18, 2026)",
-        "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/department-energy-awards-penn-state-mining-program-5-million"
-      },
-      {
-        "name": "U.S. Department of Energy: Energy Department Awards $70 Million to Rebuild America's Critical Minerals Workforce (Dec. 17, 2026)",
-        "url": "https://www.energy.gov/node/4861957"
-      },
-      {
-        "name": "Penn State News: Energy Department plans investment in Penn State mining program (Aug. 12, 2026)",
-        "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/energy-department-plans-investment-penn-state-mining-program"
-      },
-      {
-        "name": "WPSU: Penn State part of federal DOE program aimed at increasing grads in mining, critical minerals (Aug. 19, 2026)",
-        "url": "https://radio.wpsu.org/2026-08-19/penn-state-federal-doe-program-increasing-grads-mining-critical-minerals"
-      },
-      {
-        "name": "Penn State News: New way to connect ultrathin transistors could fit more computing power on a chip (Dec. 17, 2026)",
-        "url": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
-      },
-      {
-        "name": "Penn State News: 2026 Roy Awards honor research from brain sensors to 3D-printed concrete (Dec. 18, 2026)",
-        "url": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
-      }
-    ]
+  "image": {
+   "queries": [
+    "New York City apartment buildings",
+    "Brooklyn brownstones",
+    "New York City skyline"
+   ],
+   "alt": "Rows of apartment buildings in New York City",
+   "caption": "Apartment buildings in New York City, where the model was trained on public eviction records (file photo)."
   },
-  {
-    "id": "2026-12-18-students-justify-ai-use",
-    "date": "2026-12-18",
-    "section": "Discoveries",
-    "headline": "Penn State study maps 23 ways college students justify using AI on their writing",
-    "dek": "Interviews with 20 students found 23 distinct justifications for using generative AI, and 16 of the 20 changed their reasoning mid-interview, a Penn State IST study reports.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "When does using AI on a college paper cross the line? For many students, the answer depends less on the syllabus than on their own reasoning, according to a study led by Penn State College of Information Sciences and Technology doctoral student Jiyoon Kim. The paper was presented in October at the 2026 Conference on AI, Ethics and Society (AIES), which the Association for the Advancement of Artificial Intelligence and the Association for Computing Machinery organize, and is published in the conference proceedings. Penn State News described the work on Dec. 16.",
-      "The researchers interviewed 20 students from universities across the United States. Twelve of them also shared their AI chat histories, syllabi and submitted assignments, so the team could compare what students said with what they actually did. From those conversations, the researchers catalogued 23 distinct ways students justified using generative AI in academic writing, including in cases where they knew it might break course rules.",
-      "## Twenty-three justifications",
-      "Some of the reasons were practical. Students said AI saved time or helped them juggle competing deadlines. Some called blanket bans unrealistic, and some argued that knowing how to use AI is itself a career skill. Others made arguments about authorship: that AI-written text is not plagiarism because it synthesizes many sources and no single author loses credit, or that the output becomes their own because they steered it with prompts.",
-      "Kim said that whether a policy is clear or vague, \"many students end up deciding for themselves what is acceptable.\" The chat logs showed a common pattern: many students gave the AI the assignment and its rubric, then used the first draft it produced as a starting point.",
-      "The reasoning was also unstable. Sixteen of the 20 students revised their explanations during the interviews, sometimes holding conflicting views at the same time.",
-      "## Five places where rules and behavior split",
-      "The team identified five points where expectations and behavior can diverge: what the instructor intends, what the formal policy says, how the student interprets that policy, what the student personally believes is appropriate, and what the student actually does. An instructor might mean for AI to help with brainstorming but not drafting, while a syllabus line saying AI can \"generate ideas\" is read as permission to use AI-written text. Students may also not know a policy exists, misremember it or find it too strict.",
-      "\"I do not interpret our findings as a moral failure on students' parts,\" Kim said, framing the problem as systemic. Her recommendation is aimed at institutions: \"Universities need to clearly explain the educational reasoning behind course learning goals and AI policies.\" Co-authors were John M. Carroll, distinguished professor emeritus in the College of IST; Kentaro Toyama of the University of Michigan; and Sangmi Kim of the University of Miami. Penn State funded the research.",
-      "The study is small and qualitative, so it maps the kinds of reasoning students use rather than measuring how common each one is across campuses.",
-      "## A different approach in Penn State's physics courses",
-      "Across campus, the Eberly College of Science is testing what an AI built around learning goals looks like. In a Dec. 14 Q&A, physics faculty described QUANTA, an AI tutor hosted as a web app on a Penn State server. Students can type questions, write equations on a digital whiteboard, upload a photo or use a camera while working on paper. Each course adds an instructor layer with its goals, schedule, exam topics and homework with answers, which Sarah Shandera, professor of physics, said gives the tutor \"a lot of context to work with.\"",
-      "The design goal is coaching rather than answering. Chatbots \"usually just give answers, which is exactly what a teacher should not do,\" said Louis Leblond, teaching professor of physics. The tool is being piloted in three courses: an introductory course taught by Eric Hudson, an upper-level quantum physics course taught by Shandera and a graduate quantum mechanics course taught by Leblond, with a larger course planned for spring. It is optional, instructors cannot see student conversations, and unless students opt in to share transcripts for research, \"everything is private and nothing is collected or used to train AI models,\" Leblond said. The team plans to survey students on when they used it, whether it helped and how use relates to performance.",
-      "Analysis: Read together, the two projects point at the same gap from opposite ends. The IST study suggests students fill vague or unexplained AI rules with their own logic, often under deadline pressure. QUANTA is an attempt to build the course's intent into the tool itself. Whether that changes behavior is still an open question; the physics team's planned semester-long surveys will be the first evidence."
+  "briefs": [
+   {
+    "title": "Gut parasite cuts a pollinator's heat tolerance by almost 20 degrees",
+    "text": "Horned-face bees infected with the gut parasite Crithidia mellificae lost motor coordination at 92°F, while healthy bees held out until 112°F, a study co-authored by Penn State entomologist Ed Rajotte reports in ISME Host Microbe. With heat and infection combined, metabolic rate rose 17.5-fold over healthy bees at room temperature. The authors note some experiments had small samples.",
+    "source": "https://www.psu.edu/news/agricultural-sciences/story/infection-common-parasite-may-affect-bees-survival-climate-warms"
+   },
+   {
+    "title": "Local officials see the Christmas tree as the inclusive display",
+    "text": "In a survey of 1,036 Pennsylvania municipal officials, about 70% preferred a standalone Christmas tree as their town's holiday display, a preference that held across Republicans and Democrats, Penn State sociologist Gary Adler and colleagues report in the American Sociological Review.",
+    "source": "https://www.psu.edu/news/research/story/christmas-tree-inclusive-holiday-symbol-local-governments-researchers-find"
+   }
+  ],
+  "sources": [
+   {
+    "name": "EurekAlert! / Penn State news release: Airbnb data may help predict evictions, researchers find (Dec. 15, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1156194"
+   },
+   {
+    "name": "ACM TIST paper, DOI 10.1145/3859245",
+    "url": "https://doi.org/10.1145/3859245"
+   },
+   {
+    "name": "Penn State News: Infection with common parasite may affect bees' survival as climate warms (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/infection-common-parasite-may-affect-bees-survival-climate-warms"
+   },
+   {
+    "name": "Penn State News: Christmas tree inclusive holiday symbol for local governments, researchers find (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/research/story/christmas-tree-inclusive-holiday-symbol-local-governments-researchers-find"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-flood-gauges-miss-trends",
+  "date": "2026-12-20",
+  "section": "Environment & Agriculture",
+  "headline": "Penn State model finds river gauges miss rising flood risk for half a billion people",
+  "dek": "Of the roughly 850 million people living where river floods are becoming more frequent, about 500 million are in places a typical stream gauge would not flag, a PNAS study reports.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A Penn State-led team says the world's river gauges are quietly missing much of the change in flood risk. In a study published Dec. 7 in the Proceedings of the National Academy of Sciences, titled \"Strong yet hidden changes in riverine floods across the globe,\" the researchers estimate that about 850 million people live where river floods are becoming more frequent, and that roughly 500 million of them live in places where a typical gauge would not detect the trend. The work was led by Chaopeng Shen, professor of civil and environmental engineering at Penn State and the paper's corresponding author.",
+   "Penn State co-authors include Haoyu Ji, Jianna Martinez, now at Johns Hopkins, and Kathryn Lawson. Ming Pan of the Scripps Institution of Oceanography at UC San Diego also contributed.",
+   "## Why a single gauge is not enough",
+   "A stream gauge is a measuring station that records water height or streamflow at one segment of one river. Flood trends, however, can differ from reach to reach within the same basin, and year-to-year swings can hide a slow shift at any single point. According to Penn State News, gauges miss flood trends across the entire river basin about half of the time.",
+   "Coverage is also uneven. \"These gauges are in only a small fraction of the river systems on Earth,\" Shen said in the university's announcement. Most stations are concentrated in North America, Europe and South America, which leaves large parts of Africa and Asia with sparse records and, in ungauged reaches, essentially no flood prediction at all.",
+   "## How the team built the map",
+   "To see past those gaps, the researchers trained a hybrid model that combines physical hydrology with artificial intelligence on historical gauge records from 1980 to 2020. The model calculates \"flood density,\" the average number of days per year that a river reach exceeds its flood threshold, and then maps whether that number is rising or falling across 41,683 river basins, including reaches with no gauge. The team checked the model against regions that have dense gauge networks and reported that its predictions matched the observations.",
+   "\"The transformative idea here is to look at floods from a regional perspective,\" Shen said. He added that earlier models could not handle datasets this large. \"Just in the four decades we studied, climate patterns have changed substantially,\" he said.",
+   "## Who is exposed",
+   "The study names several large cities that sit in basins with hidden rising trends: Lagos, Guangzhou, Houston, Tampa and Baltimore, which together are home to more than 27 million people. The picture is not uniformly worse. The model shows decreasing flood frequency in the Congo Basin, western South America, northeastern Brazil, Central Asia and the southwestern United States.",
+   "Shen warned that falling frequency is not the same as falling danger. Penn State News reports that in regions where flood risk is decreasing, he expects a possible \"whiplash effect,\" in which the floods that still happen become much more intense as a warmer atmosphere produces longer, heavier storms.",
+   "## What it means for planners",
+   "The practical advice is direct. \"City planners should treat a flat record at one nearby gauge with caution,\" Shen said, according to the EurekAlert release. He said basin-wide maps can be used to update flood maps, stormwater design and zoning.",
+   "The authors are clear about the limits. The study looks only at historical data from 1980 to 2020 and does not forecast future floods, and its estimates are less certain where gauges are scarce. The team says it plans to add detail to the model and bring in current data so it can make projections. The data and code are publicly available on Zenodo, according to Nature World News.",
+   "Analysis: The finding reframes what looks like good news. A gauge that shows no change can be read as reassurance, but this study suggests that for hundreds of millions of people it is closer to a blind spot. For Pennsylvania communities that rely on a handful of long-running stations, the takeaway is that the absence of a trend in one record is not evidence that the river around them has stayed the same.",
+   "The research was funded by the U.S. National Science Foundation, the U.S. Department of Energy, the U.S. Army Corps of Engineers and NOAA's Cooperative Institute for Research to Operations in Hydrology."
+  ],
+  "graphic": {
+   "left": {
+    "name": "850M",
+    "note": "people living where river floods are becoming more frequent"
+   },
+   "mid": "of whom",
+   "right": {
+    "name": "500M",
+    "note": "live where a typical gauge would miss the trend"
+   },
+   "facts": [
+    [
+     "Journal",
+     "PNAS, Dec. 7, 2026"
     ],
-    "graphic": {
-      "left": {
-        "name": "23",
-        "note": "distinct justifications students gave for AI use"
-      },
-      "mid": "from",
-      "right": {
-        "name": "20",
-        "note": "college students interviewed"
-      },
-      "facts": [
-        [
-          "Lead author",
-          "Jiyoon Kim, doctoral student, Penn State College of IST"
-        ],
-        [
-          "Venue",
-          "2026 Conference on AI, Ethics and Society (AIES)"
-        ],
-        [
-          "Method",
-          "Interviews plus AI chat histories, syllabi and assignments"
-        ],
-        [
-          "Chat logs reviewed",
-          "12 of 20 students"
-        ],
-        [
-          "Funding",
-          "Penn State"
-        ],
-        [
-          "Announced",
-          "Dec. 16, 2026"
-        ]
-      ],
-      "barsTitle": "What the study counted",
-      "bars": [
-        {
-          "k": "Students interviewed",
-          "v": 20
-        },
-        {
-          "k": "Distinct justifications",
-          "v": 23
-        },
-        {
-          "k": "Changed reasoning mid-interview",
-          "v": 16
-        },
-        {
-          "k": "Shared chat histories",
-          "v": 12
-        },
-        {
-          "k": "Divergence points",
-          "v": 5
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Westgate Building Penn State",
-        "Penn State IST building",
-        "Pattee Library Penn State"
-      ],
-      "alt": "A Penn State academic building on the University Park campus",
-      "caption": "Penn State's University Park campus, home of the College of Information Sciences and Technology (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Dried-out tardigrades could last a millennium on Mars, study estimates",
-        "text": "Researchers including Penn State Altoona microbiologist Corien Bakermans exposed nearly 6,000 dehydrated tardigrades to Martian regolith simulant, UV radiation and a simulated carbon dioxide atmosphere for 28 days. The atmosphere had no significant effect, while radiation and regolith reduced survival. The team estimates dormant, UV-shielded tardigrades could survive more than 1,000 years on Mars. The study appeared in Astrobiology.",
-        "source": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
-      },
-      {
-        "title": "Simple lab tests predict how complex 3D-printed metal parts fail",
-        "text": "A model built by Allison Beese, professor of materials science and engineering and mechanical engineering, and Erik Furton, who earned his doctorate in 2025, combines pore size with local stress to predict failure in complex 3D-printed metal parts. Validated on printed titanium brackets, it showed pores reduced strength and consistency in complex parts while barely affecting simple test coupons. The work, funded by the Office of Naval Research, was published in Additive Manufacturing.",
-        "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
-      }
+    [
+     "Basins mapped",
+     "41,683"
     ],
-    "sources": [
-      {
-        "name": "Penn State News: Beliefs versus behavior: Study reveals how students justify AI use (Dec. 16, 2026)",
-        "url": "https://www.psu.edu/news/information-sciences-and-technology/story/beliefs-versus-behavior-study-reveals-how-students-0"
-      },
-      {
-        "name": "Penn State News: Q&A: Penn State team builds AI tutor to help physics students study (Dec. 14, 2026)",
-        "url": "https://www.psu.edu/news/eberly-college-science/story/qa-penn-state-team-builds-ai-tutor-help-physics-students-study"
-      },
-      {
-        "name": "Penn State News: Dehydrated 'water bears' may be able to survive a millennium on Mars (Dec. 2, 2026)",
-        "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
-      },
-      {
-        "name": "Penn State News: Model built on lab tests predicts how complex 3D-printed metal parts will fail (Dec. 7, 2026)",
-        "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
-      }
+    [
+     "Data period",
+     "1980–2020"
+    ],
+    [
+     "Gauges miss basin-wide trends",
+     "About half the time"
+    ],
+    [
+     "Cities named",
+     "Lagos, Guangzhou, Houston, Tampa, Baltimore"
     ]
+   ],
+   "barsTitle": "People affected (millions)",
+   "bars": [
+    {
+     "k": "Live where floods are rising",
+     "v": 850
+    },
+    {
+     "k": "Where a gauge would miss it",
+     "v": 500
+    },
+    {
+     "k": "In five named cities",
+     "v": 27
+    }
+   ]
   },
-  {
-    "id": "2026-12-17-pittsburgh-connect-networking-summit",
-    "date": "2026-12-17",
-    "section": "Careers & Internships",
-    "headline": "Pittsburgh Connect summit puts 100-plus Penn State students in front of regional employers",
-    "dek": "The fourth annual Pittsburgh Connect networking summit drew more than 100 students from seven Penn State campuses to meet employers from 84 Lumber and PPG to UPMC and the FBI.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "More than 100 Penn State students from seven campuses spent part of their fall break in Pittsburgh at the fourth annual Pittsburgh Connect: Penn State Student Networking Summit, according to a Dec. 16 report from the Franco Harris Pittsburgh Center at Penn State. The center co-hosted the event with Penn State Career Services, and Pittsburgh Mayor Corey O'Connor welcomed the students.",
-      "The format was simple: a morning of workshops, then face time with people who hire. The report lists a cross-section of Western Pennsylvania's largest employers among the participants, including 84 Lumber, American Eagle Outfitters, Carnegie Museums, DICK'S Sporting Goods, First National Bank, Highmark Health, the FBI, the Pittsburgh Penguins, PPG, UPMC, U.S. Steel and Westinghouse Electric.",
-      "## Three workshops before the handshakes",
-      "Before the one-on-one conversations, students sat through three career development sessions, each run by a different Penn State office. Penn State Behrend Career Services taught \"Networking 101.\" Penn State Alumni Career Services ran \"You Got the Offer! Now What?\", a session on evaluating job offers and negotiating salary. Penn State Career Services led \"Are You Career Ready?\", built around the eight career readiness competencies defined by the National Association of Colleges and Employers (NACE).",
-      "Those eight competencies are critical thinking, communication, teamwork, leadership, professionalism, career and self development, technology, and equity and inclusion, according to NACE's framework as published by university career offices. Many campus career centers, including Penn State's, use the list as a shared vocabulary with employers about what \"career ready\" means.",
-      "The Penn State Alumni Association's Greater Pittsburgh Chapter added a practical perk: a headshot photo station, so students left with a professional profile picture as well as contacts.",
-      "## Not only corporate recruiters",
-      "The summit was not limited to large companies. Students also met community and professional organizations, among them 412 Food Rescue, Literacy Pittsburgh, Tree Pittsburgh and Pittsburgh Young Professionals, along with Penn State Alumni Career Services, which serves graduates after they leave campus.",
-      "One student quoted in the report, Ashlin Knox, said she \"gained confidence and understanding on how to navigate professional conversations.\"",
-      "The center's own figures are not fully consistent. A \"by the numbers\" summary in the report lists 20-plus employers, while the body text says students met representatives from more than 30 employers and organizations. The gap likely reflects whether nonprofits and alumni groups are counted alongside companies, but the report does not say, so Lab & Ladder uses \"more than 20 employers\" as the conservative figure. The report also does not name the seven campuses represented.",
-      "## Why Pittsburgh",
-      "The host venue matters to the pitch. The Franco Harris Pittsburgh Center sits in the Energy Innovation Center at 1435 Bedford Ave. and says it exists to make Penn State's land-grant mission visible and active in Western Pennsylvania. Penn State renamed the location in December 2023 to honor Franco Harris, who played for Penn State from 1968 to 1971 and went on to play 12 seasons with the Pittsburgh Steelers. Beyond career events, the center houses Penn State Outreach programs such as City Semester, an immersive semester that pairs coursework with community-based internships in the city.",
-      "Analysis: For students at campuses far from a major metro, a single day in Pittsburgh compresses what would otherwise be weeks of cold applications into a room of recruiters. The mix on the employer list, from health systems and banks to manufacturing, retail, a pro hockey team and a federal law enforcement agency, mirrors the region's economy and suggests the event is useful well beyond business majors. What the report does not provide are outcomes: it gives no count of interviews, internships or offers that followed, which would be the real test of whether a networking summit pays off.",
-      "## What students can do now",
-      "Students who missed the fall event can find Penn State's career fair calendars through their college and campus career offices; Penn State Career Services is the umbrella office that co-ran this summit. Alumni can use Penn State Alumni Career Services, which also taught at the event."
-    ],
-    "graphic": {
-      "left": {
-        "name": "100+",
-        "note": "Penn State students who attended"
-      },
-      "mid": "from",
-      "right": {
-        "name": "7",
-        "note": "Penn State campuses represented"
-      },
-      "facts": [
-        [
-          "Event",
-          "Pittsburgh Connect: Penn State Student Networking Summit"
-        ],
-        [
-          "Edition",
-          "4th annual"
-        ],
-        [
-          "When",
-          "Fall break 2026"
-        ],
-        [
-          "Hosts",
-          "Franco Harris Pittsburgh Center and Penn State Career Services"
-        ],
-        [
-          "Venue",
-          "Energy Innovation Center, 1435 Bedford Ave."
-        ],
-        [
-          "Welcome",
-          "Pittsburgh Mayor Corey O'Connor"
-        ]
-      ],
-      "barsTitle": "Pittsburgh Connect by the numbers",
-      "bars": [
-        {
-          "k": "Students",
-          "v": 100
-        },
-        {
-          "k": "Employers (minimum)",
-          "v": 20
-        },
-        {
-          "k": "Campuses",
-          "v": 7
-        },
-        {
-          "k": "Workshops",
-          "v": 3
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Energy Innovation Center Pittsburgh",
-        "Pittsburgh Strip District",
-        "Pittsburgh skyline"
-      ],
-      "alt": "The Energy Innovation Center building in Pittsburgh, home of the Franco Harris Pittsburgh Center at Penn State",
-      "caption": "Pittsburgh's Energy Innovation Center, which houses the Franco Harris Pittsburgh Center at Penn State (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Penn State brings AI farm tool and VR solar tour to the Farm Show",
-        "text": "At the Pennsylvania Farm Show in Harrisburg, Jan. 9-16, 2027, Penn State's Innovation Space booth will feature Tilva, an AI-powered Penn State Extension tool, a GIS touchscreen for designing farm best management practices, a 360-degree milking demonstration on Jan. 13 and a virtual reality tour of a solar array on Jan. 14. More than 100 College of Agricultural Sciences faculty and staff are involved.",
-        "source": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
-      },
-      {
-        "title": "Real research in intro science courses, at scale",
-        "text": "The Eberly College of Science now runs 10 course-based undergraduate research experience (CURE) courses across five departments. The biology First-year Research Initiative enrolls more than 100 students a year with roughly one instructor per four students. \"Course-based Undergraduate Research Experiences, or CURE courses, make research experiences accessible at scale,\" said associate dean Jennelle Malcos.",
-        "source": "https://www.psu.edu/news/eberly-college-science/story/research-scale-students-design-answer-scientific-questions-classroom"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Franco Harris Pittsburgh Center at Penn State: Pittsburgh Connect brings more than 100 Penn State students together with Pittsburgh employers and community partners (Dec. 16, 2026)",
-        "url": "https://pittsburgh.center.psu.edu/news/pittsburgh-connect-brings-more-than-100-penn-state-students-together-with-pittsburgh-employers-and-community-partners/"
-      },
-      {
-        "name": "Franco Harris Pittsburgh Center at Penn State: Our Legacy and Impact",
-        "url": "https://pittsburgh.center.psu.edu/about-us/our-impact"
-      },
-      {
-        "name": "Penn State News: Penn State renames Pittsburgh center location in honor of Franco Harris (Dec. 12, 2023)",
-        "url": "https://www.psu.edu/news/outreach/story/penn-state-renames-pittsburgh-center-location-honor-franco-harris"
-      },
-      {
-        "name": "Michigan State University Career Services Network: NACE Career Readiness Competencies",
-        "url": "https://careernetwork.msu.edu/resources/nace-career-readiness-competencies/"
-      },
-      {
-        "name": "Penn State News: Penn State to showcase agricultural innovations at 2027 Pennsylvania Farm Show (Dec. 16, 2026)",
-        "url": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
-      },
-      {
-        "name": "Penn State News: Research at scale: Students design, answer scientific questions in the classroom (Dec. 9, 2026)",
-        "url": "https://www.psu.edu/news/eberly-college-science/story/research-scale-students-design-answer-scientific-questions-classroom"
-      }
-    ]
+  "image": {
+   "queries": [
+    "USGS stream gauge",
+    "river gauging station",
+    "river flood"
+   ],
+   "alt": "A river stream-gauging station beside flowing water",
+   "caption": "A river gauging station of the kind that records water levels at a single point (illustrative)."
   },
-  {
-    "id": "2026-12-16-selenoprotein-w-gut-inflammation",
-    "date": "2026-12-16",
-    "section": "Health & Medicine",
-    "headline": "Selenium-built protein helps immune cells switch off gut inflammation, Penn State mouse study finds",
-    "dek": "In mice and human immune cells, selenoprotein W let macrophages clear dead cells and turn on COX-1, an enzyme long dismissed as \"housekeeping\"; without it, colitis did not resolve.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "A protein the body builds from selenium, a trace mineral in Brazil nuts, seafood and eggs, acts as a switch that helps immune cells end inflammation in the gut, according to Penn State researchers. The study, led by first author Tai-Jung Lee and senior author K. Sandeep Prabhu, was published Dec. 11 in the journal Science Advances under the title \"Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation.\"",
-      "The work is preclinical. It was done in human immune cells and in mice, including a mouse model of colitis, with a supporting look at publicly available tissue data from people with ulcerative colitis. The published summaries do not give sample sizes.",
-      "## Calming is not the same as finishing",
-      "Most anti-inflammatory drugs aim to turn inflammation down. Prabhu's group studies the other half of the process: how the body brings an inflammatory episode to a close and returns tissue to normal. \"Addressing inflammation involves understanding both how to reduce it and how to resolve the inflammatory state,\" said Prabhu, head of the Department of Veterinary and Biomedical Sciences and the John T. and Paige S. Smith professor of immunology and molecular toxicology. \"These are two distinct, complex processes in the body.\"",
-      "The cells at the center of the study are macrophages, the immune system's cleanup crew. During resolution, a macrophage's membrane forms a temporary \"cup\" around a dead cell and swallows it, clearing debris and recycling cellular material. Biologists call this efferocytosis.",
-      "## What the team found",
-      "According to Penn State's announcement, selenoprotein W regulates a protein called Rac1, which helps macrophages build those cups. That step, in turn, switches on COX-1, an enzyme that produces anti-inflammatory molecules. COX-1 is a close relative of the enzyme that ibuprofen blocks, and it \"had largely been written off as an unimportant housekeeping enzyme,\" the release said.",
-      "\"It turns out that without COX-1, you're not going to resolve inflammation,\" Prabhu said.",
-      "The mouse results point the same way. In the colitis model, when macrophages did not express selenoprotein W, gut inflammation remained unresolved, the researchers reported.",
-      "The human data were observational. In publicly available tissue samples from ulcerative colitis patients, lower levels of selenoprotein W and COX-1 were associated with active disease rather than remission. That is a correlation, not proof that the protein drives recovery in people.",
-      "Prabhu's group has seen similar pathways in other settings, including leukemia and infection models, according to the reports on the study. The trigger for inflammation differed across those models, but the mechanism, he said, \"isn't just specific to a certain stimulus,\" adding that \"inflammation is one of the most fundamental organismal phenomena that happens in every disease.\"",
-      "## Why it matters, and what it does not show",
-      "Inflammatory bowel disease, which includes ulcerative colitis, affects up to three million people in the United States, according to the Centers for Disease Control and Prevention. Current treatments largely suppress inflammation. Prabhu sees resolution as a separate target. \"If we can understand these mechanisms, we may have a much better cure for some inflammatory diseases,\" he said. \"We could be more specific and pinpoint the cause rather than just treat the symptom with drugs that may have side effects.\"",
-      "Analysis: The finding does not mean that eating more Brazil nuts or taking selenium supplements will heal colitis, and the researchers do not claim that. The study shows a mechanism in cells and mice; no human trial was involved. Its more interesting implication is conceptual: an enzyme long treated as background machinery turns out to have a job in ending inflammation, which may matter for how future drugs are designed around the COX family. Prabhu has said a therapy targeting the pathway would require more research.",
-      "Next, the team plans to keep investigating the specific signaling mechanisms by which selenoproteins regulate inflammation in macrophages.",
-      "The 14-author paper was funded by the National Institutes of Health's National Institute of Diabetes and Digestive and Kidney Diseases (awards DK077152 and DK119865) and by U.S. Department of Agriculture National Institute of Food and Agriculture Hatch projects (PEN04932 and PEN04948)."
+  "briefs": [
+   {
+    "title": "Model predicts where 3D-printed titanium parts will fail",
+    "text": "Materials scientists led by Allison Beese, with first author Erik Furton, built a model that uses data from simple test samples to predict where complex 3D-printed titanium brackets will break and how much load they can carry. It accounts for pore size and the stress around each pore, was validated on printed brackets and then run on more than 1,000 simulated ones. The study appeared Dec. 7 in Additive Manufacturing.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   },
+   {
+    "title": "Roy Awards honor six materials researchers",
+    "text": "The Materials Research Institute's 2026 Rustum and Della Roy Innovation in Materials Research Awards went to six researchers in four categories, for work ranging from light-based computing and 3D-printed concrete to wafer-scale 2D semiconductors and soft bioelectronics. Winners were announced at Materials Day on Nov. 4; Penn State News reported them Dec. 18.",
+    "source": "https://www.psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Flood patterns are changing — water monitoring gauges may miss warning signs (Dec. 7, 2026)",
+    "url": "https://www.psu.edu/news/research/story/flood-patterns-are-changing-water-monitoring-gauges-may-miss-warning-signs"
+   },
+   {
+    "name": "PNAS paper, DOI 10.1073/pnas.2627100123",
+    "url": "https://doi.org/10.1073/pnas.2627100123"
+   },
+   {
+    "name": "EurekAlert! news release",
+    "url": "https://www.eurekalert.org/news-releases/1154470"
+   },
+   {
+    "name": "Nature World News: About 500 million people live where river floods are rising (Dec. 8, 2026)",
+    "url": "https://www.natureworldnews.com/articles/74305/20261208/about-500-million-people-live-where-river-floods-are-rising-gauges-would-miss-it-study-finds.htm"
+   },
+   {
+    "name": "Penn State News: Model built on lab tests predicts how complex 3D-printed metal parts will fail",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   },
+   {
+    "name": "Penn State News: 2026 Roy Awards honor research from brain sensors to 3D-printed concrete",
+    "url": "https://www.psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-19-doe-5-million-mining-program",
+  "date": "2026-12-19",
+  "section": "Rankings & Campus",
+  "headline": "Energy Department awards Penn State $5 million to grow its mining and minerals pipeline",
+  "dek": "Penn State won one of twelve $5 million PROSPECT Implementation Prizes on Dec. 17, and more than half of its award will go directly to undergraduates in five mining and energy majors.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "The U.S. Department of Energy has awarded Penn State $5 million to expand the number of students and professionals trained for mining, minerals and energy careers. Energy Secretary Chris Wright and Assistant Secretary Audrey Robertson announced $70 million for 16 university mining programs on Thursday, Dec. 17, and Penn State News reported the university's share on Dec. 18. The money comes from the PROSPECT Implementation Prize, run by the department's Office of Critical Minerals and Energy Innovation.",
+   "PROSPECT stands for Providing Opportunities for Specialized Education in Critical Technologies. Its stated goal is ambitious: double the number of graduates with mining, minerals and supply chain degrees within two years.",
+   "## Where the money goes",
+   "According to Penn State News, more than half of the award will go directly to undergraduates in mining engineering, environmental systems engineering, energy engineering, materials science and engineering, and geosciences. The college plans to use the funds for scholarships, summer research, educational programs and recruiting events.",
+   "The award also pays for new credentials. Penn State says it will create a mineral processing and extractive metallurgy certificate and minor, a new online graduate certificate program and a vertically integrated research experience. A new mining engineering minor will be marketed to students across the university, not only in the College of Earth and Mineral Sciences.",
+   "Barbara Arnold, undergraduate program chair of mining engineering and professor of practice, said, \"This will help us provide even more opportunities to students that will enable them to succeed.\" She added that new and existing partners in industry and national laboratories will expand the pool of internships and jobs open to students.",
+   "John Mauro, interim John Leone Dean of the College of Earth and Mineral Sciences, framed the award around everyday technology: \"Critical minerals are essential to the technologies and infrastructure we rely on every day.\" Executive Vice President and Provost Fotis Sotiropoulos said, \"This initiative aligns strongly with Penn State's educational and research mission.\"",
+   "## A national bet on a small field",
+   "The Department of Energy split the $70 million among 16 schools. Twelve, including Penn State, Colorado School of Mines, Virginia Tech and West Virginia University, received $5 million each. Four, including Columbia University and the University of Texas at El Paso, received $2.5 million each. The department calls these awards Phase 1 of the Implementation Prize, and says Phase 2 submissions open June 23, 2027, and close July 19, 2027.",
+   "The department says the U.S. will need an estimated 6,000 new mining engineers over the next decade. The current supply is far smaller. During an August visit to University Park, Robertson told WPSU that 126 mining engineers graduated in the U.S. last year, compared with about 6,000 in China. \"We are at a crisis in our supply chain,\" she said.",
+   "Wright's statement put the effort in industrial terms: \"Critical minerals are the foundation of modern technology and American industry.\" The department describes PROSPECT, with up to $100 million committed overall, as its largest-ever workforce investment.",
+   "## How Penn State got here",
+   "The award is the third step this year. In August, the department announced up to $100 million for 14 accredited and two nearly accredited mining engineering programs, and Penn State's program, which dates to 1890, was among them. In October, Penn State received a $1 million PROSPECT Planning Prize. The December award moves the college from planning to spending.",
+   "Penn State's mining engineering program is ranked second in the nation and sixth worldwide by QS, and first in the nation and ninth globally by the Academic Ranking of World Universities, according to Penn State News.",
+   "Analysis: For students, the most concrete changes are the money and the menu. Scholarships and paid summer research lower the cost of trying a field that few high school students have heard of, and a university-wide minor lets an engineering, chemistry or business student add minerals training without switching majors. What the announcements do not say is how many students Penn State expects to enroll or graduate as a result, so the doubling goal is a national target, not a published Penn State number. Whether the pipeline actually grows will show up in enrollment and graduation counts over the next two years.",
+   "Students interested in the new minors or certificates can watch the John and Willie Leone Family Department of Energy and Mineral Engineering, which houses the mining program, for details as the offerings launch."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$5M",
+    "note": "Penn State's PROSPECT Implementation Prize award"
+   },
+   "mid": "of",
+   "right": {
+    "name": "$70M",
+    "note": "awarded to 16 university mining programs on Dec. 17"
+   },
+   "facts": [
+    [
+     "Funder",
+     "U.S. Department of Energy, Office of Critical Minerals and Energy Innovation"
     ],
-    "graphic": {
-      "left": {
-        "name": "3M",
-        "note": "Americans with inflammatory bowel disease, upper estimate (CDC)"
-      },
-      "mid": "and",
-      "right": {
-        "name": "2",
-        "note": "distinct processes: reducing inflammation and resolving it"
-      },
-      "facts": [
-        [
-          "Journal",
-          "Science Advances"
-        ],
-        [
-          "Published",
-          "Dec. 11, 2026"
-        ],
-        [
-          "DOI",
-          "10.1126/sciadv.adw8641"
-        ],
-        [
-          "Study type",
-          "Preclinical: human immune cells and mice"
-        ],
-        [
-          "Key enzyme",
-          "COX-1"
-        ],
-        [
-          "Authors",
-          "14"
-        ]
-      ],
-      "barsTitle": "Funding awards behind the study",
-      "bars": [
-        {
-          "k": "NIH (NIDDK)",
-          "v": 2
-        },
-        {
-          "k": "USDA NIFA Hatch",
-          "v": 2
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "macrophage",
-        "macrophage phagocytosis",
-        "Brazil nuts"
-      ],
-      "alt": "Microscope image of a macrophage, the immune cell studied",
-      "caption": "A macrophage, the type of immune cell at the center of the study (illustrative)."
-    },
-    "briefs": [
-      {
-        "title": "Mouse siblings groom off ticks, study finds",
-        "text": "In lab trials with eight sibling pairs of white-footed mice exposed to blacklegged ticks and eight unexposed pairs, tick-infested pairs groomed each other nearly twice as often, and well-groomed mice had an average tick attachment rate of about 8%, Penn State entomologists led by Erika Machtinger reported in the Journal of Zoology.",
-        "source": "https://www.eurekalert.org/news-releases/1154854"
-      },
-      {
-        "title": "About 4,663 degrees at fall commencement",
-        "text": "Penn State expects to award about 4,663 degrees this fall, including 184 doctoral and 264 medical degrees, with University Park ceremonies on Sunday, Dec. 20, at the Bryce Jordan Center and a livestream at commencement.psu.edu.",
-        "source": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
-      }
+    [
+     "Program",
+     "PROSPECT Implementation Prize, Phase 1"
     ],
-    "sources": [
-      {
-        "name": "Lee, T.-J., et al. Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation. Science Advances (Dec. 11, 2026). DOI: 10.1126/sciadv.adw8641",
-        "url": "https://doi.org/10.1126/sciadv.adw8641"
-      },
-      {
-        "name": "EurekAlert! (Penn State news release): Protein made from trace dietary mineral acts as switch to resolve gut inflammation (Dec. 11, 2026)",
-        "url": "https://www.eurekalert.org/news-releases/1155299"
-      },
-      {
-        "name": "News-Medical: Selenium protein helps macrophages resolve gut inflammation (Dec. 12, 2026)",
-        "url": "https://www.news-medical.net/news/20261212/Selenium-protein-helps-macrophages-resolve-gut-inflammation.aspx"
-      },
-      {
-        "name": "EurekAlert! (Penn State news release): white-footed mouse social grooming and ticks (Dec. 7, 2026)",
-        "url": "https://www.eurekalert.org/news-releases/1154854"
-      },
-      {
-        "name": "Penn State News: Penn State to celebrate fall 2026 commencement ceremonies Dec. 17-20 (Dec. 14, 2026)",
-        "url": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
-      }
+    [
+     "Share to undergraduates",
+     "More than half"
+    ],
+    [
+     "Majors covered",
+     "Mining, environmental systems, energy, materials science and engineering; geosciences"
+    ],
+    [
+     "National goal",
+     "Double related graduates within two years"
+    ],
+    [
+     "Earlier award",
+     "$1 million Planning Prize (October)"
+    ],
+    [
+     "Announced",
+     "Dec. 17-18, 2026"
     ]
+   ],
+   "barsTitle": "U.S. mining engineering, by the numbers",
+   "bars": [
+    {
+     "k": "Schools awarded",
+     "v": 16
+    },
+    {
+     "k": "Schools at $5 million",
+     "v": 12
+    },
+    {
+     "k": "U.S. mining engineering graduates last year",
+     "v": 126
+    },
+    {
+     "k": "New mining engineers needed next decade",
+     "v": 6000
+    }
+   ]
   },
-  {
-    "id": "2026-12-15-breazeale-reactor-fuel-return",
-    "date": "2026-12-15",
-    "section": "Engineering & AI",
-    "headline": "Breazeale Reactor returns 62 used fuel elements, first U.S. transfer of its kind in 16 years",
-    "dek": "Returning 62 legacy TRIGA fuel elements to the Department of Energy frees storage room at the 71-year-old reactor, in the first domestic transfer of used TRIGA fuel in 16 years.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "Penn State's Breazeale Reactor has returned 62 legacy fuel elements to the U.S. Department of Energy, the University announced Dec. 11. Penn State described it as the first domestic transfer of used TRIGA fuel in 16 years, a step that clears space for fresh fuel at what the University and the federal government both call the nation's longest continuously operating university research reactor.",
-      "The reactor, run by the Radiation Science and Engineering Center at University Park, first went critical in 1955. It is a TRIGA design, short for Training, Research, Isotopes, General Atomics, which uses a zirconium-hydride fuel that makes the reactor's power self-regulating. Penn State News called the fuel \"inherently safe.\"",
-      "## What moved, and where it goes",
-      "Penn State's announcement gives the count, 62 elements, but not the shipping date, route or method. It lists the partners involved: the Department of Energy, Idaho National Laboratory, the Nuclear Regulatory Commission, NAC International, Secure Transportation Services and \"numerous state and local partners.\"",
-      "Federal records fill in the destination. In April, the Department of Energy's Office of Environmental Management said a used-fuel shipment from a Penn State reactor was expected in 2026 and would be stored at the Idaho National Laboratory Site. Crews from Idaho Cleanup Project contractor Idaho Environmental Coalition built and load-tested four stainless steel canisters to hold TRIGA fuel, according to that announcement.",
-      "Idaho was not an option until recently. In April 2025, the Energy Department and the state of Idaho signed a waiver to the 1995 Idaho Settlement Agreement, which sets cleanup milestones at the laboratory site, allowing used TRIGA fuel to be received and stored there for the first time in decades, the department said.",
-      "## Why it matters for a 71-year-old reactor",
-      "University research reactors keep their fuel for decades, and spent elements take up storage positions that new fuel also needs. Kenan Ünlü, director of the Radiation Science and Engineering Center and professor of nuclear engineering, framed the return in exactly those terms: \"This milestone supports the long-term mission of the Breazeale Reactor by creating capacity for future fuel needs.\" He added: \"The return of these legacy fuel elements represents the successful culmination of years of collaboration.\"",
-      "The return closes a loop that opened three years ago. In September 2023, Penn State received 30 new TRIGA fuel elements, which the Energy Department called the first new TRIGA fuel shipped to the United States since 2012. The sole supplier, TRIGA International, is a joint venture of General Atomics and Framatome, and the department said at the time it had spent nearly $16 million to upgrade the fuel plant in Romans, France, and expected to buy more than 660 new elements for U.S. TRIGA reactors.",
-      "The reactor itself has grown over time. It was built in 1955 at 100 kilowatts and raised to one megawatt in 1965, according to Penn State. Its core sits in a 24-foot-deep pool holding about 71,000 gallons of demineralized water, and it can be pulsed to briefly reach far higher power, the center's website says.",
-      "## The workforce angle",
-      "The Energy Department counts 17 TRIGA reactors in the United States, 12 of them at universities, where they are used mainly for training, research and isotope production. Penn State says its reactor supports work in materials science, forensics, medicine, space technology and environmental science, including past projects on cancer, the identification of historical artifacts and electronics for space missions.",
-      "Jeff Geuther, the center's associate director for operations, put the student stake plainly: \"Most importantly, it helps to ensure that future generations of students and researchers will continue to benefit.\"",
-      "Analysis: The milestone is logistical rather than scientific, but logistics have been the binding constraint for small university reactors. For more than a decade the United States had neither a new TRIGA fuel supply nor a place to send used TRIGA fuel. With both channels now working again at Penn State, the question for students considering nuclear engineering shifts from whether the Breazeale Reactor can keep running to what it will be used for next. Penn State has not said whether more used fuel will follow."
-    ],
-    "graphic": {
-      "left": {
-        "name": "62",
-        "note": "legacy fuel elements returned to the Energy Department"
-      },
-      "mid": "after",
-      "right": {
-        "name": "16 yrs",
-        "note": "since the last domestic transfer of used TRIGA fuel"
-      },
-      "facts": [
-        [
-          "Reactor first critical",
-          "1955"
-        ],
-        [
-          "Power",
-          "1 MW (100 kW until 1965)"
-        ],
-        [
-          "Pool",
-          "24 ft deep, ~71,000 gallons"
-        ],
-        [
-          "New fuel received",
-          "30 elements, Sept. 2023"
-        ],
-        [
-          "Storage canisters built in Idaho",
-          "4"
-        ],
-        [
-          "Announced",
-          "Dec. 11, 2026"
-        ]
-      ],
-      "barsTitle": "TRIGA research reactors (Energy Department count)",
-      "bars": [
-        {
-          "k": "Worldwide",
-          "v": 35
-        },
-        {
-          "k": "United States",
-          "v": 17
-        },
-        {
-          "k": "U.S. universities",
-          "v": 12
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Breazeale Nuclear Reactor",
-        "Penn State Breazeale Reactor",
-        "TRIGA reactor core"
-      ],
-      "alt": "The Breazeale Nuclear Reactor building or reactor pool at Penn State University Park",
-      "caption": "Penn State's Breazeale Reactor at University Park, which first went critical in 1955 (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Summer internship turns into a Navy research job",
-        "text": "Payge Yaple, a senior in materials science and engineering, will join the Naval Surface Warfare Center Carderock Division in Bethesda, Md., as an engineer after graduating in May, following a summer as a naval research scholar there studying metal failure and testing materials, Penn State News reported Dec. 8.",
-        "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/internship-effort-leads-research-job-naval-lab"
-      },
-      {
-        "title": "Shaver's Creek program trains future wildlife professionals",
-        "text": "Students in the Wildlife Career Development Program at Shaver's Creek Environmental Center can stay up to three semesters and complete 10 learning modules on animal care, training and education in their first; staff say alumni have gone on to zoos, wildlife education centers and veterinary school.",
-        "source": "https://www.psu.edu/news/outreach/story/bird-hand-shavers-creek-gives-students-career-building-experiences"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State News: Fuel management milestone supports future of Penn State's Breazeale Reactor (Dec. 11, 2026)",
-        "url": "https://www.psu.edu/news/research/story/fuel-management-milestone-supports-future-penn-states-breazeale-reactor"
-      },
-      {
-        "name": "U.S. Department of Energy, Office of Environmental Management: Idaho to receive used fuel, supporting nuclear energy and medical research (April 14, 2026)",
-        "url": "https://www.energy.gov/em/articles/idaho-receive-used-fuel-supporting-nuclear-energy-and-medical-research"
-      },
-      {
-        "name": "American Nuclear Society, Nuclear Newswire: Idaho to receive spent TRIGA fuel from Penn State (April 21, 2026)",
-        "url": "https://www.ans.org/news/article-7963/idaho-to-receive-spent-triga-fuel-from-penn-state/"
-      },
-      {
-        "name": "U.S. Department of Energy, Office of Nuclear Energy: Penn State receives world's first new TRIGA fuel shipment in more than a decade (Sept. 28, 2023)",
-        "url": "https://www.energy.gov/ne/articles/penn-state-receives-worlds-first-new-triga-fuel-shipment-more-decade"
-      },
-      {
-        "name": "Penn State Radiation Science and Engineering Center: Penn State Breazeale Reactor",
-        "url": "https://www.rsec.psu.edu/penn_state_breazeale_reactor.aspx"
-      },
-      {
-        "name": "Penn State News: Breazeale Reactor to receive $1.36 million upgrade (Dec. 11, 2013)",
-        "url": "https://www.psu.edu/news/research/story/breazeale-reactor-receive-136-million-upgrade"
-      }
-    ]
+  "image": {
+   "queries": [
+    "Hosler Building Penn State",
+    "Deike Building Penn State",
+    "Penn State University Park campus"
+   ],
+   "alt": "A building on Penn State's University Park campus",
+   "caption": "Penn State's University Park campus, home of the College of Earth and Mineral Sciences (file photo)."
   },
-  {
-    "id": "2026-12-14-clinicians-ai-readiness-survey",
-    "date": "2026-12-14",
-    "section": "Health & Medicine",
-    "headline": "Penn State Health survey finds clinicians willing to use AI but unsure how",
-    "dek": "In a PLOS One survey of 307 clinicians and medical students, 84.3% said they were at least moderately willing to use AI, yet 60.8% reported little or no confidence using it.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "body": [
-      "Most doctors, advanced practitioners and medical students at Penn State Health say they are open to using artificial intelligence in their work, but a majority do not feel confident doing so, according to a cross-sectional survey published Dec. 4 in PLOS One. The study, led by researchers at the Penn State College of Medicine and Penn State Health, measured what its authors call self-reported AI readiness across a single academic health system in Pennsylvania.",
-      "The headline gap is easy to state. Of 305 respondents who answered the question, 84.3% said they were at least moderately willing to use AI. Of 301 who rated their confidence, 60.8% said they were not at all or only slightly confident using it, and 64.5% reported low confidence discussing it, for example with patients or colleagues.",
-      "## Who answered, and how",
-      "The online survey ran from March 1 to June 30, 2024. Invitations went to 3,563 people, and 307 returned usable responses, a response rate of 8.6%. Physicians made up 166 of the respondents, advanced practitioners 85, medical students 46 and residents or fellows 10.",
-      "To summarize readiness in one number, the authors built an exploratory composite score they call ClAIR, the average of five items rated from 1 to 5: familiarity with AI, willingness to use it, general opinion of it, confidence using it and confidence discussing it. The mean score was 2.77. The authors note that a statistical check suggested the items fall into two groups, so they do not treat ClAIR as a validated single scale.",
-      "## Willing but not ready",
-      "The most telling subgroup is the one caught in the middle. Sixty-three of 300 respondents, or 21%, said they were very or extremely willing to use AI while reporting low confidence using it. A similar group, 72 of 299, was highly willing but lacked confidence discussing AI.",
-      "Familiarity was low across the board. Fifty-nine percent said they were not at all or only slightly familiar with AI, and 56% rated their own AI knowledge as low or very low. Yet 92.2% said it was likely or extremely likely that AI would eventually be required in their work.",
-      "In the authors' regression model, which explained about half of the variation in the readiness score, the strongest predictor was self-assessed AI knowledge. Expecting that AI will be required also raised scores. Physicians and advanced practitioners scored higher than medical students, and women scored lower than men on the composite. Age, prior AI training, AI experience and current AI use were not statistically significant predictors once the other factors were accounted for, although prior training was associated with higher confidence when examined on its own.",
-      "## Limits the authors flag",
-      "The paper is explicit about what it cannot show. It is a snapshot from one health system, built on self-reports, with a low response rate that may have drawn the most interested staff. The survey did not define AI strictly, only 10 residents responded, and the data were collected in 2024, before further shifts in AI tools and federal policy. The authors write that the findings \"characterize self-reported attitudes toward a broad category of AI rather than objective readiness for a specific clinical implementation.\"",
-      "Analysis: For hospitals rolling out AI tools, the practical takeaway is that enthusiasm is not the bottleneck; confidence and knowledge are. The study suggests that training aimed at what clinicians actually know about AI, and how to explain it to patients, may matter more than persuading them to try it. For medical students, who scored lowest on the composite even though they will practice longest alongside these tools, the result reads as a curriculum question as much as a technology one.",
-      "The paper lists 12 authors, most of them affiliated with Penn State units including the College of Medicine, Penn State Health Holy Spirit Medical Center and the School of Engineering Design and Innovation, with co-authors from Johns Hopkins University and the University of Cambridge. It is available under DOI 10.1371/journal.pone.0363481."
+  "briefs": [
+   {
+    "title": "Edge-grown contacts could let ultrathin transistors stack in 3D",
+    "text": "A team led by Saptarshi Das, Ackley Professor of Engineering, grew electrical contacts along the edges of atom-thin semiconductor sheets instead of on their surfaces, freeing space on the chip. They tested 200 transistors and built 20 inverters, and in a proof of concept one titanium nitride edge contact reached all three sheets in a stack. The work appeared in Nature Electronics.",
+    "source": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
+   },
+   {
+    "title": "Roy Awards honor six materials researchers",
+    "text": "The Materials Research Institute's 2026 Rustum and Della Roy Innovation in Materials Research Awards went to six researchers, from graduate students to early-career faculty. Their work ranges from hair-like brain sensors (Tao Zhou) and wafer-scale two-dimensional semiconductors (Chen Chen) to durable 3D-printed concrete for affordable housing (Hanbin Cheng).",
+    "source": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Department of Energy awards Penn State mining program $5 million (Dec. 18, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/department-energy-awards-penn-state-mining-program-5-million"
+   },
+   {
+    "name": "U.S. Department of Energy: Energy Department Awards $70 Million to Rebuild America's Critical Minerals Workforce (Dec. 17, 2026)",
+    "url": "https://www.energy.gov/node/4861957"
+   },
+   {
+    "name": "Penn State News: Energy Department plans investment in Penn State mining program (Aug. 12, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/energy-department-plans-investment-penn-state-mining-program"
+   },
+   {
+    "name": "WPSU: Penn State part of federal DOE program aimed at increasing grads in mining, critical minerals (Aug. 19, 2026)",
+    "url": "https://radio.wpsu.org/2026-08-19/penn-state-federal-doe-program-increasing-grads-mining-critical-minerals"
+   },
+   {
+    "name": "Penn State News: New way to connect ultrathin transistors could fit more computing power on a chip (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip"
+   },
+   {
+    "name": "Penn State News: 2026 Roy Awards honor research from brain sensors to 3D-printed concrete (Dec. 18, 2026)",
+    "url": "https://psu.edu/news/materials-research-institute/story/2026-roy-awards-honor-research-brain-sensors-3d-printed-concrete"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-students-justify-ai-use",
+  "date": "2026-12-18",
+  "section": "Discoveries",
+  "headline": "Penn State study maps 23 ways college students justify using AI on their writing",
+  "dek": "Interviews with 20 students found 23 distinct justifications for using generative AI, and 16 of the 20 changed their reasoning mid-interview, a Penn State IST study reports.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "When does using AI on a college paper cross the line? For many students, the answer depends less on the syllabus than on their own reasoning, according to a study led by Penn State College of Information Sciences and Technology doctoral student Jiyoon Kim. The paper was presented in October at the 2026 Conference on AI, Ethics and Society (AIES), which the Association for the Advancement of Artificial Intelligence and the Association for Computing Machinery organize, and is published in the conference proceedings. Penn State News described the work on Dec. 16.",
+   "The researchers interviewed 20 students from universities across the United States. Twelve of them also shared their AI chat histories, syllabi and submitted assignments, so the team could compare what students said with what they actually did. From those conversations, the researchers catalogued 23 distinct ways students justified using generative AI in academic writing, including in cases where they knew it might break course rules.",
+   "## Twenty-three justifications",
+   "Some of the reasons were practical. Students said AI saved time or helped them juggle competing deadlines. Some called blanket bans unrealistic, and some argued that knowing how to use AI is itself a career skill. Others made arguments about authorship: that AI-written text is not plagiarism because it synthesizes many sources and no single author loses credit, or that the output becomes their own because they steered it with prompts.",
+   "Kim said that whether a policy is clear or vague, \"many students end up deciding for themselves what is acceptable.\" The chat logs showed a common pattern: many students gave the AI the assignment and its rubric, then used the first draft it produced as a starting point.",
+   "The reasoning was also unstable. Sixteen of the 20 students revised their explanations during the interviews, sometimes holding conflicting views at the same time.",
+   "## Five places where rules and behavior split",
+   "The team identified five points where expectations and behavior can diverge: what the instructor intends, what the formal policy says, how the student interprets that policy, what the student personally believes is appropriate, and what the student actually does. An instructor might mean for AI to help with brainstorming but not drafting, while a syllabus line saying AI can \"generate ideas\" is read as permission to use AI-written text. Students may also not know a policy exists, misremember it or find it too strict.",
+   "\"I do not interpret our findings as a moral failure on students' parts,\" Kim said, framing the problem as systemic. Her recommendation is aimed at institutions: \"Universities need to clearly explain the educational reasoning behind course learning goals and AI policies.\" Co-authors were John M. Carroll, distinguished professor emeritus in the College of IST; Kentaro Toyama of the University of Michigan; and Sangmi Kim of the University of Miami. Penn State funded the research.",
+   "The study is small and qualitative, so it maps the kinds of reasoning students use rather than measuring how common each one is across campuses.",
+   "## A different approach in Penn State's physics courses",
+   "Across campus, the Eberly College of Science is testing what an AI built around learning goals looks like. In a Dec. 14 Q&A, physics faculty described QUANTA, an AI tutor hosted as a web app on a Penn State server. Students can type questions, write equations on a digital whiteboard, upload a photo or use a camera while working on paper. Each course adds an instructor layer with its goals, schedule, exam topics and homework with answers, which Sarah Shandera, professor of physics, said gives the tutor \"a lot of context to work with.\"",
+   "The design goal is coaching rather than answering. Chatbots \"usually just give answers, which is exactly what a teacher should not do,\" said Louis Leblond, teaching professor of physics. The tool is being piloted in three courses: an introductory course taught by Eric Hudson, an upper-level quantum physics course taught by Shandera and a graduate quantum mechanics course taught by Leblond, with a larger course planned for spring. It is optional, instructors cannot see student conversations, and unless students opt in to share transcripts for research, \"everything is private and nothing is collected or used to train AI models,\" Leblond said. The team plans to survey students on when they used it, whether it helped and how use relates to performance.",
+   "Analysis: Read together, the two projects point at the same gap from opposite ends. The IST study suggests students fill vague or unexplained AI rules with their own logic, often under deadline pressure. QUANTA is an attempt to build the course's intent into the tool itself. Whether that changes behavior is still an open question; the physics team's planned semester-long surveys will be the first evidence."
+  ],
+  "graphic": {
+   "left": {
+    "name": "23",
+    "note": "distinct justifications students gave for AI use"
+   },
+   "mid": "from",
+   "right": {
+    "name": "20",
+    "note": "college students interviewed"
+   },
+   "facts": [
+    [
+     "Lead author",
+     "Jiyoon Kim, doctoral student, Penn State College of IST"
     ],
-    "graphic": {
-      "left": {
-        "name": "84.3%",
-        "note": "at least moderately willing to use AI"
-      },
-      "mid": "vs.",
-      "right": {
-        "name": "60.8%",
-        "note": "not at all or slightly confident using it"
-      },
-      "facts": [
-        [
-          "Respondents",
-          "307 of 3,563 invited (8.6%)"
-        ],
-        [
-          "Physicians",
-          "166"
-        ],
-        [
-          "Advanced practitioners",
-          "85"
-        ],
-        [
-          "Medical students",
-          "46"
-        ],
-        [
-          "Survey window",
-          "March 1 to June 30, 2024"
-        ],
-        [
-          "Journal",
-          "PLOS One, Dec. 4, 2026"
-        ]
-      ],
-      "barsTitle": "Share of respondents (%)",
-      "bars": [
-        {
-          "k": "Expect AI will be required",
-          "v": 92.2
-        },
-        {
-          "k": "At least moderately willing",
-          "v": 84.3
-        },
-        {
-          "k": "Low confidence discussing AI",
-          "v": 64.5
-        },
-        {
-          "k": "Low confidence using AI",
-          "v": 60.8
-        },
-        {
-          "k": "Little or no familiarity",
-          "v": 59.0
-        }
-      ]
-    },
-    "image": {
-      "queries": [
-        "Penn State Hershey Medical Center",
-        "Milton S. Hershey Medical Center",
-        "Hershey Pennsylvania hospital"
-      ],
-      "alt": "Exterior of the Penn State Health Milton S. Hershey Medical Center campus",
-      "caption": "Penn State Health Milton S. Hershey Medical Center, the system's academic medical center in Hershey, Pa. (file photo)."
-    },
-    "briefs": [
-      {
-        "title": "Dryland soil microbes mostly stay asleep after rain",
-        "text": "A Penn State-led study in The ISME Journal found that six hours after biocrusts were wetted, only a small fraction of their bacteria had resumed making proteins, and older, more developed crusts had more active microbes. First author Raúl Román was a postdoctoral scholar in the Department of Ecosystem Science and Management.",
-        "source": "https://www.meadvilletribune.com/news/when-rain-finally-does-come-to-drylands-only-some-microbes-in-the-soil-awaken/article_b138b31f-1324-439b-9ba4-e5914647eb78.html"
-      },
-      {
-        "title": "AT&T executive and alumnus to lead Penn State's corporate partnerships",
-        "text": "Sam Brewer, a 2009 Penn State accounting graduate who spent nearly 15 years at AT&T, most recently as chief of staff to its chairman and CEO, was named associate vice president and chief corporate partnerships officer, effective March 1, 2027. The role coordinates business ties across research, talent development, commercialization and sponsorship.",
-        "source": "https://www.psu.edu/news/administration/story/brewer-named-penn-state-chief-corporate-partnerships-officer"
-      }
+    [
+     "Venue",
+     "2026 Conference on AI, Ethics and Society (AIES)"
     ],
-    "sources": [
-      {
-        "name": "PLOS One (via PubMed Central): Self-reported artificial intelligence readiness among healthcare professionals and medical trainees: A cross-sectional survey (Dec. 4, 2026)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838124"
-      },
-      {
-        "name": "PLOS One: the study, DOI 10.1371/journal.pone.0363481",
-        "url": "https://doi.org/10.1371/journal.pone.0363481"
-      },
-      {
-        "name": "Health Data Management: Penn State study finds a gap between AI willingness and confidence (Dec. 7, 2026)",
-        "url": "https://www.healthdatamanagement.com/articles/penn-state-study-finds-a-gap-between-ai-willingness-and-confidence/"
-      }
+    [
+     "Method",
+     "Interviews plus AI chat histories, syllabi and assignments"
+    ],
+    [
+     "Chat logs reviewed",
+     "12 of 20 students"
+    ],
+    [
+     "Funding",
+     "Penn State"
+    ],
+    [
+     "Announced",
+     "Dec. 16, 2026"
     ]
+   ],
+   "barsTitle": "What the study counted",
+   "bars": [
+    {
+     "k": "Students interviewed",
+     "v": 20
+    },
+    {
+     "k": "Distinct justifications",
+     "v": 23
+    },
+    {
+     "k": "Changed reasoning mid-interview",
+     "v": 16
+    },
+    {
+     "k": "Shared chat histories",
+     "v": 12
+    },
+    {
+     "k": "Divergence points",
+     "v": 5
+    }
+   ]
   },
-  {
-    "id": "2026-12-13-pollinators-nature-study-crop-yields",
-    "date": "2026-12-13",
-    "section": "Environment & Agriculture",
-    "headline": "Penn State-led study finds pollinators lift yields for nearly 90% of the world's crops",
-    "dek": "A meta-analysis of 893 studies across 80 countries, published Dec. 9 in Nature, credits animal pollinators with 13.4% of global crop production, far above the previous 5% to 8% estimate.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 5,
-    "body": [
-      "Animals that pollinate crops matter to the world's food supply far more than scientists had estimated, according to a study published Wednesday, Dec. 9, in the journal Nature by a team whose senior author is Penn State entomologist Heather Grab. The analysis found that about 89% of crops produce higher yields when animal pollinators are present, and that pollinators account for 13.4% of global annual crop production.",
-      "That share works out to 1.46 billion metric tons of food a year for the 2012 to 2022 period, Penn State News reported. The previous widely used estimate put the pollinator contribution at 5% to 8% of production.",
-      "## How the estimate was built",
-      "The team screened nearly 29,000 scientific publications and kept 893 studies from 80 countries, covering 436 crops. It measured both yield and quality, the two ways pollination shows up on a farm and in a market. According to Penn State, the assessment covers more than twice as many crops as earlier yield assessments and three times as many as earlier studies of crop quality.",
-      "The last comprehensive assessment, published in 2006, had found that 75% of crops benefited from animal pollination. The new figure of about 89% is the headline change, and it comes mainly from adding crops that earlier work had never measured.",
-      "On average, the study found, crop yield fell 55% and quality fell 30% when pollinators were absent.",
-      "## Regional crops carry the weight",
-      "The most consequential finding may be where the dependence sits. Regionally important crops, grown and eaten in specific parts of the world rather than traded globally, depend on pollinators for about 30% of their yield, nearly twice the 17% measured for globally distributed crops, according to the paper as summarized by Penn State.",
-      "Regional oilseeds such as tallowtree seed and camellia showed larger pollinator contributions than global oil crops like oilseed rape and linseed. Pollinator-dependent crop production also grew 21% between 2012 and 2022, which means the world is leaning harder on pollinators at the same time that many pollinator populations are under pressure.",
-      "The research also maps what is still unknown. The team found no quantitative pollinator estimates at all for 386 crops, more than 80% of them regional. Diana Obregon, the study's lead author and a project coordinator at ABC Colombia, said of the regional crops the team could evaluate that \"nearly half have been examined in just one study.\"",
-      "## Why it matters beyond the lab",
-      "Grab, the Lorenzo L. Langstroth Early Career Professor in Entomology and a researcher at the Huck Institutes' Center for Pollinator Research, framed the result as a food-security finding rather than a conservation one. She said the study shows \"our reliance on pollinators is even greater than we realized,\" according to Penn State News, adding: \"Protecting pollinators is not simply about conserving wildlife.\"",
-      "Analysis: The practical reading for policymakers is that pollinator losses are an agricultural production risk, and that the risk is concentrated in regional food systems that global commodity statistics tend to overlook. For students, the study is also a reminder that Penn State's pollinator research is one of its most internationally visible programs: the author list spans the University of Massachusetts Amherst, the University of Florida, Cornell University, the Centers for Disease Control and Prevention and the Xerces Society for Invertebrate Conservation.",
-      "The work was funded by the U.S. National Science Foundation, including Graduate Research Fellowships and Postdoctoral Research Fellowships in Biology, Penn State said. The paper is available from Nature under DOI 10.1038/s41586-026-11389-4."
+  "image": {
+   "queries": [
+    "Westgate Building Penn State",
+    "Penn State IST building",
+    "Pattee Library Penn State"
+   ],
+   "alt": "A Penn State academic building on the University Park campus",
+   "caption": "Penn State's University Park campus, home of the College of Information Sciences and Technology (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Dried-out tardigrades could last a millennium on Mars, study estimates",
+    "text": "Researchers including Penn State Altoona microbiologist Corien Bakermans exposed nearly 6,000 dehydrated tardigrades to Martian regolith simulant, UV radiation and a simulated carbon dioxide atmosphere for 28 days. The atmosphere had no significant effect, while radiation and regolith reduced survival. The team estimates dormant, UV-shielded tardigrades could survive more than 1,000 years on Mars. The study appeared in Astrobiology.",
+    "source": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+   },
+   {
+    "title": "Simple lab tests predict how complex 3D-printed metal parts fail",
+    "text": "A model built by Allison Beese, professor of materials science and engineering and mechanical engineering, and Erik Furton, who earned his doctorate in 2025, combines pore size with local stress to predict failure in complex 3D-printed metal parts. Validated on printed titanium brackets, it showed pores reduced strength and consistency in complex parts while barely affecting simple test coupons. The work, funded by the Office of Naval Research, was published in Additive Manufacturing.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Beliefs versus behavior: Study reveals how students justify AI use (Dec. 16, 2026)",
+    "url": "https://www.psu.edu/news/information-sciences-and-technology/story/beliefs-versus-behavior-study-reveals-how-students-0"
+   },
+   {
+    "name": "Penn State News: Q&A: Penn State team builds AI tutor to help physics students study (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/eberly-college-science/story/qa-penn-state-team-builds-ai-tutor-help-physics-students-study"
+   },
+   {
+    "name": "Penn State News: Dehydrated 'water bears' may be able to survive a millennium on Mars (Dec. 2, 2026)",
+    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+   },
+   {
+    "name": "Penn State News: Model built on lab tests predicts how complex 3D-printed metal parts will fail (Dec. 7, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/model-built-lab-tests-predicts-how-complex-3d-printed-metal-parts"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-pittsburgh-connect-networking-summit",
+  "date": "2026-12-17",
+  "section": "Careers & Internships",
+  "headline": "Pittsburgh Connect summit puts 100-plus Penn State students in front of regional employers",
+  "dek": "The fourth annual Pittsburgh Connect networking summit drew more than 100 students from seven Penn State campuses to meet employers from 84 Lumber and PPG to UPMC and the FBI.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "More than 100 Penn State students from seven campuses spent part of their fall break in Pittsburgh at the fourth annual Pittsburgh Connect: Penn State Student Networking Summit, according to a Dec. 16 report from the Franco Harris Pittsburgh Center at Penn State. The center co-hosted the event with Penn State Career Services, and Pittsburgh Mayor Corey O'Connor welcomed the students.",
+   "The format was simple: a morning of workshops, then face time with people who hire. The report lists a cross-section of Western Pennsylvania's largest employers among the participants, including 84 Lumber, American Eagle Outfitters, Carnegie Museums, DICK'S Sporting Goods, First National Bank, Highmark Health, the FBI, the Pittsburgh Penguins, PPG, UPMC, U.S. Steel and Westinghouse Electric.",
+   "## Three workshops before the handshakes",
+   "Before the one-on-one conversations, students sat through three career development sessions, each run by a different Penn State office. Penn State Behrend Career Services taught \"Networking 101.\" Penn State Alumni Career Services ran \"You Got the Offer! Now What?\", a session on evaluating job offers and negotiating salary. Penn State Career Services led \"Are You Career Ready?\", built around the eight career readiness competencies defined by the National Association of Colleges and Employers (NACE).",
+   "Those eight competencies are critical thinking, communication, teamwork, leadership, professionalism, career and self development, technology, and equity and inclusion, according to NACE's framework as published by university career offices. Many campus career centers, including Penn State's, use the list as a shared vocabulary with employers about what \"career ready\" means.",
+   "The Penn State Alumni Association's Greater Pittsburgh Chapter added a practical perk: a headshot photo station, so students left with a professional profile picture as well as contacts.",
+   "## Not only corporate recruiters",
+   "The summit was not limited to large companies. Students also met community and professional organizations, among them 412 Food Rescue, Literacy Pittsburgh, Tree Pittsburgh and Pittsburgh Young Professionals, along with Penn State Alumni Career Services, which serves graduates after they leave campus.",
+   "One student quoted in the report, Ashlin Knox, said she \"gained confidence and understanding on how to navigate professional conversations.\"",
+   "The center's own figures are not fully consistent. A \"by the numbers\" summary in the report lists 20-plus employers, while the body text says students met representatives from more than 30 employers and organizations. The gap likely reflects whether nonprofits and alumni groups are counted alongside companies, but the report does not say, so Lab & Ladder uses \"more than 20 employers\" as the conservative figure. The report also does not name the seven campuses represented.",
+   "## Why Pittsburgh",
+   "The host venue matters to the pitch. The Franco Harris Pittsburgh Center sits in the Energy Innovation Center at 1435 Bedford Ave. and says it exists to make Penn State's land-grant mission visible and active in Western Pennsylvania. Penn State renamed the location in December 2023 to honor Franco Harris, who played for Penn State from 1968 to 1971 and went on to play 12 seasons with the Pittsburgh Steelers. Beyond career events, the center houses Penn State Outreach programs such as City Semester, an immersive semester that pairs coursework with community-based internships in the city.",
+   "Analysis: For students at campuses far from a major metro, a single day in Pittsburgh compresses what would otherwise be weeks of cold applications into a room of recruiters. The mix on the employer list, from health systems and banks to manufacturing, retail, a pro hockey team and a federal law enforcement agency, mirrors the region's economy and suggests the event is useful well beyond business majors. What the report does not provide are outcomes: it gives no count of interviews, internships or offers that followed, which would be the real test of whether a networking summit pays off.",
+   "## What students can do now",
+   "Students who missed the fall event can find Penn State's career fair calendars through their college and campus career offices; Penn State Career Services is the umbrella office that co-ran this summit. Alumni can use Penn State Alumni Career Services, which also taught at the event."
+  ],
+  "graphic": {
+   "left": {
+    "name": "100+",
+    "note": "Penn State students who attended"
+   },
+   "mid": "from",
+   "right": {
+    "name": "7",
+    "note": "Penn State campuses represented"
+   },
+   "facts": [
+    [
+     "Event",
+     "Pittsburgh Connect: Penn State Student Networking Summit"
     ],
-    "graphic": {
-      "left": {
-        "name": "89%",
-        "note": "of crops yield more with pollinators"
-      },
-      "mid": "and",
-      "right": {
-        "name": "13.4%",
-        "note": "of global crop production"
-      },
-      "facts": [
-        [
-          "Studies analyzed",
-          "893 in 80 countries"
-        ],
-        [
-          "Crops covered",
-          "436"
-        ],
-        [
-          "Food attributed to pollinators",
-          "1.46 billion metric tons a year"
-        ],
-        [
-          "Yield drop without pollinators",
-          "55% on average"
-        ],
-        [
-          "Journal",
-          "Nature, Dec. 9, 2026"
-        ]
-      ],
-      "barsTitle": "Share of crops that benefit from pollinators (%)",
-      "bars": [
-        {
-          "k": "2006 assessment",
-          "v": 75
-        },
-        {
-          "k": "2026 Nature study",
-          "v": 89
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "title": "Behrend to open an AI research center in Erie",
-        "text": "Penn State Behrend announced the Center for Emerging Technology and Artificial Intelligence, led by associate professor Chris Shelton. It will serve as the Erie hub of Penn State's AIMI center, offer seed grants and help industry partners adopt AI, and is expected to involve about 20 undergraduates a year.",
-        "source": "https://www.psu.edu/news/behrend/story/behrend-launch-new-ai-research-center"
-      },
-      {
-        "title": "New semiconductor tools at the Millennium Science Complex",
-        "text": "Penn State and the Midwest Microelectronics Consortium opened about $4.3 million in new semiconductor research equipment, funded partly through the federal Microelectronics Commons, with hands-on training aimed at students and postdocs heading into chip-industry jobs.",
-        "source": "https://www.psu.edu/news/materials-research-institute/story/penn-state-unveils-new-semiconductor-research-capabilities"
-      },
-      {
-        "title": "Fall commencement is next Sunday",
-        "text": "University Park's fall 2026 commencement is Sunday, Dec. 20, at the Bryce Jordan Center. The university has posted parking information for graduates and families.",
-        "source": "https://www.psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
-      }
+    [
+     "Edition",
+     "4th annual"
     ],
-    "sources": [
-      {
-        "name": "Penn State News: Pollinators increase the yield of nearly 90% of crops, study finds (Dec. 9, 2026)",
-        "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds"
-      },
-      {
-        "name": "Nature: the study, DOI 10.1038/s41586-026-11389-4",
-        "url": "https://doi.org/10.1038/s41586-026-11389-4"
-      },
-      {
-        "name": "UA.News: Pollinators account for 13.4% of global crop production (Nature)",
-        "url": "https://ua.news/en/dovkolo-svitu/zapiliuvachi-zabezpechuiut-13-4-svitovogo-virobnitstva-silgospkultur-nature"
-      }
+    [
+     "When",
+     "Fall break 2026"
+    ],
+    [
+     "Hosts",
+     "Franco Harris Pittsburgh Center and Penn State Career Services"
+    ],
+    [
+     "Venue",
+     "Energy Innovation Center, 1435 Bedford Ave."
+    ],
+    [
+     "Welcome",
+     "Pittsburgh Mayor Corey O'Connor"
     ]
-  }
+   ],
+   "barsTitle": "Pittsburgh Connect by the numbers",
+   "bars": [
+    {
+     "k": "Students",
+     "v": 100
+    },
+    {
+     "k": "Employers (minimum)",
+     "v": 20
+    },
+    {
+     "k": "Campuses",
+     "v": 7
+    },
+    {
+     "k": "Workshops",
+     "v": 3
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Energy Innovation Center Pittsburgh",
+    "Pittsburgh Strip District",
+    "Pittsburgh skyline"
+   ],
+   "alt": "The Energy Innovation Center building in Pittsburgh, home of the Franco Harris Pittsburgh Center at Penn State",
+   "caption": "Pittsburgh's Energy Innovation Center, which houses the Franco Harris Pittsburgh Center at Penn State (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Penn State brings AI farm tool and VR solar tour to the Farm Show",
+    "text": "At the Pennsylvania Farm Show in Harrisburg, Jan. 9-16, 2027, Penn State's Innovation Space booth will feature Tilva, an AI-powered Penn State Extension tool, a GIS touchscreen for designing farm best management practices, a 360-degree milking demonstration on Jan. 13 and a virtual reality tour of a solar array on Jan. 14. More than 100 College of Agricultural Sciences faculty and staff are involved.",
+    "source": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
+   },
+   {
+    "title": "Real research in intro science courses, at scale",
+    "text": "The Eberly College of Science now runs 10 course-based undergraduate research experience (CURE) courses across five departments. The biology First-year Research Initiative enrolls more than 100 students a year with roughly one instructor per four students. \"Course-based Undergraduate Research Experiences, or CURE courses, make research experiences accessible at scale,\" said associate dean Jennelle Malcos.",
+    "source": "https://www.psu.edu/news/eberly-college-science/story/research-scale-students-design-answer-scientific-questions-classroom"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Franco Harris Pittsburgh Center at Penn State: Pittsburgh Connect brings more than 100 Penn State students together with Pittsburgh employers and community partners (Dec. 16, 2026)",
+    "url": "https://pittsburgh.center.psu.edu/news/pittsburgh-connect-brings-more-than-100-penn-state-students-together-with-pittsburgh-employers-and-community-partners/"
+   },
+   {
+    "name": "Franco Harris Pittsburgh Center at Penn State: Our Legacy and Impact",
+    "url": "https://pittsburgh.center.psu.edu/about-us/our-impact"
+   },
+   {
+    "name": "Penn State News: Penn State renames Pittsburgh center location in honor of Franco Harris (Dec. 12, 2023)",
+    "url": "https://www.psu.edu/news/outreach/story/penn-state-renames-pittsburgh-center-location-honor-franco-harris"
+   },
+   {
+    "name": "Michigan State University Career Services Network: NACE Career Readiness Competencies",
+    "url": "https://careernetwork.msu.edu/resources/nace-career-readiness-competencies/"
+   },
+   {
+    "name": "Penn State News: Penn State to showcase agricultural innovations at 2027 Pennsylvania Farm Show (Dec. 16, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
+   },
+   {
+    "name": "Penn State News: Research at scale: Students design, answer scientific questions in the classroom (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/eberly-college-science/story/research-scale-students-design-answer-scientific-questions-classroom"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-selenoprotein-w-gut-inflammation",
+  "date": "2026-12-16",
+  "section": "Health & Medicine",
+  "headline": "Selenium-built protein helps immune cells switch off gut inflammation, Penn State mouse study finds",
+  "dek": "In mice and human immune cells, selenoprotein W let macrophages clear dead cells and turn on COX-1, an enzyme long dismissed as \"housekeeping\"; without it, colitis did not resolve.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A protein the body builds from selenium, a trace mineral in Brazil nuts, seafood and eggs, acts as a switch that helps immune cells end inflammation in the gut, according to Penn State researchers. The study, led by first author Tai-Jung Lee and senior author K. Sandeep Prabhu, was published Dec. 11 in the journal Science Advances under the title \"Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation.\"",
+   "The work is preclinical. It was done in human immune cells and in mice, including a mouse model of colitis, with a supporting look at publicly available tissue data from people with ulcerative colitis. The published summaries do not give sample sizes.",
+   "## Calming is not the same as finishing",
+   "Most anti-inflammatory drugs aim to turn inflammation down. Prabhu's group studies the other half of the process: how the body brings an inflammatory episode to a close and returns tissue to normal. \"Addressing inflammation involves understanding both how to reduce it and how to resolve the inflammatory state,\" said Prabhu, head of the Department of Veterinary and Biomedical Sciences and the John T. and Paige S. Smith professor of immunology and molecular toxicology. \"These are two distinct, complex processes in the body.\"",
+   "The cells at the center of the study are macrophages, the immune system's cleanup crew. During resolution, a macrophage's membrane forms a temporary \"cup\" around a dead cell and swallows it, clearing debris and recycling cellular material. Biologists call this efferocytosis.",
+   "## What the team found",
+   "According to Penn State's announcement, selenoprotein W regulates a protein called Rac1, which helps macrophages build those cups. That step, in turn, switches on COX-1, an enzyme that produces anti-inflammatory molecules. COX-1 is a close relative of the enzyme that ibuprofen blocks, and it \"had largely been written off as an unimportant housekeeping enzyme,\" the release said.",
+   "\"It turns out that without COX-1, you're not going to resolve inflammation,\" Prabhu said.",
+   "The mouse results point the same way. In the colitis model, when macrophages did not express selenoprotein W, gut inflammation remained unresolved, the researchers reported.",
+   "The human data were observational. In publicly available tissue samples from ulcerative colitis patients, lower levels of selenoprotein W and COX-1 were associated with active disease rather than remission. That is a correlation, not proof that the protein drives recovery in people.",
+   "Prabhu's group has seen similar pathways in other settings, including leukemia and infection models, according to the reports on the study. The trigger for inflammation differed across those models, but the mechanism, he said, \"isn't just specific to a certain stimulus,\" adding that \"inflammation is one of the most fundamental organismal phenomena that happens in every disease.\"",
+   "## Why it matters, and what it does not show",
+   "Inflammatory bowel disease, which includes ulcerative colitis, affects up to three million people in the United States, according to the Centers for Disease Control and Prevention. Current treatments largely suppress inflammation. Prabhu sees resolution as a separate target. \"If we can understand these mechanisms, we may have a much better cure for some inflammatory diseases,\" he said. \"We could be more specific and pinpoint the cause rather than just treat the symptom with drugs that may have side effects.\"",
+   "Analysis: The finding does not mean that eating more Brazil nuts or taking selenium supplements will heal colitis, and the researchers do not claim that. The study shows a mechanism in cells and mice; no human trial was involved. Its more interesting implication is conceptual: an enzyme long treated as background machinery turns out to have a job in ending inflammation, which may matter for how future drugs are designed around the COX family. Prabhu has said a therapy targeting the pathway would require more research.",
+   "Next, the team plans to keep investigating the specific signaling mechanisms by which selenoproteins regulate inflammation in macrophages.",
+   "The 14-author paper was funded by the National Institutes of Health's National Institute of Diabetes and Digestive and Kidney Diseases (awards DK077152 and DK119865) and by U.S. Department of Agriculture National Institute of Food and Agriculture Hatch projects (PEN04932 and PEN04948)."
+  ],
+  "graphic": {
+   "left": {
+    "name": "3M",
+    "note": "Americans with inflammatory bowel disease, upper estimate (CDC)"
+   },
+   "mid": "and",
+   "right": {
+    "name": "2",
+    "note": "distinct processes: reducing inflammation and resolving it"
+   },
+   "facts": [
+    [
+     "Journal",
+     "Science Advances"
+    ],
+    [
+     "Published",
+     "Dec. 11, 2026"
+    ],
+    [
+     "DOI",
+     "10.1126/sciadv.adw8641"
+    ],
+    [
+     "Study type",
+     "Preclinical: human immune cells and mice"
+    ],
+    [
+     "Key enzyme",
+     "COX-1"
+    ],
+    [
+     "Authors",
+     "14"
+    ]
+   ],
+   "barsTitle": "Funding awards behind the study",
+   "bars": [
+    {
+     "k": "NIH (NIDDK)",
+     "v": 2
+    },
+    {
+     "k": "USDA NIFA Hatch",
+     "v": 2
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "macrophage",
+    "macrophage phagocytosis",
+    "Brazil nuts"
+   ],
+   "alt": "Microscope image of a macrophage, the immune cell studied",
+   "caption": "A macrophage, the type of immune cell at the center of the study (illustrative)."
+  },
+  "briefs": [
+   {
+    "title": "Mouse siblings groom off ticks, study finds",
+    "text": "In lab trials with eight sibling pairs of white-footed mice exposed to blacklegged ticks and eight unexposed pairs, tick-infested pairs groomed each other nearly twice as often, and well-groomed mice had an average tick attachment rate of about 8%, Penn State entomologists led by Erika Machtinger reported in the Journal of Zoology.",
+    "source": "https://www.eurekalert.org/news-releases/1154854"
+   },
+   {
+    "title": "About 4,663 degrees at fall commencement",
+    "text": "Penn State expects to award about 4,663 degrees this fall, including 184 doctoral and 264 medical degrees, with University Park ceremonies on Sunday, Dec. 20, at the Bryce Jordan Center and a livestream at commencement.psu.edu.",
+    "source": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Lee, T.-J., et al. Selenoprotein W promotes Rac1-mTOR-dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation. Science Advances (Dec. 11, 2026). DOI: 10.1126/sciadv.adw8641",
+    "url": "https://doi.org/10.1126/sciadv.adw8641"
+   },
+   {
+    "name": "EurekAlert! (Penn State news release): Protein made from trace dietary mineral acts as switch to resolve gut inflammation (Dec. 11, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1155299"
+   },
+   {
+    "name": "News-Medical: Selenium protein helps macrophages resolve gut inflammation (Dec. 12, 2026)",
+    "url": "https://www.news-medical.net/news/20261212/Selenium-protein-helps-macrophages-resolve-gut-inflammation.aspx"
+   },
+   {
+    "name": "EurekAlert! (Penn State news release): white-footed mouse social grooming and ticks (Dec. 7, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1154854"
+   },
+   {
+    "name": "Penn State News: Penn State to celebrate fall 2026 commencement ceremonies Dec. 17-20 (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/campus-life/story/penn-state-celebrate-fall-2026-commencement-ceremonies-dec-17-20"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-breazeale-reactor-fuel-return",
+  "date": "2026-12-15",
+  "section": "Engineering & AI",
+  "headline": "Breazeale Reactor returns 62 used fuel elements, first U.S. transfer of its kind in 16 years",
+  "dek": "Returning 62 legacy TRIGA fuel elements to the Department of Energy frees storage room at the 71-year-old reactor, in the first domestic transfer of used TRIGA fuel in 16 years.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Penn State's Breazeale Reactor has returned 62 legacy fuel elements to the U.S. Department of Energy, the University announced Dec. 11. Penn State described it as the first domestic transfer of used TRIGA fuel in 16 years, a step that clears space for fresh fuel at what the University and the federal government both call the nation's longest continuously operating university research reactor.",
+   "The reactor, run by the Radiation Science and Engineering Center at University Park, first went critical in 1955. It is a TRIGA design, short for Training, Research, Isotopes, General Atomics, which uses a zirconium-hydride fuel that makes the reactor's power self-regulating. Penn State News called the fuel \"inherently safe.\"",
+   "## What moved, and where it goes",
+   "Penn State's announcement gives the count, 62 elements, but not the shipping date, route or method. It lists the partners involved: the Department of Energy, Idaho National Laboratory, the Nuclear Regulatory Commission, NAC International, Secure Transportation Services and \"numerous state and local partners.\"",
+   "Federal records fill in the destination. In April, the Department of Energy's Office of Environmental Management said a used-fuel shipment from a Penn State reactor was expected in 2026 and would be stored at the Idaho National Laboratory Site. Crews from Idaho Cleanup Project contractor Idaho Environmental Coalition built and load-tested four stainless steel canisters to hold TRIGA fuel, according to that announcement.",
+   "Idaho was not an option until recently. In April 2025, the Energy Department and the state of Idaho signed a waiver to the 1995 Idaho Settlement Agreement, which sets cleanup milestones at the laboratory site, allowing used TRIGA fuel to be received and stored there for the first time in decades, the department said.",
+   "## Why it matters for a 71-year-old reactor",
+   "University research reactors keep their fuel for decades, and spent elements take up storage positions that new fuel also needs. Kenan Ünlü, director of the Radiation Science and Engineering Center and professor of nuclear engineering, framed the return in exactly those terms: \"This milestone supports the long-term mission of the Breazeale Reactor by creating capacity for future fuel needs.\" He added: \"The return of these legacy fuel elements represents the successful culmination of years of collaboration.\"",
+   "The return closes a loop that opened three years ago. In September 2023, Penn State received 30 new TRIGA fuel elements, which the Energy Department called the first new TRIGA fuel shipped to the United States since 2012. The sole supplier, TRIGA International, is a joint venture of General Atomics and Framatome, and the department said at the time it had spent nearly $16 million to upgrade the fuel plant in Romans, France, and expected to buy more than 660 new elements for U.S. TRIGA reactors.",
+   "The reactor itself has grown over time. It was built in 1955 at 100 kilowatts and raised to one megawatt in 1965, according to Penn State. Its core sits in a 24-foot-deep pool holding about 71,000 gallons of demineralized water, and it can be pulsed to briefly reach far higher power, the center's website says.",
+   "## The workforce angle",
+   "The Energy Department counts 17 TRIGA reactors in the United States, 12 of them at universities, where they are used mainly for training, research and isotope production. Penn State says its reactor supports work in materials science, forensics, medicine, space technology and environmental science, including past projects on cancer, the identification of historical artifacts and electronics for space missions.",
+   "Jeff Geuther, the center's associate director for operations, put the student stake plainly: \"Most importantly, it helps to ensure that future generations of students and researchers will continue to benefit.\"",
+   "Analysis: The milestone is logistical rather than scientific, but logistics have been the binding constraint for small university reactors. For more than a decade the United States had neither a new TRIGA fuel supply nor a place to send used TRIGA fuel. With both channels now working again at Penn State, the question for students considering nuclear engineering shifts from whether the Breazeale Reactor can keep running to what it will be used for next. Penn State has not said whether more used fuel will follow."
+  ],
+  "graphic": {
+   "left": {
+    "name": "62",
+    "note": "legacy fuel elements returned to the Energy Department"
+   },
+   "mid": "after",
+   "right": {
+    "name": "16 yrs",
+    "note": "since the last domestic transfer of used TRIGA fuel"
+   },
+   "facts": [
+    [
+     "Reactor first critical",
+     "1955"
+    ],
+    [
+     "Power",
+     "1 MW (100 kW until 1965)"
+    ],
+    [
+     "Pool",
+     "24 ft deep, ~71,000 gallons"
+    ],
+    [
+     "New fuel received",
+     "30 elements, Sept. 2023"
+    ],
+    [
+     "Storage canisters built in Idaho",
+     "4"
+    ],
+    [
+     "Announced",
+     "Dec. 11, 2026"
+    ]
+   ],
+   "barsTitle": "TRIGA research reactors (Energy Department count)",
+   "bars": [
+    {
+     "k": "Worldwide",
+     "v": 35
+    },
+    {
+     "k": "United States",
+     "v": 17
+    },
+    {
+     "k": "U.S. universities",
+     "v": 12
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Breazeale Nuclear Reactor",
+    "Penn State Breazeale Reactor",
+    "TRIGA reactor core"
+   ],
+   "alt": "The Breazeale Nuclear Reactor building or reactor pool at Penn State University Park",
+   "caption": "Penn State's Breazeale Reactor at University Park, which first went critical in 1955 (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Summer internship turns into a Navy research job",
+    "text": "Payge Yaple, a senior in materials science and engineering, will join the Naval Surface Warfare Center Carderock Division in Bethesda, Md., as an engineer after graduating in May, following a summer as a naval research scholar there studying metal failure and testing materials, Penn State News reported Dec. 8.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/internship-effort-leads-research-job-naval-lab"
+   },
+   {
+    "title": "Shaver's Creek program trains future wildlife professionals",
+    "text": "Students in the Wildlife Career Development Program at Shaver's Creek Environmental Center can stay up to three semesters and complete 10 learning modules on animal care, training and education in their first; staff say alumni have gone on to zoos, wildlife education centers and veterinary school.",
+    "source": "https://www.psu.edu/news/outreach/story/bird-hand-shavers-creek-gives-students-career-building-experiences"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Fuel management milestone supports future of Penn State's Breazeale Reactor (Dec. 11, 2026)",
+    "url": "https://www.psu.edu/news/research/story/fuel-management-milestone-supports-future-penn-states-breazeale-reactor"
+   },
+   {
+    "name": "U.S. Department of Energy, Office of Environmental Management: Idaho to receive used fuel, supporting nuclear energy and medical research (April 14, 2026)",
+    "url": "https://www.energy.gov/em/articles/idaho-receive-used-fuel-supporting-nuclear-energy-and-medical-research"
+   },
+   {
+    "name": "American Nuclear Society, Nuclear Newswire: Idaho to receive spent TRIGA fuel from Penn State (April 21, 2026)",
+    "url": "https://www.ans.org/news/article-7963/idaho-to-receive-spent-triga-fuel-from-penn-state/"
+   },
+   {
+    "name": "U.S. Department of Energy, Office of Nuclear Energy: Penn State receives world's first new TRIGA fuel shipment in more than a decade (Sept. 28, 2023)",
+    "url": "https://www.energy.gov/ne/articles/penn-state-receives-worlds-first-new-triga-fuel-shipment-more-decade"
+   },
+   {
+    "name": "Penn State Radiation Science and Engineering Center: Penn State Breazeale Reactor",
+    "url": "https://www.rsec.psu.edu/penn_state_breazeale_reactor.aspx"
+   },
+   {
+    "name": "Penn State News: Breazeale Reactor to receive $1.36 million upgrade (Dec. 11, 2013)",
+    "url": "https://www.psu.edu/news/research/story/breazeale-reactor-receive-136-million-upgrade"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-clinicians-ai-readiness-survey",
+  "date": "2026-12-14",
+  "section": "Health & Medicine",
+  "headline": "Penn State Health survey finds clinicians willing to use AI but unsure how",
+  "dek": "In a PLOS One survey of 307 clinicians and medical students, 84.3% said they were at least moderately willing to use AI, yet 60.8% reported little or no confidence using it.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Most doctors, advanced practitioners and medical students at Penn State Health say they are open to using artificial intelligence in their work, but a majority do not feel confident doing so, according to a cross-sectional survey published Dec. 4 in PLOS One. The study, led by researchers at the Penn State College of Medicine and Penn State Health, measured what its authors call self-reported AI readiness across a single academic health system in Pennsylvania.",
+   "The headline gap is easy to state. Of 305 respondents who answered the question, 84.3% said they were at least moderately willing to use AI. Of 301 who rated their confidence, 60.8% said they were not at all or only slightly confident using it, and 64.5% reported low confidence discussing it, for example with patients or colleagues.",
+   "## Who answered, and how",
+   "The online survey ran from March 1 to June 30, 2024. Invitations went to 3,563 people, and 307 returned usable responses, a response rate of 8.6%. Physicians made up 166 of the respondents, advanced practitioners 85, medical students 46 and residents or fellows 10.",
+   "To summarize readiness in one number, the authors built an exploratory composite score they call ClAIR, the average of five items rated from 1 to 5: familiarity with AI, willingness to use it, general opinion of it, confidence using it and confidence discussing it. The mean score was 2.77. The authors note that a statistical check suggested the items fall into two groups, so they do not treat ClAIR as a validated single scale.",
+   "## Willing but not ready",
+   "The most telling subgroup is the one caught in the middle. Sixty-three of 300 respondents, or 21%, said they were very or extremely willing to use AI while reporting low confidence using it. A similar group, 72 of 299, was highly willing but lacked confidence discussing AI.",
+   "Familiarity was low across the board. Fifty-nine percent said they were not at all or only slightly familiar with AI, and 56% rated their own AI knowledge as low or very low. Yet 92.2% said it was likely or extremely likely that AI would eventually be required in their work.",
+   "In the authors' regression model, which explained about half of the variation in the readiness score, the strongest predictor was self-assessed AI knowledge. Expecting that AI will be required also raised scores. Physicians and advanced practitioners scored higher than medical students, and women scored lower than men on the composite. Age, prior AI training, AI experience and current AI use were not statistically significant predictors once the other factors were accounted for, although prior training was associated with higher confidence when examined on its own.",
+   "## Limits the authors flag",
+   "The paper is explicit about what it cannot show. It is a snapshot from one health system, built on self-reports, with a low response rate that may have drawn the most interested staff. The survey did not define AI strictly, only 10 residents responded, and the data were collected in 2024, before further shifts in AI tools and federal policy. The authors write that the findings \"characterize self-reported attitudes toward a broad category of AI rather than objective readiness for a specific clinical implementation.\"",
+   "Analysis: For hospitals rolling out AI tools, the practical takeaway is that enthusiasm is not the bottleneck; confidence and knowledge are. The study suggests that training aimed at what clinicians actually know about AI, and how to explain it to patients, may matter more than persuading them to try it. For medical students, who scored lowest on the composite even though they will practice longest alongside these tools, the result reads as a curriculum question as much as a technology one.",
+   "The paper lists 12 authors, most of them affiliated with Penn State units including the College of Medicine, Penn State Health Holy Spirit Medical Center and the School of Engineering Design and Innovation, with co-authors from Johns Hopkins University and the University of Cambridge. It is available under DOI 10.1371/journal.pone.0363481."
+  ],
+  "graphic": {
+   "left": {
+    "name": "84.3%",
+    "note": "at least moderately willing to use AI"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "60.8%",
+    "note": "not at all or slightly confident using it"
+   },
+   "facts": [
+    [
+     "Respondents",
+     "307 of 3,563 invited (8.6%)"
+    ],
+    [
+     "Physicians",
+     "166"
+    ],
+    [
+     "Advanced practitioners",
+     "85"
+    ],
+    [
+     "Medical students",
+     "46"
+    ],
+    [
+     "Survey window",
+     "March 1 to June 30, 2024"
+    ],
+    [
+     "Journal",
+     "PLOS One, Dec. 4, 2026"
+    ]
+   ],
+   "barsTitle": "Share of respondents (%)",
+   "bars": [
+    {
+     "k": "Expect AI will be required",
+     "v": 92.2
+    },
+    {
+     "k": "At least moderately willing",
+     "v": 84.3
+    },
+    {
+     "k": "Low confidence discussing AI",
+     "v": 64.5
+    },
+    {
+     "k": "Low confidence using AI",
+     "v": 60.8
+    },
+    {
+     "k": "Little or no familiarity",
+     "v": 59.0
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Penn State Hershey Medical Center",
+    "Milton S. Hershey Medical Center",
+    "Hershey Pennsylvania hospital"
+   ],
+   "alt": "Exterior of the Penn State Health Milton S. Hershey Medical Center campus",
+   "caption": "Penn State Health Milton S. Hershey Medical Center, the system's academic medical center in Hershey, Pa. (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Dryland soil microbes mostly stay asleep after rain",
+    "text": "A Penn State-led study in The ISME Journal found that six hours after biocrusts were wetted, only a small fraction of their bacteria had resumed making proteins, and older, more developed crusts had more active microbes. First author Raúl Román was a postdoctoral scholar in the Department of Ecosystem Science and Management.",
+    "source": "https://www.meadvilletribune.com/news/when-rain-finally-does-come-to-drylands-only-some-microbes-in-the-soil-awaken/article_b138b31f-1324-439b-9ba4-e5914647eb78.html"
+   },
+   {
+    "title": "AT&T executive and alumnus to lead Penn State's corporate partnerships",
+    "text": "Sam Brewer, a 2009 Penn State accounting graduate who spent nearly 15 years at AT&T, most recently as chief of staff to its chairman and CEO, was named associate vice president and chief corporate partnerships officer, effective March 1, 2027. The role coordinates business ties across research, talent development, commercialization and sponsorship.",
+    "source": "https://www.psu.edu/news/administration/story/brewer-named-penn-state-chief-corporate-partnerships-officer"
+   }
+  ],
+  "sources": [
+   {
+    "name": "PLOS One (via PubMed Central): Self-reported artificial intelligence readiness among healthcare professionals and medical trainees: A cross-sectional survey (Dec. 4, 2026)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838124"
+   },
+   {
+    "name": "PLOS One: the study, DOI 10.1371/journal.pone.0363481",
+    "url": "https://doi.org/10.1371/journal.pone.0363481"
+   },
+   {
+    "name": "Health Data Management: Penn State study finds a gap between AI willingness and confidence (Dec. 7, 2026)",
+    "url": "https://www.healthdatamanagement.com/articles/penn-state-study-finds-a-gap-between-ai-willingness-and-confidence/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-pollinators-nature-study-crop-yields",
+  "date": "2026-12-13",
+  "section": "Environment & Agriculture",
+  "headline": "Penn State-led study finds pollinators lift yields for nearly 90% of the world's crops",
+  "dek": "A meta-analysis of 893 studies across 80 countries, published Dec. 9 in Nature, credits animal pollinators with 13.4% of global crop production, far above the previous 5% to 8% estimate.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 5,
+  "body": [
+   "Animals that pollinate crops matter to the world's food supply far more than scientists had estimated, according to a study published Wednesday, Dec. 9, in the journal Nature by a team whose senior author is Penn State entomologist Heather Grab. The analysis found that about 89% of crops produce higher yields when animal pollinators are present, and that pollinators account for 13.4% of global annual crop production.",
+   "That share works out to 1.46 billion metric tons of food a year for the 2012 to 2022 period, Penn State News reported. The previous widely used estimate put the pollinator contribution at 5% to 8% of production.",
+   "## How the estimate was built",
+   "The team screened nearly 29,000 scientific publications and kept 893 studies from 80 countries, covering 436 crops. It measured both yield and quality, the two ways pollination shows up on a farm and in a market. According to Penn State, the assessment covers more than twice as many crops as earlier yield assessments and three times as many as earlier studies of crop quality.",
+   "The last comprehensive assessment, published in 2006, had found that 75% of crops benefited from animal pollination. The new figure of about 89% is the headline change, and it comes mainly from adding crops that earlier work had never measured.",
+   "On average, the study found, crop yield fell 55% and quality fell 30% when pollinators were absent.",
+   "## Regional crops carry the weight",
+   "The most consequential finding may be where the dependence sits. Regionally important crops, grown and eaten in specific parts of the world rather than traded globally, depend on pollinators for about 30% of their yield, nearly twice the 17% measured for globally distributed crops, according to the paper as summarized by Penn State.",
+   "Regional oilseeds such as tallowtree seed and camellia showed larger pollinator contributions than global oil crops like oilseed rape and linseed. Pollinator-dependent crop production also grew 21% between 2012 and 2022, which means the world is leaning harder on pollinators at the same time that many pollinator populations are under pressure.",
+   "The research also maps what is still unknown. The team found no quantitative pollinator estimates at all for 386 crops, more than 80% of them regional. Diana Obregon, the study's lead author and a project coordinator at ABC Colombia, said of the regional crops the team could evaluate that \"nearly half have been examined in just one study.\"",
+   "## Why it matters beyond the lab",
+   "Grab, the Lorenzo L. Langstroth Early Career Professor in Entomology and a researcher at the Huck Institutes' Center for Pollinator Research, framed the result as a food-security finding rather than a conservation one. She said the study shows \"our reliance on pollinators is even greater than we realized,\" according to Penn State News, adding: \"Protecting pollinators is not simply about conserving wildlife.\"",
+   "Analysis: The practical reading for policymakers is that pollinator losses are an agricultural production risk, and that the risk is concentrated in regional food systems that global commodity statistics tend to overlook. For students, the study is also a reminder that Penn State's pollinator research is one of its most internationally visible programs: the author list spans the University of Massachusetts Amherst, the University of Florida, Cornell University, the Centers for Disease Control and Prevention and the Xerces Society for Invertebrate Conservation.",
+   "The work was funded by the U.S. National Science Foundation, including Graduate Research Fellowships and Postdoctoral Research Fellowships in Biology, Penn State said. The paper is available from Nature under DOI 10.1038/s41586-026-11389-4."
+  ],
+  "graphic": {
+   "left": {
+    "name": "89%",
+    "note": "of crops yield more with pollinators"
+   },
+   "mid": "and",
+   "right": {
+    "name": "13.4%",
+    "note": "of global crop production"
+   },
+   "facts": [
+    [
+     "Studies analyzed",
+     "893 in 80 countries"
+    ],
+    [
+     "Crops covered",
+     "436"
+    ],
+    [
+     "Food attributed to pollinators",
+     "1.46 billion metric tons a year"
+    ],
+    [
+     "Yield drop without pollinators",
+     "55% on average"
+    ],
+    [
+     "Journal",
+     "Nature, Dec. 9, 2026"
+    ]
+   ],
+   "barsTitle": "Share of crops that benefit from pollinators (%)",
+   "bars": [
+    {
+     "k": "2006 assessment",
+     "v": 75
+    },
+    {
+     "k": "2026 Nature study",
+     "v": 89
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Behrend to open an AI research center in Erie",
+    "text": "Penn State Behrend announced the Center for Emerging Technology and Artificial Intelligence, led by associate professor Chris Shelton. It will serve as the Erie hub of Penn State's AIMI center, offer seed grants and help industry partners adopt AI, and is expected to involve about 20 undergraduates a year.",
+    "source": "https://www.psu.edu/news/behrend/story/behrend-launch-new-ai-research-center"
+   },
+   {
+    "title": "New semiconductor tools at the Millennium Science Complex",
+    "text": "Penn State and the Midwest Microelectronics Consortium opened about $4.3 million in new semiconductor research equipment, funded partly through the federal Microelectronics Commons, with hands-on training aimed at students and postdocs heading into chip-industry jobs.",
+    "source": "https://www.psu.edu/news/materials-research-institute/story/penn-state-unveils-new-semiconductor-research-capabilities"
+   },
+   {
+    "title": "Fall commencement is next Sunday",
+    "text": "University Park's fall 2026 commencement is Sunday, Dec. 20, at the Bryce Jordan Center. The university has posted parking information for graduates and families.",
+    "source": "https://www.psu.edu/news/finance-and-business/story/2026-fall-commencement-parking-information-announced-dec-20"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Pollinators increase the yield of nearly 90% of crops, study finds (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds"
+   },
+   {
+    "name": "Nature: the study, DOI 10.1038/s41586-026-11389-4",
+    "url": "https://doi.org/10.1038/s41586-026-11389-4"
+   },
+   {
+    "name": "UA.News: Pollinators account for 13.4% of global crop production (Nature)",
+    "url": "https://ua.news/en/dovkolo-svitu/zapiliuvachi-zabezpechuiut-13-4-svitovogo-virobnitstva-silgospkultur-nature"
+   }
+  ]
+ }
 ]
