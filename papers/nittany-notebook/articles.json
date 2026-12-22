@@ -1,5 +1,148 @@
 [
  {
+  "id": "2026-12-22-spring-tuition-due-jan-22-payment-plan",
+  "date": "2026-12-22",
+  "section": "Student Guide",
+  "headline": "Penn State spring tuition is due Jan. 22: how to split it and avoid extra fees",
+  "dek": "Spring 2027 bills post in LionPATH in early January and are due Friday, Jan. 22; a $45 plan splits the balance into four payments, and paying late adds a 1.5% fee.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Spring 2027 tuition at Penn State is due Friday, Jan. 22, eleven days after classes begin on Monday, Jan. 11. The Office of the Bursar says balances will be ready to view and pay in LionPATH in early January, with an email to let you know. With a month to go, winter break is a good time to work out who is paying, how, and whether you want to spread the cost.",
+   "One note on the date: the Bursar's page currently labels the spring deadline \"January 22, 2026\" in one line, which appears to be a typo. The payment plan schedule on the same page lists the first spring installment as due Jan. 22, 2027.",
+   "## Pay at once or in four parts",
+   "You can pay the full balance by Jan. 22 or join the Installment Payment Plan. For spring, installments are due Jan. 22, Feb. 22, March 22 and April 22. The plan costs $45 each semester, and that fee is nonrefundable.",
+   "Being on the plan last fall does not carry over. You have to enroll again every semester. Jan. 22 is the last day to sign up for all four installments. After that, you can still join a three-payment plan until Feb. 22 or a two-payment plan until March 22, but the first payment is larger.",
+   "To enroll on time, expect to pay 25% of the balance up front, by eCheck or card. You also agree to automatic deductions for the remaining installments, though the Bursar's due dates page exempts international payments from that rule. If you add or drop classes, the installment amounts can change.",
+   "## What the fees add up to",
+   "How you pay matters. An eCheck from a personal U.S. checking account has no service fee. A credit or debit card carries a 2.25% fee on each payment. On a $5,000 payment, that works out to $112.50.",
+   "Missing the deadline costs money too. The Bursar charges a 1.5% late fee on the outstanding balance if it is not paid in full by the due date, or $75 on $5,000. It also places a financial hold on your account, which blocks you from enrolling in future classes. The office says there are no due date extensions.",
+   "Double-check the account number if you use eCheck. A returned payment costs $25 and can lock you out of paying by eCheck for the rest of your studies. If you are mailing a check instead, leave time: the Bursar says mailed payments can take up to 10 business days to post. Cash is not accepted.",
+   "## If someone else pays your bill",
+   "Penn State moved to a new billing and payment portal on April 28, 2026, and access from the old system did not transfer. If a parent or anyone else helps with your bill and you have not yet added them as an Authorized User in the new portal, do that before January. An Authorized User can also enroll you in the payment plan.",
+   "The same goes for refunds. Direct deposit enrollment, called eRefund, did not carry over either. Without it, the Bursar mails any credit balance as a paper check. Monthly statements are gone as well, so check your account for new activity. Charges added after Jan. 5 are due Feb. 22, and later charges follow on the 22nd of the following months.",
+   "## Dropping a class before the bill is due",
+   "The regular drop deadline for full-semester courses is Saturday, Jan. 16, at 11:59 p.m. ET, six days before tuition is due. The regular add deadline is the next night, Sunday, Jan. 17, at the same time.",
+   "Dropping one course will not necessarily lower your bill. The Bursar says your credits must fall below full time, which is 12 credits, before an adjustment is considered. Timing counts as well. On the spring 2026 schedule, the most recent spring version we found, drops in the first week were refunded at 100%, falling to 75% in week two, 50% in week three, 25% in week four and nothing after that. Use the Tuition Calendar in LionPATH to confirm the 2027 dates for your classes.",
+   "## Your list for the break",
+   "Log in to LionPATH and check for holds. Add your Authorized Users and set up eRefund. Look at whether your financial aid is in place, and contact the Office of Student Aid with questions about awards or disbursements. Then, when the Bursar's email arrives in early January, choose between paying in full and the plan well before Jan. 22."
+  ],
+  "graphic": {
+   "title": "Spring 2027 tuition at a glance",
+   "items": [
+    {
+     "big": "Jan. 22",
+     "label": "Spring tuition due"
+    },
+    {
+     "big": "$45",
+     "label": "Payment plan fee, per semester"
+    }
+   ],
+   "facts": [
+    [
+     "Bills ready in LionPATH",
+     "Early January"
+    ],
+    [
+     "Installment dates",
+     "Jan. 22, Feb. 22, March 22, April 22"
+    ],
+    [
+     "Late fee",
+     "1.5% of outstanding balance"
+    ],
+    [
+     "Card fee",
+     "2.25% per payment"
+    ],
+    [
+     "eCheck fee",
+     "None"
+    ]
+   ],
+   "barsTitle": "What each fee costs on $5,000 ($)",
+   "bars": [
+    {
+     "k": "Payment plan",
+     "v": 45
+    },
+    {
+     "k": "Late fee",
+     "v": 75
+    },
+    {
+     "k": "Card fee",
+     "v": 112.5
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Want a different room? The eBoard opens Jan. 4",
+    "text": "University Park's Room Exchange eBoard opens at noon Monday, Jan. 4, and runs until noon Wednesday, March 31. Post your room in eLiving to see other students' listings; if both students agree to a swap, the system updates the assignments automatically.",
+    "source": "https://liveon.psu.edu/university-park/contract"
+   },
+   {
+    "title": "FAFSA target for returning students is April 15",
+    "text": "Penn State recommends that returning students submit the 2027-28 FAFSA by April 15, 2027. Pennsylvania residents applying for the state grant have until May 1, 2027.",
+    "source": "https://www.psu.edu/costs-aid/apply-for-aid/prospective-students/fall-spring"
+   },
+   {
+    "title": "Penn State's year-end video goes wild",
+    "text": "Inside Higher Ed featured Penn State's end-of-year video in a Dec. 18 roundup. The nature documentary parody follows the Nittany Lion mascot through a day, narrated by Andrew Read, senior vice president for research.",
+    "source": "https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Office of the Bursar: Tuition Due Dates",
+    "url": "https://www.bursar.psu.edu/tuition-due-dates"
+   },
+   {
+    "name": "Office of the Bursar: Payment Options",
+    "url": "https://www.bursar.psu.edu/payment-options"
+   },
+   {
+    "name": "Office of the Bursar: Frequently Asked Questions",
+    "url": "https://www.bursar.psu.edu/faq"
+   },
+   {
+    "name": "Office of the Bursar: New Billing Portal Updates",
+    "url": "https://www.bursar.psu.edu/new-billing-portal-updates"
+   },
+   {
+    "name": "Office of the Bursar: Spring Tuition Adjustment Schedule (spring 2026)",
+    "url": "https://bursar.psu.edu/spring-tuition-adjustment-schedule"
+   },
+   {
+    "name": "Office of the University Registrar: 2026-27 Academic Calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "Housing and Food Services: Manage Your HFS Contract, University Park",
+    "url": "https://liveon.psu.edu/university-park/contract"
+   },
+   {
+    "name": "Penn State: Applying for Financial Aid, Fall 2027 and Spring 2028",
+    "url": "https://www.psu.edu/costs-aid/apply-for-aid/prospective-students/fall-spring"
+   },
+   {
+    "name": "Inside Higher Ed: year-end higher ed videos (Dec. 18, 2026)",
+    "url": "https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Shields Building Penn State",
+    "Old Main Penn State",
+    "Penn State University Park campus"
+   ],
+   "alt": "A building on the Penn State University Park campus",
+   "caption": "The Penn State University Park campus, where the Office of the Bursar is based in Shields Building (file photo)."
+  }
+ },
+ {
   "id": "2026-12-21-commagency-adds-public-relations-spring-clients",
   "date": "2026-12-21",
   "section": "Clubs & Orgs",

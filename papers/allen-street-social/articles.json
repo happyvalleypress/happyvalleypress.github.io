@@ -1,5 +1,159 @@
 [
  {
+  "id": "2026-12-22-christmas-eve-christmas-day-where-to-eat",
+  "date": "2026-12-22",
+  "section": "Guides",
+  "headline": "Where to eat on Christmas Eve and Christmas Day: a $50 brunch, seven fishes and a church dinner",
+  "dek": "The Penn Stater serves Christmas Eve brunch Thursday from 11 a.m., Lionne follows with a seafood feast at 4 p.m., and State College Presbyterian Church hosts a Christmas Day dinner Friday at 3 p.m.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Christmas Eve is Thursday, and there are two hotel meals in State College to book for it: brunch at The Gardens in The Penn Stater, from 11 a.m. to 3 p.m., and a Feast of the Seven Fishes at Lionne in the Nittany Lion Inn, from 4 to 8 p.m. On Christmas Day, Friday, State College Presbyterian Church, 132 W. Beaver Ave., sets the table at 3 p.m. for a community dinner. Here is what each one costs, what is on the plate where that is published, and when the stores close if you are cooking.",
+   "## Thursday brunch at The Penn Stater",
+   "The Gardens is at 215 Innovation Blvd. The hotel lists Christmas Eve brunch at $50 per person, $25 for ages 12 to 15 and $12 for ages 5 to 11, with children 4 and under free. By our math, two adults with a 13-year-old and a 10-year-old would pay $137 at the listed prices; the page does not say whether tax or gratuity is included.",
+   "Reservations are recommended at 814-863-5090. The menu is a PDF linked from the hotel's event page, so give it a look before you commit the whole family.",
+   "## Thursday night: seven fishes at Lionne",
+   "Lionne, at 200 W. Park Ave., is doing the Italian American Christmas Eve tradition. The inn describes an appetizer buffet with a fresh oyster bar, salmon carpaccio and crab-stuffed shrimp, followed by lobster bisque, butter-poached lobster pasta, salt-baked branzino and an Italian dessert platter.",
+   "The event page does not show a price, so ask when you call. Reservations are \"strongly recommended,\" the inn says, at 814-954-1263.",
+   "## Friday: a church table and a casino question mark",
+   "State College Presbyterian's Christmas Day Dinner is the one holiday meal we could confirm for Friday. The church's Dec. 20 bulletin puts it at 3 p.m. in the Social Hall and Westminster Hall, and its Advent and Christmas page says \"All are welcome at our table!\" That page links to an online reservation form; it does not give a deadline, so sign up today or call the church office at 814-238-2422.",
+   "StateCollege.com's event listing for the dinner calls it free and describes ham with scalloped potatoes, dressing and other sides, with vegetarian and vegan options on request, from 3 to 6 p.m. That listing does not show a year, so confirm the menu and end time with the church if either matters to you.",
+   "Happy Valley Casino, 2877 E. College Ave., says it is open 10 a.m. to 2 a.m. seven days a week, and its restaurant, Aces Social, lists Friday hours of 11:30 a.m. to 11 p.m. But neither page mentions Christmas. Call 814-996-2694 before you count on it, and remember that the casino admits only guests 21 and older.",
+   "## Cooking instead? Shop before 5 on Thursday",
+   "Trader Joe's, 243 Patriot Lane, is open 9 a.m. to 5 p.m. on Christmas Eve, its store page says. Wegmans, 345 Colonnade Blvd., closes at 6 p.m. Thursday and does not reopen until 6 a.m. Saturday. Trader Joe's is also closed Friday.",
+   "For wine, all Fine Wine & Good Spirits stores will close by 6 p.m. Thursday and stay shut Friday, according to the Pennsylvania Liquor Control Board. Nationally, Yahoo's roundup has Walmart closing at 6 p.m. and most Target stores by 8 p.m. on Christmas Eve, with both closed Christmas Day; check your local store.",
+   "Our take: make the phone calls today. Brunch is the simplest pick with kids because every price is posted, while Lionne suits a slower adult evening once you know the bill. For Friday, do not assume your usual spot is open. This is a list of what we could verify, not every open kitchen in town, and many restaurants had not posted holiday hours where we looked. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$50",
+    "note": "Christmas Eve brunch, adult, The Gardens"
+   },
+   "mid": "·",
+   "right": {
+    "name": "3 p.m.",
+    "note": "Christmas Day dinner, State College Presbyterian"
+   },
+   "facts": [
+    [
+     "Brunch, Dec. 24",
+     "11 a.m.–3 p.m. · The Gardens · 814-863-5090"
+    ],
+    [
+     "Seven fishes, Dec. 24",
+     "4–8 p.m. · Lionne · 814-954-1263"
+    ],
+    [
+     "Church dinner, Dec. 25",
+     "3 p.m. · 132 W. Beaver Ave. · 814-238-2422"
+    ],
+    [
+     "Trader Joe's, Dec. 24",
+     "9 a.m.–5 p.m.; closed Dec. 25"
+    ],
+    [
+     "Wegmans, Dec. 24",
+     "Closes 6 p.m.; reopens Dec. 26, 6 a.m."
+    ],
+    [
+     "State wine stores, Dec. 24",
+     "Close by 6 p.m.; closed Dec. 25"
+    ]
+   ],
+   "barsTitle": "Christmas Eve brunch at The Gardens ($)",
+   "bars": [
+    {
+     "k": "Adult",
+     "v": 50
+    },
+    {
+     "k": "Ages 12–15",
+     "v": 25
+    },
+    {
+     "k": "Ages 5–11",
+     "v": 12
+    },
+    {
+     "k": "4 and under",
+     "v": 0
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Two more nights of holiday movies",
+    "text": "The State Theatre, 130 W. College Ave., shows \"It's a Wonderful Life\" today at 4 and 7:30 p.m. Wednesday brings \"A Christmas Story\" at 4:30 p.m. and \"White Christmas\" at 7:30 p.m.",
+    "source": "https://thestatetheatre.org/calendar/"
+   },
+   {
+    "title": "Santa rides through Boalsburg tonight",
+    "text": "The Boalsburg Fire Company's Santa Run starts at 5:30 p.m. today, with treats along the way. Alpha Fire Company's run through the Centre Region follows Thursday at 4 p.m.; maps are on Alpha's Facebook page.",
+    "source": "https://www.statecollege.com/articles/community/guide-to-holiday-events-in-centre-county-santa-runs-festivals-carol-sings-services-and-more/"
+   },
+   {
+    "title": "New Year's wine run: 8 p.m. cutoff",
+    "text": "Fine Wine & Good Spirits stores will close by 8 p.m. on New Year's Eve, Thursday, Dec. 31, and stay closed on New Year's Day, the Pennsylvania Liquor Control Board says.",
+    "source": "https://www.pa.gov/agencies/lcb/shop-wine-spirits/holiday-hours"
+   }
+  ],
+  "sources": [
+   {
+    "name": "The Penn Stater Hotel: Christmas Eve Brunch (Dec. 24, 2026)",
+    "url": "https://www.thepennstaterhotel.com/happenings/christmas-eve-brunch/"
+   },
+   {
+    "name": "The Nittany Lion Inn: Feast of the Seven Fishes (Dec. 24, 2026)",
+    "url": "https://www.thenittanylioninn.com/happenings/feast-of-seven-fishes/"
+   },
+   {
+    "name": "State College Presbyterian Church: Advent & Christmas",
+    "url": "https://www.scpresby.org/advent-christmas/"
+   },
+   {
+    "name": "State College Presbyterian Church: Bulletin, Dec. 20, 2026 (PDF)",
+    "url": "https://www.scpresby.org/wp-content/uploads/2026/12/Bulletin-and-Insert-December-20-2026.pdf"
+   },
+   {
+    "name": "StateCollege.com: Christmas Day Dinner event listing",
+    "url": "https://www.statecollege.com/event/christmas-day-dinner/"
+   },
+   {
+    "name": "Happy Valley Casino: FAQ",
+    "url": "https://www.hvcasino.com/visit-us/faq"
+   },
+   {
+    "name": "Happy Valley Casino: Aces Social",
+    "url": "https://www.hvcasino.com/dining/aces-social"
+   },
+   {
+    "name": "Trader Joe's: State College store page",
+    "url": "https://locations.traderjoes.com/pa/state-college/629"
+   },
+   {
+    "name": "Wegmans: State College store page",
+    "url": "https://www.wegmans.com/stores/state-college-pa"
+   },
+   {
+    "name": "Pennsylvania Liquor Control Board: Holiday Hours",
+    "url": "https://www.pa.gov/agencies/lcb/shop-wine-spirits/holiday-hours"
+   },
+   {
+    "name": "Yahoo Shopping: Christmas Eve and Christmas Day 2026 store hours (Dec. 21, 2026)",
+    "url": "https://shopping.yahoo.com/general/article/christmas-eve-and-christmas-day-2026-store-hours-when-do-target-walmart-best-buy-cvs-and-more-stores-open-151604482.html"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Christmas dinner table",
+    "Christmas dinner",
+    "roast ham dinner"
+   ],
+   "alt": "A table set with a Christmas dinner",
+   "caption": "A Christmas dinner (illustrative)."
+  }
+ },
+ {
   "id": "2026-12-21-golf-loft-liquor-license-aspen",
   "date": "2026-12-21",
   "section": "Nightlife",
