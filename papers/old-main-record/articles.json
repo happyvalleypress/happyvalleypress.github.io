@@ -1,5 +1,137 @@
 [
  {
+  "id": "2026-12-23-centre-county-tax-increase-approved",
+  "date": "2026-12-23",
+  "section": "State College",
+  "headline": "Centre County approves 33% property tax increase in 2-1 vote, with two senior centers at risk",
+  "dek": "The $127.1 million budget for 2027 adds 2.6 mills, about $132 a year for the median owner, and leaves the Centre Hall and Penns Valley senior centers facing possible closure.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Centre County commissioners voted 2-1 on Tuesday, Dec. 22, to adopt a $127.1 million budget for 2027 that raises the county property tax by 2.6 mills, the first increase in 17 years. Mark Higgins and Amber Concepcion, the board's two Democrats, voted yes. Steve Dershem, its only Republican, voted no, the Centre Daily Times reported.",
+   "The increase takes the county rate from 7.84 to 10.44 mills, or about 33%. It is expected to bring in about $10 million a year. The final increase is the same size as the one the commissioners proposed on Dec. 1.",
+   "## What it adds to a tax bill",
+   "The median property owner will pay about $132 more a year, according to the Centre Daily Times. WPSU put the cost at about $11 a month for a home with a $300,000 market value. The 33% applies only to the county's share of the bill. Counting school and municipal taxes, the county says the average total bill will rise about 3.6%.",
+   "State College Borough homeowners will pay a second increase, because borough council approved three more mills of its own on Monday. By the Record's calculation from published estimates, the two votes together add roughly $180 a year for a $300,000 home that has the borough's homestead exclusion, and close to $280 for one that does not.",
+   "## What changes for seniors",
+   "The budget comes with about $4 million in savings, and some of them affect older residents. WPSU reported that commissioners are considering closing both the Penns Valley and Centre Hall senior centers and are working with community groups to find an alternative. The report gave no date for a decision. At a Dec. 16 question-and-answer session, officials said average attendance over three months was about 10 people at Centre Hall and 12 to 15 at Penns Valley, according to StateCollege.com.",
+   "Concepcion told WPSU that federal funding for the aging department \"was cut considerably this year\" and that the county is replacing part of it with local money. She said at the Dec. 16 session that the county is \"not making cuts to direct care for seniors,\" a category that includes in-home care and meal deliveries.",
+   "The county is also reducing free transit for residents aged 60 to 64. Those 65 and older keep their access. Libraries will receive flat funding.",
+   "\"We may know that from a fiscal standpoint, this action was necessary,\" Gregg Township resident Lauretta Dietrich said during public comment, according to WPSU. \"Nonetheless, we are pained and deeply saddened by it.\"",
+   "## Jobs and the jail",
+   "The county will leave 25 vacant positions unfilled, and five full-time employees are losing their jobs. Higgins told WTAJ the cuts reached the planning and aging departments, the correctional facility and the Recorder of Deeds office, and that the county found open positions for two of the affected employees.",
+   "The jail is the largest local cost and uses 44% of the county's property tax revenue, the Centre Daily Times reported, citing the county. Income from housing other counties' inmates has fallen as jail populations shrink across the state.",
+   "## Why the vote split",
+   "Higgins and Concepcion said state and federal money has not kept up with the cost of services the county must provide. Inflation has been about 56% since the last increase, the Centre Daily Times reported. Asked why the county did not raise taxes in smaller steps, Concepcion told WTAJ, \"The answer to that is the pandemic relief dollars.\" That money has now been spent.",
+   "Dershem said the county has to control its spending. \"We better learn how to say no,\" he said, according to the Centre Daily Times. A preliminary audit in August showed the county lost $7.5 million in 2025, he said at the Dec. 16 session.",
+   "## What to watch",
+   "The commissioners did not say whether more increases will follow. Higgins told WTAJ they \"don't know for certain,\" and said the county relies on $49 million to $50 million in grants, so a drop in that money would make future budgets harder to balance. The next decision for residents to follow is the one on the senior centers. School district taxes are set separately and were not part of this vote."
+  ],
+  "graphic": {
+   "left": {
+    "name": "7.84",
+    "note": "County mills in 2026"
+   },
+   "mid": "to",
+   "right": {
+    "name": "10.44",
+    "note": "County mills approved for 2027"
+   },
+   "facts": [
+    [
+     "Vote",
+     "2-1"
+    ],
+    [
+     "2027 budget",
+     "$127.1 million"
+    ],
+    [
+     "Cost to the median owner",
+     "About $132 a year"
+    ],
+    [
+     "Average total tax bill",
+     "Up about 3.6%"
+    ],
+    [
+     "Vacancies left unfilled",
+     "25"
+    ],
+    [
+     "Jail's share of property tax revenue",
+     "44%"
+    ]
+   ],
+   "barsTitle": "The county's money, in millions of dollars",
+   "bars": [
+    {
+     "k": "New property tax revenue, per year (approx.)",
+     "v": 10
+    },
+    {
+     "k": "2025 loss, preliminary audit",
+     "v": 7.5
+    },
+    {
+     "k": "Savings in the 2027 budget (approx.)",
+     "v": 4
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "First Night returns downtown on Dec. 31",
+    "text": "Ice carving runs from 10 a.m. to 6 p.m. and the Grand Procession starts at 6:30 p.m. Indoor shows require a 2027 First Night button; children 12 and under get in free with an adult. There will be no skating at Pegula Ice Arena this year because of a Penn State hockey game that evening, WTAJ reported.",
+    "source": "https://www.yahoo.com/lifestyle/food-drink/articles/first-night-state-college-returns-152103370.html"
+   },
+   {
+    "title": "Housing Transitions receives $10,000 in grants",
+    "text": "The State College nonprofit was one of 15 groups nationwide chosen for a $5,000 Choice Hotels community grant. HFL Corporation, which owns the Sleep Inn on Village Drive, matched it with another $5,000 through a family fund at Centre Foundation, StateCollege.com reported.",
+    "source": "https://www.statecollege.com/articles/local-news/housing-transitions-awarded-10k-in-grants-from-choice-hotels-state-college-sleep-inn-owner/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Centre Daily Times via Yahoo News, \"Centre County commissioners approve first property tax increase in 17 years,\" Dec. 22, 2026",
+    "url": "https://www.yahoo.com/news/politics/articles/centre-county-commissioners-approve-first-201646016.html"
+   },
+   {
+    "name": "WPSU, \"Centre County Commissioners approve 33% property tax increase, consider senior center consolidation,\" Dec. 22, 2026",
+    "url": "https://radio.wpsu.org/2026-12-22/centre-county-commissioners-approve-33-property-tax-increase-consider-senior-center-consolidation"
+   },
+   {
+    "name": "WTAJ via Yahoo News, \"Centre County approves 2027 budget in 2-1 vote, includes tax increase, job cuts,\" Dec. 22, 2026",
+    "url": "https://www.yahoo.com/news/politics/articles/centre-county-approves-2027-budget-225556503.html"
+   },
+   {
+    "name": "StateCollege.com, \"Centre County Residents, Commissioners Talk Proposed Tax Increase, Spending Cuts and Oversight at Q&A,\" Dec. 17, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/centre-county-residents-commissioners-talk-proposed-tax-increase-spending-cuts-and-oversight-at-qa/"
+   },
+   {
+    "name": "StateCollege.com, \"State College Council Approves 2027 Budget, Tax Increase,\" Dec. 22, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/state-college-council-approves-2027-budget-tax-increase/"
+   },
+   {
+    "name": "WTAJ via Yahoo, \"First Night State College returns to ring in 2027,\" Dec. 22, 2026",
+    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/first-night-state-college-returns-152103370.html"
+   },
+   {
+    "name": "StateCollege.com, \"Housing Transitions Awarded $10K in Grants From Choice Hotels, State College Sleep Inn Owner,\" Dec. 22, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/housing-transitions-awarded-10k-in-grants-from-choice-hotels-state-college-sleep-inn-owner/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Centre County Courthouse Bellefonte",
+    "Bellefonte Pennsylvania downtown",
+    "Bellefonte Pennsylvania"
+   ],
+   "alt": "The Centre County Courthouse in Bellefonte, Pennsylvania",
+   "caption": "Bellefonte, the Centre County seat (file photo)."
+  }
+ },
+ {
   "id": "2026-12-22-state-college-2027-budget-approved",
   "date": "2026-12-22",
   "section": "State College",

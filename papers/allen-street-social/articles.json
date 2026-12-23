@@ -1,5 +1,180 @@
 [
  {
+  "id": "2026-12-23-new-years-eve-dinners-parties-prices",
+  "date": "2026-12-23",
+  "section": "Nightlife",
+  "headline": "New Year's Eve in State College: an $85 prix fixe, a $60 casino buffet and downtown dancing",
+  "dek": "Barrel 21 serves four courses for $85 on Thursday, Dec. 31, Happy Valley Casino runs a $60 buffet from 5 p.m., and The Basement Nightspot lists $12.51 general admission with a midnight toast.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "New Year's Eve falls on Thursday, Dec. 31, and State College's options run from a $12.51 dance-floor ticket to an $85 four-course dinner. Barrel 21 on North Atherton Street has the prix fixe, from 4 to 9 p.m.; Happy Valley Casino has a $60 buffet and a DJ starting at 5 p.m.; and The Basement Nightspot downtown is open from 9 p.m. to 2 a.m. Here is what each one includes, plus the places that have posted a time but not a price.",
+   "## The sit-down dinners",
+   "Barrel 21, 2255 N. Atherton St., lists its four-course, chef-curated dinner at $85 per person. That includes a limoncello tasting for guests 21 and older; other drinks are extra. If four courses is too many, the restaurant says guests can also order from a selection of its regular dinner menu. Space is limited, so book online or call 814-308-9522. One wrinkle: the event page gives the day as both Wednesday and Thursday. Dec. 31 is a Thursday, but confirm the date when you reserve. For comparison, last year's page listed the dinner at $75.",
+   "At the Nittany Lion Inn, 200 W. Park Ave., we found no New Year's Eve menu on the events calendar. What it does show is Lionne's weekly Prime Rib Thursday, running through Dec. 31. That is a 10-ounce prime rib with red wine jus, seasonal vegetables and a Boursin Yorkshire pudding for $40. Call 814-865-8500 to make sure the special holds on the holiday.",
+   "Grace at Carnegie House, 100 Cricklewood Drive, has a New Year's Eve dinner listed from 5 to 9 p.m., with no price or menu on the listing. The restaurant's number is 814-234-2424.",
+   "## No reservation? Try the buffets",
+   "India Pavilion, 222 E. Calder Way, plans a New Year's Eve dinner buffet from 5 to 10 p.m., and its listing says no reservations are necessary. It promises new vegetarian and non-vegetarian entrees, appetizers, desserts and drinks. The price is not listed, so check before you go.",
+   "Happy Valley Casino, 2877 E. College Ave., starts its party at 5 p.m. There is a $60 buffet, music from DJ Broxsteady and drawings through the evening, including a $2,027 cash grand prize, according to Onward State's holiday roundup. You must be 21 or older. The casino's restaurant page does not mention the event, so call 814-996-2694 for buffet hours.",
+   "## Where to be at midnight",
+   "The Basement Nightspot, 112 W. College Ave., has DJ Dylan Bowski from 9 p.m. to 2 a.m. and a complimentary champagne toast at midnight. The event is 21 and up with valid ID. The listing showed the $9.31 presale tier as sold out, with general admission at $12.51 and a last-call tier at $14.64. A DJ booth package for up to 10 guests is $76.54, but it also requires buying two bottle-service items.",
+   "Big Spring Spirits' tasting room, inside the Scholar Hotel on East Beaver Avenue, is a quieter pick. Its $7 Martini Madness runs Thursdays from 6 to 10 p.m., and the listing spans Dec. 24 to Jan. 7. It does not mention New Year's Eve specifically, so ask whether hours change.",
+   "With kids, or without alcohol, the choice is First Night State College downtown. Buttons are $15 and no longer sold online; get one at shops including The Corner Room, Otto's and the Original Waffle Shop, or from volunteers at the venues on Dec. 31. Northland Bowl, 1521 Martin St., also lists a New Year's Eve event at 3 p.m.; call 814-237-1500 for details and to book a spot.",
+   "## Getting home, or not going home",
+   "Parking at downtown garages, meters and lots is free with no time limit through Jan. 3, but a room may be the better plan if you are toasting. The Nittany Lion Inn's First Night package is $149 plus tax with code NEWYEAR27 and includes two festival buttons and late checkout. Country Inn & Suites advertises rates from $129 plus tax, also with two buttons, and a free downtown shuttle until 1 a.m.",
+   "Do not count on the bus the next day: CATA does not run on New Year's Day.",
+   "Our take: Barrel 21 is the clearest dinner deal because the price and format are posted, and it ends early enough to get downtown before midnight. On a tighter budget, India Pavilion followed by The Basement needs only one ticket. Listings change, so call this week. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$85",
+    "note": "Four-course dinner, Barrel 21"
+   },
+   "mid": "·",
+   "right": {
+    "name": "$12.51",
+    "note": "General admission, The Basement Nightspot (21+)"
+   },
+   "facts": [
+    [
+     "Barrel 21",
+     "4–9 p.m. · 2255 N. Atherton St. · 814-308-9522"
+    ],
+    [
+     "Happy Valley Casino",
+     "From 5 p.m. · 2877 E. College Ave. · 21+"
+    ],
+    [
+     "Grace at Carnegie House",
+     "5–9 p.m. · 100 Cricklewood Drive · 814-234-2424"
+    ],
+    [
+     "India Pavilion",
+     "5–10 p.m. · 222 E. Calder Way · no reservations"
+    ],
+    [
+     "The Basement Nightspot",
+     "9 p.m.–2 a.m. · 112 W. College Ave. · 21+"
+    ]
+   ],
+   "barsTitle": "New Year's Eve listed prices per person ($)",
+   "bars": [
+    {
+     "k": "Barrel 21 dinner",
+     "v": 85
+    },
+    {
+     "k": "Casino buffet",
+     "v": 60
+    },
+    {
+     "k": "Lionne prime rib",
+     "v": 40
+    },
+    {
+     "k": "First Night button",
+     "v": 15
+    },
+    {
+     "k": "The Basement GA",
+     "v": 12.51
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Last holiday movies tonight",
+    "text": "The State Theatre, 130 W. College Ave., closes its holiday run today with \"A Christmas Story\" at 4:30 p.m. and \"White Christmas\" at 7:30 p.m. Box office: 814-272-0606.",
+    "source": "https://thestatetheatre.org/calendar/"
+   },
+   {
+    "title": "Bowl watch party at Champs",
+    "text": "The Centre County Chapter of the Penn State Alumni Association lists a Music City Bowl watch party at Champs Sports Grill, 1611 N. Atherton St., on Wednesday, Dec. 30. Kickoff is 3 p.m.",
+    "source": "https://allevents.in/state-college/watch-party-liberty-mutual-music-city-bowl/200031310960834"
+   },
+   {
+    "title": "Zeno's plans a Christmas Eve pajama party",
+    "text": "Zeno's Pub, 100 W. College Ave., is listed as open Thursday with a pajama party at 7 p.m., according to the local bar calendar Nittany Nights. The same page shows 3 Dots Downtown closed through Dec. 29.",
+    "source": "https://nittanynights.com/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Barrel 21: New Year's Eve 2026",
+    "url": "https://www.barrel21distillery.com/event-details/new-years-eve-2026-at-barrel-21"
+   },
+   {
+    "name": "Barrel 21: New Year's Eve (2025 page)",
+    "url": "https://www.barrel21distillery.com/event-details/new-years-eve-at-barrel-21"
+   },
+   {
+    "name": "The Nittany Lion Inn: Happenings calendar",
+    "url": "https://www.thenittanylioninn.com/happenings/"
+   },
+   {
+    "name": "The Nittany Lion Inn: Prime Rib Thursday",
+    "url": "https://www.thenittanylioninn.com/happenings/prime-rib-thursday/"
+   },
+   {
+    "name": "AllEvents: New Year's Eve Dinner, Grace at Carnegie House",
+    "url": "https://allevents.in/state-college/new-years-eve-dinner/200031296873845"
+   },
+   {
+    "name": "Grace at Carnegie House",
+    "url": "https://www.graceatcarnegie.com/"
+   },
+   {
+    "name": "AllEvents: 2027 NYE Dinner Buffet, India Pavilion",
+    "url": "https://allevents.in/state-college/2027-nye-dinner-buffet/200031056497958"
+   },
+   {
+    "name": "Onward State: Compiling State College Holiday Events (Dec. 10, 2026)",
+    "url": "https://onwardstate.com/2026/12/10/compiling-state-college-holiday-events/"
+   },
+   {
+    "name": "Happy Valley Casino: Aces Social",
+    "url": "https://www.hvcasino.com/dining/aces-social"
+   },
+   {
+    "name": "AllEvents: New Year's Eve '27, The Basement Nightspot",
+    "url": "https://allevents.in/state-college/new-years-eve-27/100002006500197103"
+   },
+   {
+    "name": "AllEvents: Martini Madness, Big Spring Spirits Tasting Room",
+    "url": "https://allevents.in/state-college/martini-madness/200031353294620"
+   },
+   {
+    "name": "First Night State College: Buy a Button",
+    "url": "https://firstnightstatecollege.com/buy-a-button/"
+   },
+   {
+    "name": "AllEvents: New Year's Eve 2027, Northland Bowl",
+    "url": "https://allevents.in/state-college/new-years-eve-2027/200031145113123"
+   },
+   {
+    "name": "First Night State College: Hotel packages",
+    "url": "https://firstnightstatecollege.com/hotel-packages/"
+   },
+   {
+    "name": "Downtown State College Improvement District: Holiday Parking Program",
+    "url": "https://downtownstatecollege.com/events/holiday-parking-2-hours-free/"
+   },
+   {
+    "name": "CATA: Service calendar",
+    "url": "https://catabus.com/rider-tools/riders/service-calendar/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "champagne toast glasses",
+    "champagne glasses",
+    "New Year's Eve party"
+   ],
+   "alt": "Glasses of champagne ready for a toast",
+   "caption": "Champagne for a New Year's toast (illustrative)."
+  }
+ },
+ {
   "id": "2026-12-22-christmas-eve-christmas-day-where-to-eat",
   "date": "2026-12-22",
   "section": "Guides",

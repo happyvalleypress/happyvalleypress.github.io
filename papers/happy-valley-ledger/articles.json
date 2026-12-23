@@ -1,1352 +1,1520 @@
 [
-  {
-    "id": "2026-12-22-protect-college-sports-act-penn-state",
-    "date": "2026-12-22",
-    "section": "Analysis",
-    "headline": "Penn State backs college sports bill that puts 12 of its teams over international limit",
-    "dek": "The Protect College Sports Act cleared the Senate 71-27 and awaits President Trump's signature; it would raise the spending cap to $49 million and hold rosters to 20% international athletes from 2029.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Pegula Ice Arena",
-        "Bryce Jordan Center",
-        "Beaver Stadium"
-      ],
-      "alt": "Pegula Ice Arena, home of Penn State hockey, in University Park",
-      "caption": "Pegula Ice Arena in University Park (file photo). Both Penn State hockey teams are above the bill's 20% international limit, by StateCollege.com's count."
-    },
-    "body": [
-      "Penn State put its name behind a sweeping federal rewrite of college sports rules on Monday, Dec. 21, a day after Congress finished work on it. The Senate passed the Protect College Sports Act 71-27 early Sunday in Washington, ESPN reported, and the bill now needs only President Donald Trump's signature. For Penn State, it brings a higher spending ceiling, tighter transfer rules and a roster limit that a dozen of its teams would not meet today.",
-      "In a joint statement, President Neeli Bendapudi and athletic director Pat Kraft said the bill's passage \"marks a historic moment for intercollegiate athletics,\" as reported by Onward State. Penn State on SI quoted the same statement calling it an \"important step toward a more stable and sustainable future for college sports.\"",
-      "That is a shift in tone. In July, Bendapudi and Kraft wrote to Sen. John Fetterman with concerns about an earlier version, according to The Daily Collegian. Fetterman and Pennsylvania's other senator, Dave McCormick, both voted yes on Sunday.",
-      "## The 20% question",
-      "The provision that touches the most Penn State teams was added in the House: no more than 20% of any roster could be international athletes. It would take effect July 1, 2029, ESPN reported, and could be changed before then.",
-      "StateCollege.com audited the rosters by listed hometown and found 12 of Penn State's 31 varsity teams over that line, seven men's and five women's. Men's tennis is highest at 70% (7 of 10). Men's basketball, women's fencing, women's golf and women's tennis are each at 50%. Men's hockey is at 48% (12 of 25) and women's hockey at 41% (9 of 22). The Collegian put the total at 11 teams.",
-      "Men's basketball has the most visible problem. A 15-man roster could carry only three international players under the cap, the Collegian noted, and coach Mike Rhoades has seven. Through 12 games they had produced 50.4% of the team's points. \"I don't like it because I think higher education should give everybody in the world opportunities,\" Rhoades said last week, before the Senate vote. He added: \"You got to follow the rules. I don't make the rules.\"",
-      "## More money, in separate buckets",
-      "The bill sets a cap of $49 million per school for payments to athletes, up from about $21.5 million now. Yahoo Sports reported the breakdown: $22.5 million to retain players, $21.6 million for high school recruits and transfers, and $5 million for non-revenue sports. The higher cap would apply as soon as the bill is signed. The number is not new to Penn State, because the Big Ten adopted a framework with the same $49 million figure in October, according to Onward State.",
-      "A cap is a ceiling, not a budget. Schools still have to find the money, and Penn State is also paying for a $700 million Beaver Stadium renovation, Penn State on SI noted. The bill also bars the wealthiest schools from cutting women's and Olympic sports for nine years, ESPN reported.",
-      "## Transfers and coaches",
-      "Athletes would get one transfer without penalty, plus exceptions such as a head coach leaving. A second transfer outside those exceptions would cost a year of eligibility. Players would have five years to compete, starting when they enroll or turn 19, whichever comes first. Yahoo Sports reported that athletes who have already transferred are expected to get one more free move.",
-      "For coaches, the bill caps school-funded buyouts at one year's average salary and stops football staff from leaving for another program before their season ends. How the buyout cap would treat contracts already signed, including Matt Campbell's, is described differently in local reports, so the Ledger is leaving that open until the final text is applied.",
-      "## What happens next",
-      "Trump had not signed the bill as of the reports available Monday night. Yahoo Sports reported that he may do so on Jan. 1 at a College Football Playoff quarterfinal, with the Rose Bowl one of the sites under discussion. The House changes may not be settled either: Sen. Eric Schmitt, a co-sponsor, said the Senate could revisit them next year, according to ESPN.",
-      "Analysis: the spending and transfer rules will matter first, because the portal opens Jan. 4 and Campbell's staff is building its 2027 roster now. The international cap is the slower and larger issue. Coaches in hockey, tennis, fencing and basketball recruit years ahead, and a player who enrolls next fall could still be on a roster when the limit begins in July 2029. The next two recruiting classes will show whether those programs expect it to survive."
-    ],
-    "graphic": {
-      "left": {
-        "name": "12 of 31",
-        "note": "Penn State teams over 20%"
-      },
-      "mid": "71-27",
-      "right": {
-        "name": "$49M",
-        "note": "New cap per school"
-      },
-      "facts": [
-        [
-          "Status",
-          "Passed Congress, awaiting signature"
-        ],
-        [
-          "Senate vote",
-          "71-27, Dec. 20"
-        ],
-        [
-          "Current cap",
-          "About $21.5 million"
-        ],
-        [
-          "International limit",
-          "20% of each roster"
-        ],
-        [
-          "Limit begins",
-          "July 1, 2029"
-        ],
-        [
-          "Free transfers",
-          "One, with exceptions"
-        ]
-      ],
-      "barsTitle": "International athletes, % of roster (StateCollege.com count)",
-      "bars": [
-        {
-          "k": "Men's tennis",
-          "v": 70
-        },
-        {
-          "k": "Men's basketball",
-          "v": 50
-        },
-        {
-          "k": "Women's fencing",
-          "v": 50
-        },
-        {
-          "k": "Women's golf",
-          "v": 50
-        },
-        {
-          "k": "Women's tennis",
-          "v": 50
-        },
-        {
-          "k": "Men's hockey",
-          "v": 48
-        },
-        {
-          "k": "Women's hockey",
-          "v": 41
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "title": "Men's Basketball",
-        "text": "Penn State (9-4) plays Saint Joseph's (10-2) tonight, Dec. 22, at 7 p.m. ET at the GIANT Center in Hershey, on B1G+. It is the teams' first meeting since 2011, and Penn State leads the series 14-10. Leading scorer Ivan Jurić is likely to miss a second straight game with a back injury, according to a preview by The Sports Leader.",
-        "source": "https://sjuhawks.com/news/2026/12/21/mens-basketball-wraps-non-conference-schedule-against-penn-state.aspx"
-      },
-      {
-        "title": "Football",
-        "text": "Wide receiver Chase Sowell accepted an invitation Monday to the Senior Bowl, set for Jan. 30 in Mobile, Ala. He has 48 catches for 499 yards and six touchdowns this season and has said he plans to play in the Music City Bowl on Dec. 30 if healthy.",
-        "source": "https://www.psucollegian.com/football/penn-state-wr-chase-sowell-accepts-senior-bowl-invite/article_bfc00945-6657-4715-89e4-3ee25da57b0f.html"
-      }
-    ],
-    "sources": [
-      {
-        "name": "ESPN: Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
-        "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win"
-      },
-      {
-        "name": "ESPN: Now that the Protect College Sports Act has passed, what does it actually do?",
-        "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained"
-      },
-      {
-        "name": "Yahoo Sports: Protect College Sports Act, what you need to know about what's in the bill",
-        "url": "https://sports.yahoo.com/college-football/article/after-senate-passage-of-modified-protect-college-sports-act-heres-what-you-need-to-know-about-whats-in-the-bill-064613411.html"
-      },
-      {
-        "name": "Yahoo Sports: President Trump may sign college sports-altering bill at Rose Bowl game",
-        "url": "https://sports.yahoo.com/college-football/articles/president-trump-may-sign-college-183032058.html"
-      },
-      {
-        "name": "StateCollege.com: Which Penn State Sports Teams Exceed the PCSA's 20% International Roster Limit?",
-        "url": "https://www.statecollege.com/articles/penn-state-sports/which-penn-state-sports-teams-exceed-the-pcsas-20-international-roster-limit/"
-      },
-      {
-        "name": "Onward State via NewsBreak: Bendapudi and Kraft release joint statement on the Protect College Sports Act",
-        "url": "https://www.newsbreak.com/onward-state-1763463/5083694909109-penn-state-president-neeli-bendapudi-pat-kraft-release-joint-statement-regarding-protect-college-sports-act"
-      },
-      {
-        "name": "The Daily Collegian: The Senate passes Protect College Sports Act",
-        "url": "https://www.psucollegian.com/football/the-senate-passes-protect-college-sports-act-president-donald-trump-signature-next-to-codify-into/article_48148f22-dab1-4985-947c-c3d22421159f.html"
-      },
-      {
-        "name": "The Daily Collegian: How Protect College Sports Act could have major impact on Penn State men's basketball",
-        "url": "https://www.psucollegian.com/sports/men_basketball/how-protect-college-sports-act-could-have-major-impact-on-penn-state-men-s-basketball/article_e16584dd-dbce-4e67-a312-8794165a5c55.html"
-      },
-      {
-        "name": "Penn State on SI: How the Protect College Sports Act Is Both Good and Bad for Penn State",
-        "url": "https://www.si.com/college/pennstate/football/how-the-protect-college-sports-act-is-both-good-and-bad-for-penn-state"
-      },
-      {
-        "name": "StateCollege.com via NewsBreak: What Does the Protect College Sports Act Mean for Penn State?",
-        "url": "https://www.newsbreak.com/statecollege-com-1763456/5082178923358-what-does-the-protect-college-sports-act-mean-for-penn-state"
-      },
-      {
-        "name": "Onward State: What The Protect College Sports Act Means For Penn State Athletics",
-        "url": "https://onwardstate.com/2026/12/20/what-the-protect-college-sports-act-means-for-penn-state-athletics/"
-      },
-      {
-        "name": "Saint Joseph's University: Men's Basketball Wraps Non-Conference Schedule Against Penn State",
-        "url": "https://sjuhawks.com/news/2026/12/21/mens-basketball-wraps-non-conference-schedule-against-penn-state.aspx"
-      },
-      {
-        "name": "The Sports Leader: Penn State faces Saint Joseph's with Ivan Juric's status uncertain",
-        "url": "https://www.thesportsleader.com/2026/12/21/penn-state-faces-saint-josephs-with-ivan-jurics-status-uncertain/"
-      }
-    ]
+ {
+  "id": "2026-12-23-saint-josephs-penn-state-turnovers-hershey",
+  "date": "2026-12-23",
+  "section": "Men's Basketball",
+  "headline": "Penn State commits 22 turnovers and goes cold late in 66-55 loss to Saint Joseph's",
+  "dek": "Tied at 53 with about eight minutes left in Hershey, the Nittany Lions were outscored 13-2 the rest of the way and enter the holiday break at 9-5.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Giant Center Hershey",
+    "Hershey Pennsylvania arena",
+    "Bryce Jordan Center"
+   ],
+   "alt": "The GIANT Center arena in Hershey, Pennsylvania",
+   "caption": "The GIANT Center in Hershey, Pa., where Penn State lost to Saint Joseph's on Tuesday (file photo)."
   },
-  {
-    "id": "2026-12-21-wrestling-collegiate-duals-sweep",
-    "date": "2026-12-21",
-    "section": "Wrestling",
-    "headline": "Penn State wrestling outscores three opponents 149-3 as Mesenbrink sets NCAA tech-fall record",
-    "dek": "The Nittany Lions beat Oregon State 50-0, Duke 57-0 and Binghamton 42-3 in Vestal, N.Y., setting a program scoring record and stretching their dual streak to 93.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 3,
-    "image": {
-      "queries": [
-        "Penn State wrestling",
-        "Penn State Nittany Lions wrestling",
-        "Rec Hall Penn State"
-      ],
-      "alt": "Penn State wrestlers competing on a mat",
-      "caption": "Penn State wrestling in competition (file photo); the Lions swept three duals in Vestal, N.Y., on Dec. 20."
-    },
-    "body": [
-      "Penn State wrestling finished the first half of its season the way it has finished most things lately: without much resistance. At the Collegiate Wrestling Duals at West Gym in Vestal, N.Y., on Sunday, Dec. 20, the top-ranked Nittany Lions beat Oregon State 50-0, Duke 57-0 and host Binghamton 42-3. Across the three duals they outscored their opponents 149-3, and they head into the holiday break 7-0.",
-      "The sweep pushed Penn State's dual-meet winning streak to 93 in a row, dating to the 2019-20 season. Penn State Athletics calls it the longest streak in NCAA wrestling history. The Lions won 29 of the 30 dual bouts they wrestled on Sunday, according to On3 and FloWrestling.",
-      "## A record day against Duke",
-      "The middle dual produced the headline number. Penn State's 57-0 win over Duke was the most points the program has ever scored in a single dual, according to Penn State Athletics and the Centre Daily Times. EssentiallySports reported that it was also the largest margin of victory in program history, topping a previous best of 55-0.",
-      "The Lions got there with six straight pins to open the dual, five of them in the first period, for a 36-0 lead. In order, Luke Lilledahl (125) pinned his opponent in 1:16, Braiden Weaver (133) in 1:38, Marcus Blaze (141) in 2:59, Shayne Van Ness (149) in 4:47, 157-pounder Kasak in 1:41 and PJ Duke (165) in 1:16, per On3's bout-by-bout results. Mitchell Mesenbrink, Asher Cunningham and Josh Barr then added technical falls, and heavyweight Connor Mirasola won by forfeit because Duke did not field a wrestler, EssentiallySports reported. Penn State had 25 takedowns to Duke's zero and scored bonus points at all 10 weights.",
-      "## Mesenbrink takes the tech-fall record",
-      "The individual milestone also came against Duke. Mesenbrink, ranked No. 1 at 174 pounds, beat Aidan Wallace 17-2 in 3:14 for his 46th career technical fall, which the Centre Daily Times described as making him \"the NCAA's all-time career technical fall leader.\" EssentiallySports reported that the previous record of 45 was shared by Isaiah Martinez and Kyle Shoop.",
-      "Mesenbrink did not stop there. He also teched Oregon State's Adrien Reyes 17-2 in 4:05 and, in the Binghamton dual, beat No. 21 Carter Baer 22-5 in 5:27, according to Penn State's official results. That leaves him with 47 career technical falls. (The Centre Daily Times listed the Baer score as 22-7; this story uses the official box score.)",
-      "## Bonus points everywhere, one loss at heavyweight",
-      "The opener against Oregon State set the tone. Lilledahl won by injury default, No. 11 Masanosuke Ono stepped in at 133 and won a 19-6 major decision, Van Ness and Cunningham recorded falls, and Connor Pierce, Duke, Mesenbrink and Mirasola all won by technical fall, per On3 and FloWrestling.",
-      "Binghamton (4-1) was the only team to score. Penn State won the first nine bouts for a 42-0 lead, with Lilledahl (17-2), Van Ness (17-2), Mesenbrink and Barr (19-3) all winning by technical fall and Pierce (3:16) and Duke (3:14) by fall. At heavyweight, No. 20 Charlie Tibbitts beat No. 14 Mirasola 8-6, the only dual bout Penn State lost all day.",
-      "Penn State Athletics counted the day's totals at 10 falls, 11 technical falls, four major decisions, an injury default and a forfeit, with a 92-5 edge in takedowns. Including extra bouts, the Lions went 31-2 on the day.",
-      "## What it means",
-      "Analysis: none of Sunday's opponents was expected to threaten Penn State, so the scores say more about the Lions' depth and pace than about any shift in the national picture. The heavyweight loss is the one thread worth watching; Mirasola's 8-6 defeat was the lone blemish in a lineup otherwise led by No. 1-ranked wrestlers at 125, 141, 165, 174 and 197.",
-      "The real tests start after the break. Penn State opens its Big Ten dual schedule at Rutgers on Saturday, Jan. 9, at Jersey Mike's Arena in Piscataway, N.J., with the first bout at 4 p.m. ET on Big Ten Network, according to Penn State Athletics."
+  "body": [
+   "Penn State men's basketball lost 66-55 to Saint Joseph's on Tuesday night, Dec. 22, at the GIANT Center in Hershey, going scoreless for the final 4 minutes, 17 seconds of its last nonconference game. The Nittany Lions (9-5, 0-2 Big Ten) committed 22 turnovers and shot 32%, and they head into the holiday break with a two-game winning streak over.",
+   "The game was there to be won. Penn State led 32-30 at halftime and was tied at 53 with about eight minutes left. Saint Joseph's (11-2) closed on a 13-2 run.",
+   "\"Can't win a college basketball game turning it over 22 times,\" head coach Mike Rhoades told reporters, as quoted by On3. \"Just really disappointed in that.\"",
+   "## Free throws hid a slow start",
+   "Penn State's halftime lead was built at the foul line, where it made 13 of 14 in the first half, according to Saint Joseph's recap. The offense was already struggling. The Lions made two of their first seven shots, and a 14-6 Hawks run that included five Penn State turnovers in about four minutes put Saint Joseph's up 18-14.",
+   "For the game, Penn State made 17 of 53 shots and 5 of 24 three-pointers. On3 noted it was the second straight game in which the Lions were held under 40% from the field; against Lafayette on Saturday, defense covered for it. On Tuesday they out-rebounded Saint Joseph's 42-33 and went 16 of 19 on free throws, and still lost by 11.",
+   "## Ranson makes seven threes",
+   "Freshman guard BJ Ranson was the difference on the other side. He scored a career-high 26 points and made seven three-pointers, two more than Penn State's entire team. Khaafiq Myers added 13 points, six assists and five rebounds, and Sean Logan had nine points, eight rebounds and four blocks, all of the blocks after halftime.",
+   "Saint Joseph's went up 48-41 with 12:09 to play. Back-to-back threes by Brant Byers and Roberts Blums cut it to 50-49, Onward State reported, and Roko Prkačin then gave Penn State a 51-50 lead with just under nine minutes left. Ranson answered with another three.",
+   "After that, Penn State made one of its final 10 field goal attempts, according to On3. Logan Carey's jumper with 3:56 left put the Hawks ahead by six and was the last basket by either team.",
+   "\"I think it was a tie game or a one-possession game with seven minutes left, and we really hurt ourselves,\" Rhoades said.",
+   "The ending was untidy. Byers was ejected for a flagrant foul after a video review, and two players from each team, including Dasonte Bowen and Blums for Penn State, were given technical fouls. On3 put the delay at nearly 10 minutes.",
+   "## Life without Jurić",
+   "Center Ivan Jurić missed his second straight game with a back injury. He averages 14.8 points and 11.4 rebounds, and The Daily Collegian ranked the latter fourth in the country. Rhoades said Saturday that Jurić would be out \"a little bit longer\" than day-to-day.",
+   "Prkačin, who started at center in Jurić's place on Saturday, led Penn State with 16 points on 6-of-12 shooting and six rebounds. He was the only Nittany Lion in double figures. Blums scored nine and Thomas Allard eight. Bowen had nine rebounds and six assists to go with five points. Josh Reed, who scored 22 against Lafayette, took three shots and got all six of his points on free throws, which carried him past 800 for his career.",
+   "## Analysis: the turnovers matter most",
+   "Missing a leading scorer explains some of the shooting. It explains less of the ball handling. Penn State gave the ball away nine times against Lafayette, matching its season low, and 22 times three days later against a team that brought full-court pressure. The Lions also had 36 turnovers across their two Big Ten losses, to Nebraska and Illinois, by Onward State's count. The pattern so far is that Penn State's offense works until an opponent speeds it up.",
+   "The schedule now offers time, if not relief. Penn State does not play again until Saturday, Jan. 2, when Oregon visits the Bryce Jordan Center at 2 p.m. ET on Big Ten Network. The Ducks are 8-5 and have also lost their first two conference games. The 11 days between games give Jurić's back a chance to heal and Rhoades a stretch of practice to work on the problem he named."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Saint Joseph's",
+    "note": "11-2"
+   },
+   "mid": "66-55",
+   "right": {
+    "name": "Penn State",
+    "note": "9-5"
+   },
+   "facts": [
+    [
+     "Turnovers",
+     "Penn State 22, Saint Joseph's 16"
     ],
-    "graphic": {
-      "left": {
-        "name": "149",
-        "note": "Penn State points"
-      },
-      "mid": "3-0",
-      "right": {
-        "name": "3",
-        "note": "Opponents' points"
-      },
-      "facts": [
-        [
-          "Venue",
-          "West Gym, Vestal, N.Y."
-        ],
-        [
-          "Record",
-          "7-0"
-        ],
-        [
-          "Dual win streak",
-          "93"
-        ],
-        [
-          "Dual bouts won",
-          "29 of 30"
-        ],
-        [
-          "Takedowns",
-          "92-5"
-        ],
-        [
-          "Next",
-          "At Rutgers, Jan. 9, 4 p.m. ET"
-        ]
-      ],
-      "barsTitle": "Penn State points per dual",
-      "bars": [
-        {
-          "k": "vs. Oregon State",
-          "v": 50
-        },
-        {
-          "k": "vs. Duke",
-          "v": 57
-        },
-        {
-          "k": "vs. Binghamton",
-          "v": 42
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "text": "Women's Basketball: Penn State beat Fordham 68-66 at Rec Hall on Sunday, Dec. 20, behind 19 points from Devyn Quigley and 15 from Skylar Durley. Enjulina Gonzalez's turnaround jumper in the final 90 seconds put the Lady Lions (2-11) ahead for good. Purdue visits Rec Hall on Dec. 29 at 6 p.m. for the Big Ten home opener.",
-        "source": "https://gopsusports.com/news/2026/12/20/lady-lions-earns-68-66-win-over-fordham"
-      },
-      {
-        "text": "Men's Basketball: Penn State (9-4) plays Saint Joseph's on Tuesday, Dec. 22, in Hershey, after Saturday's 68-45 win over Lafayette at Rec Hall.",
-        "source": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
-      }
+    [
+     "Field goals",
+     "Penn State 32.1%, Saint Joseph's 42.4%"
     ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: Nittany Lions Dominate Collegiate Wrestling Duals, Defeat Binghamton 42-3",
-        "url": "https://gopsusports.com/news/2026/12/20/nittany-lions-dominate-collegiate-wrestling-duals-defeat-binghamton-42-3"
-      },
-      {
-        "name": "On3: Penn State wrestling goes 3-0 at the Collegiate Wrestling Duals; full match results",
-        "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/live-updates-penn-state-match-results-bout-scores-and-more-from-the-collegiate-wrestling-duals/"
-      },
-      {
-        "name": "FloWrestling: Penn State Runs The Table With Three Dominant Wins At The 2026 Journeymen Collegiate Duals",
-        "url": "https://www.flowrestling.org/articles/16684494-penn-state-wrestling-live-updates-results-from-journeymen-duals"
-      },
-      {
-        "name": "EssentiallySports: Penn State Creates NCAA History With Biggest-Ever Victory Margin Against Duke",
-        "url": "https://essentiallysports.com/penn-state-creates-ncaa-history-with-biggest-ever-victory-margin-against-duke"
-      },
-      {
-        "name": "Centre Daily Times via NewsBreak: Penn State wrestling, Mitchell Mesenbrink set records at Journeymen Collegiate Duals",
-        "url": "https://www.newsbreak.com/centre-daily-times-1592552/5082048814238-penn-state-wrestling-mitchell-mesenbrink-set-records-at-journeymen-collegiate-duals"
-      },
-      {
-        "name": "Penn State Athletics: Lady Lions Earn 68-66 Win over Fordham",
-        "url": "https://gopsusports.com/news/2026/12/20/lady-lions-earns-68-66-win-over-fordham"
-      },
-      {
-        "name": "Penn State Athletics: Defense Powers Penn State Past Lafayette in Return to Rec Hall",
-        "url": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
-      }
+    [
+     "Three-pointers",
+     "Penn State 5 of 24 (20.8%)"
+    ],
+    [
+     "Rebounds",
+     "Penn State 42, Saint Joseph's 33"
+    ],
+    [
+     "Closing run",
+     "13-2, Saint Joseph's"
+    ],
+    [
+     "Next",
+     "Oregon, Jan. 2, 2 p.m. ET, BTN"
     ]
-  },
-  {
-    "id": "2026-12-20-mbb-lafayette-rec-hall",
-    "date": "2026-12-20",
-    "section": "Men's Basketball",
-    "headline": "Josh Reed scores 22 as short-handed Penn State routs Lafayette 68-45 at Rec Hall",
-    "dek": "Without leading scorer Ivan Jurić, Penn State held Lafayette to 29.8% shooting and the fewest points by any opponent this season, improving to 9-4 before Tuesday's game in Hershey.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Rec Hall Penn State",
-        "Rec Hall University Park",
-        "Penn State Nittany Lions basketball"
-      ],
-      "alt": "Rec Hall, the historic Penn State athletics building on the University Park campus",
-      "caption": "Rec Hall on Penn State's University Park campus, where the Nittany Lions beat Lafayette on Dec. 19 (file photo)."
+   ],
+   "barsTitle": "Leading scorers, points",
+   "bars": [
+    {
+     "k": "BJ Ranson (SJU)",
+     "v": 26
     },
-    "body": [
-      "Penn State men's basketball went back to Rec Hall on Saturday, Dec. 19, and left with its most complete defensive game of the season. Graduate forward Josh Reed scored 22 points, 18 of them in the first half, as the Nittany Lions beat Lafayette 68-45 in front of 3,747 fans in University Park. Penn State (9-4) did it without sophomore center Ivan Jurić, its leading scorer and rebounder, and with only eight players in the rotation.",
-      "The win was Penn State's second in a row, following two lopsided Big Ten losses. It also closed the nonconference home schedule, The Daily Collegian noted: the Lions finished 8-0 at home against nonconference opponents, according to Penn State Athletics.",
-      "## Built on defense",
-      "Lafayette (5-8) never found the basket. The Leopards made 6 of 29 shots in the first half and finished at 29.8% (17 of 57) from the field and 22% (6 of 27) from three, per the official box score summary. Their 45 points were the fewest by any Penn State opponent this season, and the fifth time the Lions have held a team under 65.",
-      "Penn State led for 39 of the 40 minutes. After a 12-7 start, an 11-0 run made it 27-12, and the lead was 37-16 at halftime. The Lions forced 11 turnovers, made eight steals and committed just nine turnovers of their own, matching their season low. They also had 16 assists on 20 made field goals and a 28-8 edge in free throw attempts.",
-      "The second half was less tidy. Lafayette opened it on a 13-1 run, NBC Sports reported, and pulled within 13 with about 11 minutes left. Penn State answered quickly, pushing the margin back to 21 with 8:55 to go, according to SB Nation's recap, and the Leopards got no closer. The biggest lead was 25.",
-      "## Reed carries the first half",
-      "Reed was 7 of 10 from the floor, 2 of 3 from three and 6 of 6 at the line, with five rebounds. It was his third 20-point game of the season, and he is two points short of 800 for his career, Penn State Athletics said. He is shooting 92.6% (50 of 54) on free throws this year.",
-      "Help came from across the lineup. Redshirt junior Brant Byers made all three of his three-pointers for 12 points and added a season-high six rebounds; he has seven threes over his last two games. Graduate guard Dasonte Bowen had 10 points, seven assists and five rebounds, his fourth game with at least seven assists in the last five. Fifth-year forward Roko Prkačin just missed a double-double with nine points, a team-high nine rebounds and a season-high four steals. Junior Roberts Blums scored seven and passed 600 career points, and graduate guard Thomas Allard added seven points off the bench in 28 minutes.",
-      "For Lafayette, Cooper Kesler scored 17 points on 6-of-16 shooting.",
-      "## The Jurić question",
-      "The absence that mattered most was in street clothes. Jurić, a 7-footer averaging 14.8 points and 11.4 rebounds through 12 games, left Wednesday's win over UT Martin early with a lower back injury, Onward State reported. On Saturday he sat on the bench in a back brace; head coach Mike Rhoades called it back spasms, and a team spokesperson described him as \"day-to-day,\" according to the Collegian. Freshmen Andy Gemao and Aleksandar Zečević also remained out for undisclosed reasons, giving Penn State a season-high three missing players.",
-      "After Wednesday's game, Rhoades said Jurić's \"back tightened up on him\" and that he \"will live in the training room for the next two days.\" He also acknowledged how much the team leans on him: \"there's times he's carrying us, so we gotta take care of him,\" he said, as quoted by Onward State. Jurić opened the season with eight straight double-doubles, a program record.",
-      "## Analysis: what Hershey will test",
-      "Saturday showed Penn State can defend and share the ball without its center against a team that came in 0-6 on the road. The next opponent offers a harder look. The Lions finish their nonconference slate against Saint Joseph's on Tuesday, Dec. 22, at 7 p.m. at the Giant Center in Hershey, Pa., on BIG+. It is the same building where Penn State lost to Pittsburgh by 34 last season, the Collegian noted. Whether Jurić is available will shape how much of Saturday's formula carries over."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "9-4"
-      },
-      "mid": "68-45",
-      "right": {
-        "name": "Lafayette",
-        "note": "5-8"
-      },
-      "facts": [
-        [
-          "Venue",
-          "Rec Hall, University Park"
-        ],
-        [
-          "Attendance",
-          "3,747"
-        ],
-        [
-          "Halftime",
-          "37-16"
-        ],
-        [
-          "Largest lead",
-          "25"
-        ],
-        [
-          "Next",
-          "Saint Joseph's, Dec. 22, Hershey"
-        ]
-      ],
-      "barsTitle": "Penn State points by player",
-      "bars": [
-        {
-          "k": "Josh Reed",
-          "v": 22
-        },
-        {
-          "k": "Brant Byers",
-          "v": 12
-        },
-        {
-          "k": "Dasonte Bowen",
-          "v": 10
-        },
-        {
-          "k": "Roko Prkačin",
-          "v": 9
-        },
-        {
-          "k": "Roberts Blums",
-          "v": 7
-        },
-        {
-          "k": "Thomas Allard",
-          "v": 7
-        }
-      ]
+    {
+     "k": "Roko Prkačin (PSU)",
+     "v": 16
     },
-    "briefs": [
-      {
-        "text": "Wrestling: Penn State (4-0) wrestles three duals today, Dec. 20, at the Collegiate Wrestling Duals at West Gym in Vestal, N.Y.: Oregon State at 11 a.m., Duke at 1 p.m. and Binghamton at 3 p.m. ET, all streaming on FloWrestling. The Lions are coming off a 40-3 win over West Virginia.",
-        "source": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
-      },
-      {
-        "text": "Wrestling: after the holiday break, Penn State opens its Big Ten dual schedule at Rutgers on Saturday, Jan. 9, at 4 p.m. ET on Big Ten Network.",
-        "source": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: Defense Powers Penn State Past Lafayette in Return to Rec Hall",
-        "url": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
-      },
-      {
-        "name": "The Daily Collegian: Penn State men's basketball thumps Lafayette in Return to Rec despite shortened lineup",
-        "url": "https://www.psucollegian.com/sports/men_basketball/penn-state-men-s-basketball-thumps-lafayette-in-return-to-rec-despite-shortened-lineup/article_f04597ef-fc00-4e78-8d71-d67a40dd20b3.html"
-      },
-      {
-        "name": "NBC Sports (AP): Josh Reed's 22 points lead Penn State over Lafayette 68-45",
-        "url": "https://nbcsports.com/mens-college-basketball/news/josh-reeds-22-points-lead-penn-state-over-lafayette-68-45"
-      },
-      {
-        "name": "SB Nation via Yahoo Sports: Penn State 68, Lafayette 45: Sloppy Win Without Jurić",
-        "url": "https://sports.yahoo.com/mens-college-basketball/articles/penn-state-68-lafayette-45-212842517.html"
-      },
-      {
-        "name": "Onward State: Penn State Hoops Star Ivan Juric Ruled Out For Lafayette Game At Rec Hall",
-        "url": "https://onwardstate.com/2026/12/19/penn-state-hoops-star-ivan-juric-ruled-out-for-lafayette-game-at-rec-hall/"
-      },
-      {
-        "name": "Penn State Athletics: MATCH DAY: Penn State WREST at Collegiate Wrestling Duals",
-        "url": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-19-football-2027-roster-takes-shape",
-    "date": "2026-12-19",
-    "section": "Football",
-    "headline": "Alex Tatsch re-signs as Penn State's 2027 roster takes shape before the Music City Bowl",
-    "dek": "Linebacker Alex Tatsch is the latest Nittany Lion to commit to 2027, while Anthony Donkoh and Audavion Collins head for the NFL Draft 11 days before Penn State meets Kentucky on Dec. 30.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Nissan Stadium Nashville",
-        "Beaver Stadium",
-        "Penn State Nittany Lions football"
-      ],
-      "alt": "Nissan Stadium in Nashville, Tennessee, site of the Music City Bowl",
-      "caption": "Nissan Stadium in Nashville, where Penn State plays Kentucky in the Music City Bowl on Dec. 30 (file photo)."
+    {
+     "k": "Khaafiq Myers (SJU)",
+     "v": 13
     },
-    "body": [
-      "Penn State's 2027 football roster gained another piece this week. Sophomore linebacker Alex Tatsch has re-signed with the program for next season, Onward State reported Thursday, Dec. 17, citing On3's Pete Nakos. The news arrived as head coach Matt Campbell's staff tries to settle who stays and who goes before the Nittany Lions (7-5) face No. 24 Kentucky in the Music City Bowl on Wednesday, Dec. 30, in Nashville.",
-      "Tatsch has three years of eligibility left, according to Onward State. The four-star recruit from Latrobe, Pa., played the first four games of 2026 and made 11 tackles before an undisclosed season-ending injury suffered in practice. Over two seasons he has 25 tackles, 2.5 tackles for loss and a forced fumble in 10 games. Campbell set the bar high in February: \"I think Tatsch has a chance to be one of the great linebackers of all time here,\" he said, as Onward State recalled.",
-      "## Who is coming back",
-      "Tatsch joins a growing list. Wide receiver Koby Howard announced his return on Dec. 11, and The Daily Collegian's roster tracker also lists tight end Ben Brahmer and linebacker Kooper Ebel (both Nov. 17), safety Jamison Patton and kicker Ryan Barker (both Nov. 24) and left guard Trevor Buhr (Dec. 15). Onward State noted that Tatsch is only the second player to officially re-sign, after Howard; Ebel has announced plans to return but nothing official yet.",
-      "Howard is the headline name. He had 344 yards and three total touchdowns in three nonconference games before his own season-ending injury, The Philadelphia Inquirer reported. \"Obviously to have him back, I think, is a pillar to what this team's got the ability to become,\" Campbell said. Offensive coordinator Taylor Mouser put it more simply: \"Very excited to get Koby Howard back.\"",
-      "The Inquirer also reported that four of five starting offensive linemen are projected back. Buhr, who announced Tuesday, made his reasoning plain: \"Really, for me, I got one year.\"",
-      "## Who is leaving",
-      "The exits are just as real. Right tackle Anthony Donkoh has declared for the NFL Draft, the Inquirer reported, joining linebacker Tony Rojas, whose decision the Ledger covered on Dec. 15. Cornerback Audavion Collins is also entering the 2027 draft, Nittany Lions Wire reported Thursday; Collins did not play in the regular-season finale at Maryland and will not play in the bowl.",
-      "The transfer portal opens Jan. 4. The Collegian's tracker lists wide receivers Ben Whitver and Lyrick Samuel, redshirt freshman defensive end Dayshaun Burnett and lineman Caleb Brewer as reported or expected portal entrants, all citing On3 reporting. Whitver, Samuel and Burnett have no recorded statistics at Penn State, according to the tracker.",
-      "On defense, coordinator D'Anton Lynn told reporters he is talking with Campbell and general manager Derek Hoodjer about how to fill gaps, and is watching portal players. \"We'll try and see who's a fit,\" Lynn said, according to the Inquirer.",
-      "## What Campbell says about the process",
-      "Campbell described retention as a moving target. \"As you guys know, it's complex,\" he said Monday, in comments reported by PennLive. He said his job is \"making sure we help them kind of navigate this journey,\" which involves \"agents, parents, all these things.\" He added: \"I would say I think we have a pretty clear understanding of where we're at,\" and said he expects \"an absolute understanding of exactly where we are\" when the team regathers on Christmas Day after a short post-finals break.",
-      "## The bowl lineup",
-      "That clarity matters for Nashville. Kickoff at Nissan Stadium is set for 3 p.m. ET on ESPN, according to the Music City Bowl. It is Penn State's first appearance in the game; Kentucky (8-4), in its first season under Will Stein, is making its seventh trip.",
-      "The Lions will be shorthanded. Howard and Collins will not play, Rojas is expected to be unavailable, and offensive linemen Brock Riker and Cooper Cousins are not expected to be available after surgeries, according to the Inquirer and Nittany Sports Now. Tatsch will also miss the game. Campbell said running back Carson Hansen is \"really close\" to returning, Nittany Sports Now reported.",
-      "Analysis: for a first-year staff, a bowl game played without several starters is less a final exam than a long look at 2027. The names that stay, and the ones that play in Nashville, will tell more about Campbell's second season than the score will."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Dec. 30",
-        "note": "Music City Bowl vs. Kentucky"
-      },
-      "mid": "Next",
-      "right": {
-        "name": "Jan. 4",
-        "note": "Transfer portal opens"
-      },
-      "facts": [
-        [
-          "Kickoff",
-          "3 p.m. ET · ESPN · Nissan Stadium"
-        ],
-        [
-          "Records",
-          "Penn State 7-5 · Kentucky 8-4 (No. 24 CFP)"
-        ],
-        [
-          "Latest return",
-          "LB Alex Tatsch, 3 years of eligibility"
-        ],
-        [
-          "To the NFL Draft",
-          "Tony Rojas, Anthony Donkoh, Audavion Collins"
-        ]
-      ],
-      "barsTitle": "Alex Tatsch, career (10 games)",
-      "bars": [
-        {
-          "k": "Tackles",
-          "v": 25
-        },
-        {
-          "k": "Tackles for loss",
-          "v": 2.5
-        },
-        {
-          "k": "Forced fumbles",
-          "v": 1
-        }
-      ]
+    {
+     "k": "Roberts Blums (PSU)",
+     "v": 9
     },
-    "briefs": [
-      {
-        "text": "Men's basketball: Penn State (8-4) plays Lafayette (5-7) at Rec Hall today, Saturday, Dec. 19, at 2:30 p.m. ET on Peacock. Ivan Jurić leads the Lions with 14.8 points and 11.4 rebounds per game; Lafayette is 0-5 on the road.",
-        "url": "https://gopsusports.com/news/2026/12/18/game-day-penn-state-mbb-vs-lafayette"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Onward State: Report: Penn State Football Linebacker Alex Tatsch To Return For 2027 Season",
-        "url": "https://onwardstate.com/2026/12/17/report-penn-state-football-linebacker-alex-tatsch-to-return-for-2027/"
-      },
-      {
-        "name": "The Philadelphia Inquirer: Penn State's 2027 roster outlook begins to take shape as key starters announce their return",
-        "url": "https://www.inquirer.com/college-sports/penn-state/matt-campbell-koby-howard-bowl-game-roster-outlook-20261217.html"
-      },
-      {
-        "name": "The Daily Collegian: Live updates, who will depart and return to Penn State for 2027",
-        "url": "https://www.psucollegian.com/football/live-updates-full-breakdown-on-who-will-depart-return-to-penn-state-for-2027/article_6f433ec5-b670-455d-b01c-913d8155788e.html"
-      },
-      {
-        "name": "PennLive via Yahoo Sports: Matt Campbell offers glimpse into Penn State's plan for roster retention",
-        "url": "https://sports.yahoo.com/college-football/articles/matt-campbell-offers-glimpse-penn-110157326.html"
-      },
-      {
-        "name": "Nittany Lions Wire via Yahoo Sports: Penn State CB Audavion Collins is entering 2027 NFL Draft",
-        "url": "https://sports.yahoo.com/nfl/articles/penn-state-cb-audavion-collins-172751262.html"
-      },
-      {
-        "name": "Nittany Sports Now: Matt Campbell on Penn State's bowl lineup and one last game with Rocco Becht",
-        "url": "https://nittanysportsnow.com/2026/12/matt-campbell-on-penn-states-bowl-lineup-and-one-last-game-with-rocco-becht/"
-      },
-      {
-        "name": "Visit Music City: Penn State and Kentucky selected for 2026 Liberty Mutual Music City Bowl",
-        "url": "https://www.visitmusiccity.com/media/press-release/2026/pennsylvania-state-university-and-university-kentucky-selected-2026"
-      },
-      {
-        "name": "Penn State Athletics: GAME DAY: Penn State MBB vs. Lafayette",
-        "url": "https://gopsusports.com/news/2026/12/18/game-day-penn-state-mbb-vs-lafayette"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-18-wvb-louisville-sweep-final-four",
-    "date": "2026-12-18",
-    "section": "Volleyball",
-    "headline": "Louisville sweeps Penn State in the Final Four, ending Kennedy Martin's career and a 27-7 season",
-    "dek": "No. 3 Louisville beat No. 9 Penn State 25-21, 26-24, 29-27 Thursday in San Antonio; Kennedy Martin's 20 kills could not stop the Cardinals from avenging the 2024 title match.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Alamodome San Antonio",
-        "Alamodome",
-        "Penn State Nittany Lions women's volleyball"
-      ],
-      "alt": "The Alamodome in San Antonio, Texas, host of the 2026 NCAA volleyball Final Four",
-      "caption": "The Alamodome in San Antonio, where Penn State's season ended in the national semifinals (file photo)."
+    {
+     "k": "Sean Logan (SJU)",
+     "v": 9
     },
-    "body": [
-      "Penn State volleyball's season ended Thursday night, Dec. 17, at the Alamodome in San Antonio, where No. 3 Louisville swept the No. 9 Nittany Lions 25-21, 26-24, 29-27 in the NCAA national semifinals, according to Penn State Athletics. Penn State finishes 27-7; Louisville improves to 33-4 and will play Pitt for the national title.",
-      "The match was a rematch of the 2024 championship, which Penn State won 3-1 for its eighth national title, as WGAL and Yahoo Sports noted. This time the Cardinals, winners of nine straight according to the official recap, reach the title match for the second time in three years.",
-      "## Close sets, same ending",
-      "None of the three sets was decided by more than four points. Louisville broke a 10-10 tie in the first set and used a 4-1 run to lead 21-18 on the way to 25-21, Nittany Sports Now reported. In the second, Penn State opened with a 3-0 run, led 15-13 at the media timeout and tied the set 22-22 after trailing by four, but Louisville took it 26-24.",
-      "The third set was the one that will sting. Penn State built a five-point cushion and led 18-13 after the media timeout, according to Nittany Sports Now. Louisville clawed back, and an ace by setter Nayelis Cabello tied it 20-20, ACC Sports reported. WGAL reported that at 28-27, on match point, Penn State could not get a block to go, and the Cardinals closed it out 29-27.",
-      "## The numbers that decided it",
-      "The gap showed most in efficiency. Louisville hit .298 to Penn State's .201, and Penn State committed 22 attack errors to Louisville's 13, according to ACC Sports' live report. Chloe Chicoine led all hitters with 16 kills on .333 hitting and added 10 digs, Penn State Athletics reported, while Chloe Meester added 13 kills and Cabello ran the offense with 41 assists, per ACC Sports.",
-      "For Penn State, Kennedy Martin finished with 20 kills, six digs, three blocks and an ace in her final collegiate match, according to the official recap. Whitney Lauenstein added nine kills, Emmi Sellman eight, and Gabrielle Nichols five on .714 hitting. Graduate setter Alexis Stucky had 37 assists and 12 digs.",
-      "Yahoo Sports' takeaways argued Louisville made Penn State one-dimensional, appearing to key on Martin or Lauenstein in each set; the two combined for 29 kills at a .240 clip.",
-      "Martin, speaking after the match, thought beyond the result. \"There are so many women who have come before us who have grown this sport,\" she said, according to WGAL.",
-      "## Analysis: a season that was more than its last night",
-      "It is easy to forget where this team stood in the fall. Penn State was 4-3 in Big Ten play after a loss at unranked UCLA, then won 11 straight to finish tied for second in the conference, Penn State Athletics noted. It won four NCAA Tournament matches, including the five-set Regional Final win that ended unbeaten, top-ranked Nebraska's season, which the Ledger covered on Dec. 14.",
-      "The semifinal was Penn State's 15th national semifinal appearance and its second in three years, and the tournament was its 46th straight, the only program to play in every NCAA Tournament since 1981, according to the official recap.",
-      "The bigger question is what comes next without Martin and Stucky. Both were named AVCA first-team All-Americans on Wednesday, The Daily Collegian reported. Martin, a Florida transfer, was Big Ten Player of the Year, a four-time All-American and the No. 1 overall pick in the 2026 Major League Volleyball draft; Stucky, also a transfer from Florida, came in for this season and is a two-time All-American. Replacing a right side who scored 20 in a national semifinal and the setter who ran the late-season streak is the offseason's first job.",
-      "Louisville and Pitt meet for the title on Sunday, Dec. 20, at 3:30 p.m. ET on ABC, ACC Sports reported. Pitt beat Wisconsin 3-1 in the other semifinal and is in its first national championship match."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "0 sets · 27-7"
-      },
-      "mid": "Final",
-      "right": {
-        "name": "Louisville",
-        "note": "3 sets · 33-4"
-      },
-      "facts": [
-        [
-          "Where",
-          "Alamodome, San Antonio · Thu., Dec. 17"
-        ],
-        [
-          "Sets",
-          "25-21, 26-24, 29-27 Louisville"
-        ],
-        [
-          "Hitting",
-          "Louisville .298 · Penn State .201"
-        ],
-        [
-          "Top hitter",
-          "Kennedy Martin, 20 kills"
-        ]
-      ],
-      "barsTitle": "Kills leaders in the semifinal",
-      "bars": [
-        {
-          "k": "Kennedy Martin (PSU)",
-          "v": 20
-        },
-        {
-          "k": "Chloe Chicoine (UL)",
-          "v": 16
-        },
-        {
-          "k": "Chloe Meester (UL)",
-          "v": 13
-        },
-        {
-          "k": "Whitney Lauenstein (PSU)",
-          "v": 9
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "text": "Men's hockey: Former Nittany Lion Matt DiMarsico, who scored 100 points at Penn State from 2023-25, was recalled Wednesday by the Colorado Avalanche from the AHL's Colorado Eagles, The Daily Collegian reported.",
-        "url": "https://www.psucollegian.com/sports/men_hockey/former-penn-state-mens-hockey-forward-matt-dimarsico-called-up-to-the-colorado-avalanche/article_08bd5057-8dc6-4c01-9d9f-d7d8fbe0e1e6.html"
-      },
-      {
-        "text": "Men's basketball: Penn State (8-4) hosts Lafayette in the Return to Rec game at Rec Hall on Saturday, Dec. 19, at 2:30 p.m. ET on Peacock, its last home game of 2026.",
-        "url": "https://gopsusports.com/news/2026/12/16/penn-state-returns-to-bjc-with-85-67-win-over-ut-martin"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: No. 9 Women's Volleyball Falls to No. 3 Louisville in NCAA National Semifinal",
-        "url": "https://gopsusports.com/news/2026/12/17/no-9-womens-volleyball-falls-to-no-3-louisville-in-ncaa-national-semifinal"
-      },
-      {
-        "name": "Nittany Sports Now: Penn State Volleyball Falls To Louisville In National Semifinal, 3-0",
-        "url": "https://nittanysportsnow.com/2026/12/penn-state-volleyball-falls-to-louisville-in-national-semifinal-3-0/"
-      },
-      {
-        "name": "ACC Sports: Louisville sweeps Penn State to reach NCAA volleyball national championship match",
-        "url": "https://accsports.com/news/live-updates-louisville-and-pitt-in-ncaa-volleyball-final-four-semifinals/"
-      },
-      {
-        "name": "WGAL: Louisville volleyball sweeps Penn State in Final Four",
-        "url": "https://www.wgal.com/article/louisville-sweeps-penn-state-san-antonio-play-national-title/74738360"
-      },
-      {
-        "name": "Yahoo Sports: Three Takeaways From Louisville's Sweep of Penn State in the NCAA Semifinals",
-        "url": "https://sports.yahoo.com/college-sports/articles/three-takeaways-louisvilles-sweep-penn-044500489.html"
-      },
-      {
-        "name": "The Daily Collegian: 2 Penn State women's volleyball players named AVCA First Team All-Americans",
-        "url": "https://www.psucollegian.com/sports/women_volleyball/2-penn-state-womens-volleyball-players-named-avca-first-team-all-americans/article_edd50d3b-dc36-4208-b8a9-841df839d2f8.html"
-      },
-      {
-        "name": "ACC Sports: Pitt beats Wisconsin to reach first NCAA volleyball national championship match",
-        "url": "https://accsports.com/news/live-updates-pitt-vs-wisconsin-in-ncaa-volleyball-final-four-semifinal/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-mbb-blums-ut-martin-85-67",
-    "date": "2026-12-17",
-    "section": "Men's Basketball",
-    "headline": "Roberts Blums hits five threes as Penn State answers two Big Ten blowouts by beating UT Martin",
-    "dek": "Penn State (8-4) beat UT Martin 85-67 Wednesday at the Bryce Jordan Center, shooting 44.8% from three with 21 assists on 29 baskets after losses to Nebraska and Illinois.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Bryce Jordan Center basketball",
-        "Bryce Jordan Center",
-        "Penn State Nittany Lions men's basketball"
-      ],
-      "alt": "The Bryce Jordan Center, Penn State's basketball arena in University Park",
-      "caption": "The Bryce Jordan Center in University Park, where Penn State beat UT Martin on Wednesday (file photo)."
-    },
-    "body": [
-      "Penn State men's basketball beat UT Martin 85-67 on Wednesday night, Dec. 16, at the Bryce Jordan Center, snapping a two-game losing streak and moving to 8-4 overall, according to Penn State Athletics. The Nittany Lions, 0-2 in the Big Ten, led 41-28 at halftime and never gave up the lead they took in the first period, Onward State reported.",
-      "The result mattered less for the opponent than for what came before it. Penn State arrived off a 98-69 home loss to Nebraska and a 115-63 loss at Illinois, its first two conference games, Penn State Athletics noted in its game preview. The Daily Collegian described Nebraska as No. 24 and Illinois as No. 2 at the time.",
-      "## Blums and Byers from deep",
-      "Roberts Blums led all Penn State scorers with a season-high 21 points on 8-of-11 shooting, including 5-of-7 from three-point range, according to the official recap. The Daily Collegian noted that Blums missed seven games early this season with a broken finger.",
-      "\"It's just about keeping our heads up and leaving the past where it is,\" Blums said, as quoted by the Collegian.",
-      "Brant Byers added 17 points off the bench, a season high according to Onward State, with four three-pointers on 10 attempts, per Sports Illustrated's Penn State site. Coach Mike Rhoades cared more about the attempts than the makes. \"He made four threes today, (but) I was more excited that he shot 10,\" Rhoades said, according to the Collegian.",
-      "Roko Prkačin and Josh Reed scored 12 points each, and point guard Dasonte Bowen had eight points and a team-high seven assists, Penn State Athletics reported. SI noted Bowen committed only one turnover.",
-      "UT Martin (8-6) got 23 points and five three-pointers from Sasha Savkov and 16 from Davi Remagen, while Arminas Vilkas grabbed 13 rebounds, the Associated Press reported via Yahoo Sports. The teams were meeting for the first time.",
-      "## The numbers that changed",
-      "Penn State shot 52.7% from the field (29-of-55) and 44.8% from three (13-of-29), and assisted on 21 of its 29 baskets, according to the official recap. It forced 13 turnovers and turned them into a 23-3 edge in points off turnovers, and its bench outscored UT Martin's 30-9.",
-      "The comparison with the previous week is stark. SI reported that Penn State shot 27% from three across the Nebraska and Illinois games combined, and Onward State counted 36 Penn State turnovers in those two games against 11 on Wednesday. The Skyhawks came in averaging 84 points per game, per Onward State, and were held to 67, with 28 points in the paint.",
-      "\"I liked how our guys responded,\" Rhoades said, according to the Collegian. Of the ball movement, he told SI: \"We got to do that to everybody.\"",
-      "## Analysis: a reset, with an injury question",
-      "A home win over an Ohio Valley Conference team does not erase a 52-point loss in Champaign, and nobody inside the program is claiming it does. What it offers is evidence that the offense works when the ball moves: 21 assists and a willingness to shoot from deep, which is the habit Rhoades singled out in Byers.",
-      "The concern is health. SI reported that Ivan Jurić, who entered the game averaging 16.0 points and 12.0 rebounds per Penn State Athletics, played 17 minutes, scored two points and left with a back injury, and that his availability for Saturday is unclear. The Collegian reported that Reed went down on a layup in the first half before staying in the game. Penn State's frontcourt depth will be tested quickly if Jurić misses time.",
-      "Next is Lafayette on Saturday, Dec. 19, at 2:30 p.m. ET in the Return to Rec game at Rec Hall, streaming on Peacock, according to Penn State Athletics. Onward State noted it is Penn State's final home game of 2026. Big Ten play resumes after that, and the two blowouts are the measure the Nittany Lions will be judged against."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "85 · 8-4, 0-2 Big Ten"
-      },
-      "mid": "Final",
-      "right": {
-        "name": "UT Martin",
-        "note": "67 · 8-6"
-      },
-      "facts": [
-        [
-          "Where",
-          "Bryce Jordan Center, Wed., Dec. 16"
-        ],
-        [
-          "Halftime",
-          "Penn State 41-28"
-        ],
-        [
-          "Top scorer",
-          "Roberts Blums, 21 pts (5-7 3PT)"
-        ],
-        [
-          "Next",
-          "Lafayette · Sat., Dec. 19 · 2:30 p.m. ET · Rec Hall"
-        ]
-      ],
-      "barsTitle": "Penn State's last three games: points scored",
-      "bars": [
-        {
-          "k": "vs. Nebraska (L)",
-          "v": 69
-        },
-        {
-          "k": "at Illinois (L)",
-          "v": 63
-        },
-        {
-          "k": "vs. UT Martin (W)",
-          "v": 85
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "text": "Volleyball: Penn State (27-6) faces No. 1 seed Louisville (32-4) tonight, Thursday, at 6:30 p.m. ET at the Alamodome in San Antonio on ESPN in the NCAA national semifinals, a rematch of the 2024 title match.",
-        "url": "https://volleyballmag.com/ncaa-volleyball-final-four-preview/"
-      },
-      {
-        "text": "Wrestling: No. 1 Penn State beat West Virginia 40-3 on Sunday at the Bryce Jordan Center to extend its winning streak to 90 duals; Tyler Kasak beat No. 2 Ty Watters 5-2 at 157 pounds.",
-        "url": "https://sports.yahoo.com/wrestling/articles/penn-state-wrestling-routs-west-165009424.html"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: Penn State returns to BJC with 85-67 win over UT Martin",
-        "url": "https://gopsusports.com/news/2026/12/16/penn-state-returns-to-bjc-with-85-67-win-over-ut-martin"
-      },
-      {
-        "name": "Onward State: Penn State hoops takes down UT Martin 85-67",
-        "url": "https://onwardstate.com/2026/12/16/penn-state-hoops-takes-down-ut-martin-85-67/"
-      },
-      {
-        "name": "The Daily Collegian: Penn State men's basketball gets back on track with home victory over UT Martin",
-        "url": "https://www.psucollegian.com/sports/men_basketball/penn-state-men-s-basketball-gets-back-on-track-with-home-victory-over-ut-martin/article_ea0fc24c-d84f-4f13-95aa-a0e82cf51bb2.html"
-      },
-      {
-        "name": "Sports Illustrated (Penn State): Penn State basketball rebounds from blowout losses to find its game vs. UT Martin",
-        "url": "https://www.si.com/college/pennstate/basketball/penn-state-basketball-rebounds-from-blowout-losses-to-find-its-game-vs-ut-martin"
-      },
-      {
-        "name": "Yahoo Sports (AP): Blums has season highs with 5 3-pointers, 21 points to lead Penn State over UT Martin 85-67",
-        "url": "https://sports.yahoo.com/mens-college-basketball/articles/blums-season-highs-5-3-020403280.html"
-      },
-      {
-        "name": "Penn State Athletics: Game day: Penn State MBB vs. UT Martin",
-        "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-16-volleyball-final-four-louisville-preview",
-    "date": "2026-12-16",
-    "section": "Volleyball",
-    "headline": "Penn State volleyball meets Louisville in a Final Four rematch of the 2024 title match",
-    "dek": "The Nittany Lions (27-6) face No. 1 seed Louisville (32-4) Thursday at 6:30 p.m. ET in San Antonio, chasing a second title in three seasons behind Kennedy Martin's 4.96 kills per set.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Alamodome San Antonio",
-        "Alamodome",
-        "Penn State Nittany Lions women's volleyball"
-      ],
-      "alt": "The Alamodome in San Antonio, Texas",
-      "caption": "The Alamodome in San Antonio, host of the 2026 NCAA women's volleyball Final Four (file photo)."
-    },
-    "body": [
-      "Penn State's women's volleyball team plays for a spot in the national championship match on Thursday, Dec. 17, when the Nittany Lions (27-6) meet Louisville (32-4) in the first NCAA national semifinal at 6:30 p.m. ET at the Alamodome in San Antonio, on ESPN, according to Volleyball Magazine. It is a rematch of the 2024 national final, which Penn State won 3-1 in Louisville for its eighth NCAA title.",
-      "Both teams arrive off five-set regional finals. Penn State, the No. 2 seed in its regional, ended No. 1 Nebraska's unbeaten season in Lincoln on Sunday. Louisville, a No. 1 seed, beat No. 2 SMU 3-2 at Freedom Hall by set scores of 25-27, 25-11, 18-25, 25-19 and 15-10, Volleyball Magazine reported.",
-      "\"What a match, we're stoked to win it and be going to the Final Four (National Semifinal) in San Antonio,\" Louisville coach Dan Meske said, as quoted by the magazine.",
-      "## What Penn State brings",
-      "The Nittany Lions run through Kennedy Martin. The Big Ten Player of the Year and AVCA Player of the Year finalist averages 4.96 kills per set and hits .365 for the season, and she has hit .422 across four NCAA Tournament matches, according to Volleyball Magazine. She had 22 kills, four aces and the match-winning kill in Lincoln, Sports Illustrated's Penn State site reported.",
-      "Whitney Lauenstein has given Martin a second option, with 18 kills against Oregon and 19 against Nebraska, per Volleyball Magazine. Setter Alexis Stucky had 49 assists and 10 digs in the regional final, and Gabrielle Nichols had seven blocks.",
-      "The run is also a recovery. Penn State lost three of four matches during a fall slide, including a sweep by Nebraska, then won 10 straight to close the regular season, SI reported. After the Nebraska win, coach Katie Schumacher-Cawley credited the opponent first, \"You don't go 34-0 for no reason,\" before adding that her team \"made a few less errors in that fifth set and found a way.\"",
-      "## What Louisville brings",
-      "Louisville is the more balanced statistical team. Senior outside hitter Chloe Chicoine averages 3.65 kills per set with 452 kills, sophomore opposite Kalyssa Blackshear has 405 kills on .332 hitting, and setter Nayelis Cabello averages 10.29 assists per set, according to Volleyball Magazine. Brooke Bultema leads the team with 141 blocks, and the Cardinals have held opponents to .160 hitting.",
-      "The block is the headline number. The Big Ten Conference noted that Louisville ranks third in the nation at 2.97 blocks per set. In the SMU match, Chicoine had 17 kills and 13 digs, Blackshear added 14 kills and six blocks, and Cabello had 51 assists.",
-      "## Analysis: experience against a first title",
-      "The two programs did not meet this season, so the 2024 final is the most recent evidence. Beyond that, the history is lopsided. This is Penn State's 15th national semifinal and Louisville's fourth, Volleyball Magazine noted; Penn State has eight national titles and Louisville none, after finishing runner-up in 2022. Penn State Athletics reported the Nittany Lions were 11-3 in their previous 14 semifinals.",
-      "The matchup on the floor looks closer than that record. Martin's attacking numbers are the best on either roster, but Louisville's defense is built to slow exactly that kind of hitter, and Penn State hit only .241 in Lincoln while being outscored in total points, as the Ledger reported Monday. If Stucky can keep Lauenstein and the middles involved, the Cardinals cannot commit their block to Martin alone. That, more than history, is the question Thursday answers.",
-      "Schumacher-Cawley will be coaching in her second Final Four, SI reported, and her team is back for the second time in three years. The winner plays Pitt or Wisconsin, who meet in the second semifinal at 9 p.m. ET on ESPN, in the national championship on Sunday, Dec. 20, at 3:30 p.m. ET on ABC."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "27-6 · No. 2 seed · 8 NCAA titles"
-      },
-      "mid": "vs.",
-      "right": {
-        "name": "Louisville",
-        "note": "32-4 · No. 1 seed · seeking first title"
-      },
-      "facts": [
-        [
-          "When",
-          "Thu., Dec. 17 · 6:30 p.m. ET · ESPN"
-        ],
-        [
-          "Where",
-          "Alamodome, San Antonio"
-        ],
-        [
-          "Last meeting",
-          "2024 NCAA final: Penn State won 3-1"
-        ],
-        [
-          "Final",
-          "Sun., Dec. 20 · 3:30 p.m. ET · ABC"
-        ]
-      ],
-      "barsTitle": "National semifinal appearances",
-      "bars": [
-        {
-          "k": "Penn State",
-          "v": 15
-        },
-        {
-          "k": "Louisville",
-          "v": 4
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "text": "Men's basketball: Penn State (7-4, 0-2 Big Ten) hosts UT Martin (8-4) tonight, Wednesday, at 6:30 p.m. ET at the Bryce Jordan Center on BIG+, after losses to Nebraska (98-69) and at Illinois (115-63). It is the programs' first meeting; Ivan Jurić averages 16.0 points and 12.0 rebounds.",
-        "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
-      },
-      {
-        "text": "Football: Nittany Lions Wire reported that four Penn State players are preparing to enter the transfer portal, which opens Jan. 4 and closes Jan. 13. The program has not confirmed the moves.",
-        "url": "https://sports.yahoo.com/college-football/articles/penn-state-sees-multiple-players-000502635.html"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Volleyball Magazine: NCAA volleyball Final Four preview: times, TV, key players",
-        "url": "https://volleyballmag.com/ncaa-volleyball-final-four-preview/"
-      },
-      {
-        "name": "Volleyball Magazine: NCAA volleyball Final Four set: regional final results",
-        "url": "https://volleyballmag.com/ncaa-volleyball-final-four-set/"
-      },
-      {
-        "name": "Big Ten Conference: Final Four: two Big Ten squads topple No. 1 seeds",
-        "url": "https://bigten.org/news/2026/12/14/volleyball-final-four-two-big-ten-squads-topple-no-1-seeds-to-advance-to-thursdays-semifinals.aspx"
-      },
-      {
-        "name": "Sports Illustrated (Penn State): 'What just happened?' How Penn State shocked Nebraska",
-        "url": "https://www.si.com/college/pennstate/olympic-sports/what-just-happened-how-penn-state-shocked-nebraska-in-ncaa-womens-volleyball"
-      },
-      {
-        "name": "Penn State Athletics: No. 9 women's volleyball ends No. 1 Nebraska's perfect season",
-        "url": "https://gopsusports.com/news/2026/12/13/no-9-womens-volleyball-ends-no-1-nebraskas-perfect-season-in-ncaa-regional-final"
-      },
-      {
-        "name": "ESPN: #2 Penn State vs. #1 Louisville (Semifinal) 12/17/26",
-        "url": "https://www.espn.com/watch/player/_/id/a4164868-039c-4a99-b483-cc6a7ec13d9a"
-      },
-      {
-        "name": "Penn State Athletics: Game day: Penn State MBB vs. UT Martin",
-        "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
-      },
-      {
-        "name": "Yahoo Sports / Nittany Lions Wire: Penn State sees multiple players prepare to enter transfer portal",
-        "url": "https://sports.yahoo.com/college-football/articles/penn-state-sees-multiple-players-000502635.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-15-tony-rojas-declares-nfl-draft",
-    "date": "2026-12-15",
-    "section": "Football",
-    "headline": "Tony Rojas declares for the NFL Draft, leaving Penn State's bowl lineup in question",
-    "dek": "Penn State's AP third-team All-American linebacker, who led the team with 6.5 sacks, announced Monday he will enter the 2027 draft, 16 days before the Music City Bowl against Kentucky.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 3,
-    "image": {
-      "queries": [
-        "Nissan Stadium Nashville",
-        "Beaver Stadium",
-        "Penn State Nittany Lions football"
-      ],
-      "alt": "Nissan Stadium in Nashville, Tennessee",
-      "caption": "Nissan Stadium in Nashville, site of the Dec. 30 Music City Bowl between Penn State and Kentucky (file photo)."
-    },
-    "body": [
-      "Penn State linebacker Tony Rojas is leaving for the NFL. The senior announced on social media on Monday, Dec. 14, that he will enter the 2027 NFL Draft, giving up the one season of eligibility he had left, according to StateCollege.com and The Daily Collegian. The decision lands 16 days before the Nittany Lions face Kentucky in the Music City Bowl on Dec. 30 at Nissan Stadium in Nashville.",
-      "Rojas kept his message short. \"Thank you Nittany Nation it's been an honor,\" he wrote on X, as quoted by On3. StateCollege.com reported that the post thanked both of his head coaches, James Franklin and Matt Campbell, and said he will \"be proud to represent Penn State for the rest of my life.\"",
-      "He is the second Penn State player to declare for the draft this month. Tight end Andrew Rappleyea announced his own decision earlier, StateCollege.com reported.",
-      "## The season that made the decision",
-      "Rojas leaves after the most complete season of his career. In 2026 he led the Nittany Lions with 6.5 sacks, posted more than 90 tackles, made 16.5 tackles for loss and intercepted two passes, according to The Daily Collegian and On3. On3 noted that the 16.5 tackles for loss tied for the Big Ten lead.",
-      "The honors followed. The Associated Press named him a third-team All-American, and StateCollege.com reported he was a first-team All-Big Ten pick by the league's coaches and a second-team pick by the media. The Centre Daily Times described him as the program's only first-team All-Big Ten selection.",
-      "The numbers matter more because of what came before. Rojas was a four-star recruit in the 2023 class who played a rotational role as a freshman, then became a starter as a sophomore. His 2025 season ended after four games because of an injury suffered in practice, StateCollege.com reported. He came back this fall and played all 12 games, according to Kentucky Sports Radio, On3's Kentucky site.",
-      "Penn State fans will also remember one specific play: his interception return for a touchdown against SMU in the first round of the 2024 College Football Playoff, which On3 lists among his six career interceptions.",
-      "## The bowl question",
-      "What Rojas did not say on Monday is whether he will play in Nashville. The Daily Collegian and StateCollege.com both reported that his bowl plans were unclear. On3's Greg Pickel reported that Rojas is expected to opt out of the Music City Bowl. None of the reports cited a statement from the program on his availability, and the Ledger will treat his status as unconfirmed until the program or the player says otherwise.",
-      "If he does sit, he will not be the only absence. Kentucky Sports Radio reported that cornerback Audavion Collins, who opted out of the regular-season finale, is not expected to play in the bowl either, and that Rappleyea also plans to leave before the game.",
-      "## Analysis: what Penn State loses",
-      "The draft outlook explains the timing. The Daily Collegian reported that Rojas is No. 5 among linebackers on Mel Kiper Jr.'s most recent big board, and StateCollege.com said most projections have him as a Day 2 pick. For a player whose previous season ended after four games, a healthy, productive senior year is the best possible pitch to NFL teams.",
-      "For Penn State, the loss is about more than tackles. Rojas was the defense's most productive player behind the line of scrimmage, with a share of the conference lead in tackles for loss. The Nittany Lions will have to find that production in the bowl practices if he opts out, and on a 2027 roster that Campbell is still building in his second year. On3 put it simply: Rojas \"will be difficult for Penn State to replace in 2027.\"",
-      "For now, the next question is a short one. The Music City Bowl kicks off on Dec. 30, and Penn State's depth chart for Nashville will say more than any projection about how the program plans to fill the gap."
-    ],
-    "graphic": {
-      "left": {
-        "name": "6.5",
-        "note": "Sacks, team best"
-      },
-      "mid": "2026",
-      "right": {
-        "name": "16.5",
-        "note": "Tackles for loss"
-      },
-      "facts": [
-        [
-          "Announcement",
-          "Mon., Dec. 14, on X"
-        ],
-        [
-          "Draft class",
-          "2027 NFL Draft"
-        ],
-        [
-          "Honor",
-          "AP third-team All-American"
-        ],
-        [
-          "Kiper LB rank",
-          "No. 5"
-        ],
-        [
-          "Bowl status",
-          "Unconfirmed"
-        ],
-        [
-          "Next game",
-          "Music City Bowl vs. Kentucky, Dec. 30"
-        ]
-      ],
-      "barsTitle": "Rojas in 2026",
-      "bars": [
-        {
-          "k": "Tackles for loss",
-          "v": 16.5
-        },
-        {
-          "k": "Sacks",
-          "v": 6.5
-        },
-        {
-          "k": "Interceptions",
-          "v": 2
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "text": "Wrestling: No. 1 Penn State beat West Virginia 40-3 on Sunday at the Bryce Jordan Center before 10,122 fans, winning nine of 10 bouts for its 90th straight dual win. Tyler Kasak beat No. 2 Ty Watters 5-2 at 157 pounds. Next: the Collegiate Wrestling Duals in Vestal, N.Y., on Dec. 20.",
-        "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
-      },
-      {
-        "text": "Volleyball: after ending Nebraska's unbeaten season, Penn State faces No. 1 seed Louisville in the first NCAA national semifinal in San Antonio, scheduled for 6:30 p.m. ET on ESPN.",
-        "url": "https://sports.yahoo.com/womens-college-basketball/articles/updated-2026-ncaa-women-volleyball-230356158.html"
-      }
-    ],
-    "sources": [
-      {
-        "name": "StateCollege.com: Penn State LB Tony Rojas announces plans for 2027",
-        "url": "https://statecollege.com/articles/penn-state-football/penn-state-lb-tony-rojas-announces-plans-for-2027"
-      },
-      {
-        "name": "The Daily Collegian: Penn State LB Tony Rojas declares for NFL draft",
-        "url": "https://www.psucollegian.com/football/penn-state-lb-tony-rojas-declares-for-nfl-draft/article_5e01ee7c-c874-4287-a746-f6b9fddfdf9b.html"
-      },
-      {
-        "name": "On3: Penn State linebacker Tony Rojas declares for the 2027 NFL Draft",
-        "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/penn-state-linebacker-tony-rojas-declares-for-the-2027-nfl-draft/"
-      },
-      {
-        "name": "Kentucky Sports Radio (On3): Penn State could be without Tony Rojas at Music City Bowl",
-        "url": "https://on3.com/teams/kentucky-wildcats/news/penn-state-tony-rojas-nfl-draft-music-city-bowl"
-      },
-      {
-        "name": "Centre Daily Times via Yahoo Sports: Penn State LB Tony Rojas declares for the draft",
-        "url": "https://sports.yahoo.com/college-football/articles/penn-state-lb-tony-rojas-184058467.html"
-      },
-      {
-        "name": "Penn State Athletics: Kasak shines as Penn State dominates West Virginia",
-        "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
-      },
-      {
-        "name": "Yahoo Sports: 2026 NCAA women's volleyball bracket, Final Four TV schedule",
-        "url": "https://sports.yahoo.com/womens-college-basketball/articles/updated-2026-ncaa-women-volleyball-230356158.html"
-      }
-    ],
-    "corrections": [
-      "Dec. 16: An earlier version of the volleyball brief said Thursday's national semifinal would air on ABC. It airs on ESPN; ABC carries Sunday's national championship."
-    ]
-  },
-  {
-    "id": "2026-12-14-volleyball-ends-nebraska-perfect-season",
-    "date": "2026-12-14",
-    "section": "Volleyball",
-    "headline": "Penn State volleyball ends Nebraska's perfect season in five sets and heads to the Final Four",
-    "dek": "Down 11-9 in the fifth set in Lincoln, the No. 9 Nittany Lions closed on a 6-1 run to beat No. 1 Nebraska 3-2 and hand the Huskers their only loss in 35 matches.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 4,
-    "image": {
-      "queries": [
-        "Bob Devaney Sports Center",
-        "Penn State Nittany Lions women's volleyball",
-        "Rec Hall Penn State"
-      ],
-      "alt": "The Bob Devaney Sports Center in Lincoln, Nebraska",
-      "caption": "The Bob Devaney Sports Center in Lincoln, where Penn State beat Nebraska in the NCAA Regional Final (file photo)."
-    },
-    "body": [
-      "Penn State's women's volleyball team is going to the Final Four. The No. 9 Nittany Lions beat No. 1 Nebraska 3-2 on Sunday, Dec. 13, in the NCAA Regional Final at the Bob Devaney Sports Center in Lincoln, Neb., winning by set scores of 25-22, 13-25, 26-24, 16-25 and 15-12, according to Penn State Athletics.",
-      "The result ended Nebraska's season at 34-1. The Huskers had won 34 straight matches, Volleyball Magazine reported, and they lost in front of a sellout crowd of more than 10,000. Penn State improved to 27-6.",
-      "## How the fifth set turned",
-      "The match swung back and forth by set. Penn State took a tight opener, Nebraska answered by winning the second 25-13, Penn State edged the third 26-24, and the Huskers forced a deciding set by winning the fourth 25-16.",
-      "Nebraska led 11-9 in the fifth. Penn State then scored five straight points to go up 14-11, according to Volleyball Magazine, and closed the match on a 6-1 run, as ESPN and Yahoo Sports described it.",
-      "The numbers did not favor the visitors. Nebraska outscored Penn State 108-95 in total points and hit .268 to Penn State's .241, ESPN reported. Yahoo Sports noted the Huskers also had more total kills. Penn State won the points that mattered.",
-      "## Martin, Lauenstein and the block",
-      "Kennedy Martin, the Big Ten Player of the Year, was named Regional MVP after leading all players with 22 kills, along with seven digs, four blocks and four aces, per Penn State Athletics. Whitney Lauenstein, a former Nebraska player, added 19 kills, four digs, three blocks and three aces and was named to the all-regional team. Her reaction, as quoted by ESPN, was one word, said twice: \"Surreal.\"",
-      "Setter Alexis Stucky, also all-regional, ran the offense with 49 assists and 10 digs. Gabrielle Nichols had a match-high seven blocks, Emmi Sellman had six kills, Kendall Northern had five kills without an error on seven attacks, and Haley Burgdorf added eight digs, according to the program.",
-      "For Nebraska, Andi Jackson led with 15 kills on .440 hitting, Harper Murray had 14, Teraya Sigler 13 and Virginia Adriano 11.",
-      "## Analysis: why it matters",
-      "This was not the likeliest outcome. Nebraska went undefeated in the regular season for the second straight year under coach Dani Busboom Kelly, dropped no more than one set to any other opponent, and swept 27 of its 34 wins, according to Yahoo Sports. The Huskers had also swept Penn State on Oct. 1. And as the Ledger noted in Sunday's preview, Penn State had won only once in Lincoln since 2005.",
-      "It is also the second straight year Nebraska has lost a regional final at home, ESPN noted, after Texas A&M beat the Huskers last season on the way to the national title.",
-      "For Penn State, the win completes a quick turnaround. The program lost in the second round last year, Yahoo Sports noted, one season after Katie Schumacher-Cawley led it to the 2024 national championship, its eighth title. That 2024 run also went through Nebraska, with a reverse-sweep win in the national semifinals.",
-      "## Next: Louisville in San Antonio",
-      "Penn State will play Louisville in the first national semifinal on Thursday, Dec. 17, at 6:30 p.m. ET at the Alamodome in San Antonio, on ESPN, according to Volleyball Magazine. Pitt and Wisconsin meet in the second semifinal at 9 p.m. ET, and the national championship is set for Sunday, Dec. 20, at 3:30 p.m. ET on ABC.",
-      "It will be Penn State's 15th national semifinal. The Nittany Lions were 11-3 in their previous 14, according to Penn State Athletics."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "3 sets · now 27-6"
-      },
-      "mid": "def.",
-      "right": {
-        "name": "Nebraska",
-        "note": "2 sets · ends 34-1"
-      },
-      "facts": [
-        [
-          "Set scores",
-          "25-22, 13-25, 26-24, 16-25, 15-12"
-        ],
-        [
-          "Hitting",
-          "PSU .241 · NEB .268"
-        ],
-        [
-          "Regional MVP",
-          "Kennedy Martin, 22 kills"
-        ],
-        [
-          "Next",
-          "vs. Louisville · Thu., Dec. 17 · 6:30 p.m. ET · ESPN"
-        ]
-      ],
-      "barsTitle": "Kills leaders",
-      "bars": [
-        {
-          "k": "Martin (PSU)",
-          "v": 22
-        },
-        {
-          "k": "Lauenstein (PSU)",
-          "v": 19
-        },
-        {
-          "k": "Jackson (NEB)",
-          "v": 15
-        },
-        {
-          "k": "Murray (NEB)",
-          "v": 14
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "title": "Wrestling wins 90th straight dual",
-        "text": "No. 1 Penn State beat No. 25 West Virginia 40-3 at the Bryce Jordan Center on Sunday, its 90th consecutive dual win. Tyler Kasak beat No. 2 Ty Watters 5-2 at 157. The Lions (4-0) next wrestle Dec. 20 at the Collegiate Wrestling Duals in Vestal, N.Y.",
-        "source": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
-      },
-      {
-        "title": "Football's bowl countdown",
-        "text": "Penn State and Kentucky meet in the Music City Bowl on Dec. 30 at 3 p.m. ET in Nashville, on ESPN.",
-        "source": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: No. 9 women's volleyball ends No. 1 Nebraska's perfect season in NCAA Regional Final",
-        "url": "https://gopsusports.com/news/2026/12/13/no-9-womens-volleyball-ends-no-1-nebraskas-perfect-season-in-ncaa-regional-final"
-      },
-      {
-        "name": "ESPN: Penn State eliminates top seed Nebraska in women's volleyball regional finals",
-        "url": "https://www.espn.com/college-sports/story/_/id/50775879/penn-state-eliminates-top-seed-nebraska-women-volleyball-regional-finals"
-      },
-      {
-        "name": "Yahoo Sports: Penn State upsets undefeated Nebraska to win NCAA volleyball regional final",
-        "url": "https://sports.yahoo.com/college-sports/article/penn-state-upsets-undefeated-nebraska-to-win-ncaa-volleyball-regional-final-004939100.html"
-      },
-      {
-        "name": "Volleyball Magazine: NCAA volleyball Final Four set",
-        "url": "https://volleyballmag.com/ncaa-volleyball-final-four-set/"
-      },
-      {
-        "name": "Penn State Athletics: Kasak shines as Penn State dominates West Virginia in first BJC dual of 2026-27",
-        "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-13-volleyball-one-win-from-final-four",
-    "date": "2026-12-13",
-    "section": "Volleyball",
-    "headline": "Penn State volleyball is one win from the Final Four, and unbeaten Nebraska stands in the way",
-    "dek": "The 26-6 Nittany Lions face 34-0 Nebraska in Sunday's NCAA Regional Final in Lincoln, a building where Penn State has won once in 15 tries since 2005.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 5,
-    "body": [
-      "Penn State's women's volleyball team will play for a trip to the Final Four on Sunday, Dec. 13, when it meets top-ranked Nebraska in the NCAA Regional Final at 3:30 p.m. ET at the Bob Devaney Sports Center in Lincoln, Neb. Penn State Athletics lists ABC as the broadcaster; Yahoo Sports notes the match can also be streamed on ESPN+.",
-      "The winner advances to the NCAA Final Four at the Alamodome in San Antonio, which begins Dec. 17, according to Yahoo Sports. It is Penn State's 22nd appearance in a regional final, per the program.",
-      "## How they got here",
-      "The No. 9 Nittany Lions (26-6) reached the regional final with a 3-1 win over No. 13 Oregon on Friday, taking the first two sets 25-12 and 25-12, dropping the third 25-22 and closing 25-21 in the fourth, according to Penn State Athletics. Penn State hit .378 as a team and held Oregon to .207.",
-      "Whitney Lauenstein led the attack with 18 kills on .441 hitting. Kennedy Martin added 17 kills on .467 hitting with 12 digs for a double-double, and Gabrielle Nichols posted a team-high four blocks while hitting .778.",
-      "The run began at Rec Hall, where Penn State opened the tournament with a 3-1 win over Fairfield on Dec. 4, with Martin recording 20 kills, and followed with a second-round sweep of Yale the next night, according to Penn State Athletics and The Daily Collegian.",
-      "## The size of the task",
-      "Nebraska is 34-0. The Huskers lead the nation in hitting percentage (.353) and in opponent hitting percentage (.127), and their roster includes Big Ten Setter of the Year Bergen Reilly and Big Ten Libero of the Year Olivia Mauch among six first-team all-conference picks, Yahoo Sports reported.",
-      "History also leans red. Nebraska leads the all-time series 31-13, has won the last three meetings, including a 3-0 sweep in State College in October, and Penn State is 1-14 in Lincoln since 2005, according to the same preview.",
-      "## The reason to believe",
-      "The last time Penn State beat Nebraska, it did so from the edge of elimination. In the 2024 NCAA semifinals, the Huskers led two sets to none and 22-16 in the fourth before Penn State completed a five-set reverse sweep, then beat Louisville for the program's eighth national title, Yahoo Sports recalled.",
-      "Coach Katie Schumacher-Cawley's team has a Big Ten Player of the Year in Martin, who led the conference in kills, points and points per set, and an all-Big Ten first-team setter in Alexis Stucky. Against a defense that has held opponents to .127 hitting all season, Penn State's efficiency from Friday, and Martin's volume, will likely decide whether the season continues in San Antonio."
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "26-6 · No. 9"
-      },
-      "mid": "at",
-      "right": {
-        "name": "Nebraska",
-        "note": "34-0 · No. 1"
-      },
-      "facts": [
-        [
-          "First serve",
-          "Sun., Dec. 13 · 3:30 p.m. ET"
-        ],
-        [
-          "Venue",
-          "Bob Devaney Sports Center, Lincoln"
-        ],
-        [
-          "TV",
-          "ABC"
-        ],
-        [
-          "Winner goes to",
-          "Final Four, San Antonio"
-        ]
-      ],
-      "barsTitle": "All-time series",
-      "bars": [
-        {
-          "k": "Nebraska",
-          "v": 31
-        },
-        {
-          "k": "Penn State",
-          "v": 13
-        }
-      ]
-    },
-    "briefs": [
-      {
-        "title": "No. 1 wrestling hosts West Virginia at noon",
-        "text": "Penn State (3-0 in duals) meets No. 25 West Virginia today at noon at the Bryce Jordan Center on Big Ten Network, the first meeting since 2013. The Lions beat No. 19 Lehigh 35-6 on Dec. 6.",
-        "source": "https://wvusports.com/news/2026/12/12/wrestling-no-25-west-virginia-faces-no-1-penn-state-in-ranked-dual"
-      },
-      {
-        "title": "Football's bowl countdown",
-        "text": "Penn State and Kentucky meet in the Music City Bowl on Dec. 30 at 3 p.m. ET in Nashville, on ESPN.",
-        "source": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: No. 9 women's volleyball advances to regional final with 3-1 win over No. 13 Oregon",
-        "url": "https://gopsusports.com/news/2026/12/11/no-9-womens-volleyball-advances-to-regional-final-with-3-1-win-over-no-13-oregon"
-      },
-      {
-        "name": "Yahoo Sports: How to watch Penn State vs. Nebraska NCAA women's volleyball",
-        "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-penn-state-vs-nebraska-200002658.html"
-      },
-      {
-        "name": "Penn State Athletics: No. 9 women's volleyball opens NCAA Tournament with 3-1 win over Fairfield",
-        "url": "https://gopsusports.com/news/2026/12/04/no-9-womens-volleyball-opens-ncaa-tournament-with-3-1-win-over-fairfield"
-      },
-      {
-        "name": "The Daily Collegian: Penn State women's volleyball sweeps Yale in NCAA Tournament",
-        "url": "https://www.psucollegian.com/sports/women_volleyball/penn-state-women-s-volleyball-sweeps-yale-in-ncaa-tournament/article_fcfdda4b-b13e-43a3-b24f-4ee7974d7e27.html"
-      },
-      {
-        "name": "Daily Emerald: Oregon volleyball falls to Penn State in regional semifinal",
-        "url": "https://dailyemerald.com/196223/volleyball/oregon-volleyball-falls-to-penn-state-in-regional-semifinal/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-13-music-city-bowl-campbell-first-exam",
-    "date": "2026-12-13",
-    "section": "Football",
-    "headline": "In Nashville, Matt Campbell's first Penn State season gets one last exam",
-    "dek": "The 7-5 Nittany Lions meet 8-4 Kentucky in the Music City Bowl on Dec. 30, the seventh chapter of a series that is dead even after five decades.",
-    "byline": "Jose R. Cisneros",
-    "readMinutes": 5,
-    "body": [
-      "Penn State's first season under Matt Campbell will end where the program has never played before. The Nittany Lions will face Kentucky in the Liberty Mutual Music City Bowl on Wednesday, Dec. 30, at 3 p.m. ET at Nissan Stadium in Nashville, with the game on ESPN, according to the bowl announcement from Penn State Athletics.",
-      "It is Penn State's first appearance in the Music City Bowl and Campbell's first postseason game in State College. \"For our seniors, it's one more chance to wear Penn State across their chest,\" Campbell said in the university's announcement.",
-      "## How Penn State got here",
-      "The Nittany Lions finished the regular season 7-5, winning four of their last five games, according to Onward State, the student-run news site. A loss to Rutgers kept them out of the upper half of the Big Ten pecking order, the same report noted, but the late surge was enough to land a bowl matched against an SEC opponent.",
-      "Campbell arrived from Iowa State in December 2025 and rebuilt the staff around offensive coordinator Taylor Mouser and defensive coordinator D'Anton Lynn, both in their first season with the program. The roster turnover was significant: the team's season record lists 23 incoming players who followed from Iowa State.",
-      "\"Postseason play is a reward for the work our student-athletes have put in all year,\" said Patrick Kraft, Penn State's vice president for intercollegiate athletics.",
-      "## Who Kentucky is",
-      "Kentucky enters at 8-4 overall and 5-4 in the SEC, and spent much of the fall in the national rankings, including No. 6 in the College Football Playoff selection committee's first release, Onward State reported. The Wildcats beat then-No. 9 Texas A&M, then-No. 10 LSU and then-No. 19 Louisville, according to StateCollege.com, but lost three of their final four games against a tougher closing stretch.",
-      "The Wildcats are coached by Will Stein, Oregon's offensive coordinator from 2023 to 2025, per Onward State. That is a familiar name in Happy Valley: Oregon beat Penn State in the 2024 Big Ten Championship Game and again in the 2025 White Out, both while Stein was calling the Ducks' offense.",
-      "## A series that refuses to tilt",
-      "This will be the seventh meeting between the programs, and the all-time series is tied 3-3, including 1-1 in bowl games. The teams split four regular-season games between 1975 and 1978. Penn State won the 1998 Outback Bowl 26-14; Kentucky answered with a 27-24 win in the Citrus Bowl after the 2018 season, the most recent meeting, according to StateCollege.com and Penn State Athletics.",
-      "## What to watch",
-      "Bowl games in December are increasingly decided by who shows up. Neither team's opt-out or transfer portal list had been made public as of Sunday morning, and the Ledger will track both as the game approaches. For Campbell, a win would close his first season at 8-5 and give a program in transition a first piece of postseason hardware under its new staff. For Penn State's seniors, as their coach put it, it is simply one more chance.",
-      "## For fans heading south",
-      "The ticket request window for season ticket holders, Nittany Lion Club members, Alumni Association members and students closed Dec. 8. Official Penn State bowl travel packages are listed at alumni.psu.edu/Bowl, and the athletics ticket office can be reached at 1-800-NITTANY on weekdays from 9 a.m. to 4 p.m."
-    ],
-    "briefs": [
-      {
-        "title": "Men's basketball routed at No. 2 Illinois",
-        "text": "Illinois beat Penn State 115-63 at the State Farm Center, shooting 64% from the field and 18-of-38 from three. Sophomore forward Ivan Jurić led the Nittany Lions with 19 points and 8 rebounds. Penn State hosts UT Martin on Wednesday, Dec. 16, at 6:30 p.m. ET at the Bryce Jordan Center (B1G+).",
-        "source": "https://gopsusports.com/news/2026/12/12/penn-state-falls-to-no-2-illinois-on-the-road"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Penn State Athletics: Penn State to meet Kentucky in Liberty Mutual Music City Bowl",
-        "url": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
-      },
-      {
-        "name": "Penn State News: Penn State to meet Kentucky in Music City Bowl",
-        "url": "https://www.psu.edu/news/intercollegiate-athletics/story/penn-state-meet-kentucky-liberty-mutual-music-city-bowl"
-      },
-      {
-        "name": "Onward State: Penn State Football To Play Kentucky In Music City Bowl",
-        "url": "https://onwardstate.com/2026/12/06/penn-state-football-to-play-kentucky-in-music-city-bowl/"
-      },
-      {
-        "name": "StateCollege.com: Penn State's 2026 bowl destination and opponent announced",
-        "url": "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/"
-      },
-      {
-        "name": "Wikipedia: 2026 Penn State Nittany Lions football team",
-        "url": "https://en.wikipedia.org/wiki/2026_Penn_State_Nittany_Lions_football_team"
-      },
-      {
-        "name": "Penn State Athletics: Penn State falls to No. 2 Illinois on the road",
-        "url": "https://gopsusports.com/news/2026/12/12/penn-state-falls-to-no-2-illinois-on-the-road"
-      }
-    ],
-    "graphic": {
-      "left": {
-        "name": "Penn State",
-        "note": "7-5 · Big Ten"
-      },
-      "mid": "vs.",
-      "right": {
-        "name": "Kentucky",
-        "note": "8-4 · SEC"
-      },
-      "facts": [
-        [
-          "Kickoff",
-          "Wed., Dec. 30 · 3 p.m. ET"
-        ],
-        [
-          "Venue",
-          "Nissan Stadium, Nashville"
-        ],
-        [
-          "TV",
-          "ESPN"
-        ],
-        [
-          "Penn State in this bowl",
-          "First appearance"
-        ]
-      ],
-      "barsTitle": "All-time series, tied 3-3",
-      "bars": [
-        {
-          "k": "Penn State",
-          "v": 3
-        },
-        {
-          "k": "Kentucky",
-          "v": 3
-        }
-      ]
+    {
+     "k": "Thomas Allard (PSU)",
+     "v": 8
     }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Women's Tennis",
+    "text": "Penn State promoted assistant Colby Meeks to head coach on Tuesday, effective for the 2027 season. Meeks joined the staff in July 2025 after coaching at Liberty, Rice, New Mexico and Cameron. Athletic director Pat Kraft announced the move.",
+    "source": "https://gopsusports.com/news/2026/12/22/penn-state-elevates-colby-meeks-to-head-womens-tennis-coaching-position"
+   },
+   {
+    "title": "Wrestling",
+    "text": "Penn State stayed No. 1 in the NWCA coaches poll released Tuesday, with its dual-meet winning streak at 93. Nebraska is No. 3, Iowa No. 4 and Ohio State No. 7. The Lions return Jan. 9 at Rutgers, their Big Ten opener.",
+    "source": "https://onwardstate.com/2026/12/22/penn-state-wrestling-stays-no-1-in-latest-nwca-poll/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Saint Joseph's University: Men's Basketball Topples Penn State to Close Non-Conference Schedule",
+    "url": "https://sjuhawks.com/news/2026/12/22/mens-basketball-mens-basketball-topples-penn-state-to-close-non-conference-schedule.aspx"
+   },
+   {
+    "name": "Penn State Athletics: Penn State Falls to Saint Joseph's",
+    "url": "https://gopsusports.com/news/2026/12/22/penn-state-falls-to-saint-josephs"
+   },
+   {
+    "name": "On3: Penn State off the mark in Hershey, falling 66-55 to St. Joseph's",
+    "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/penn-state-off-the-mark-in-hershey-falling-66-55-to-st-josephs/"
+   },
+   {
+    "name": "Onward State: Penn State Hoops Falls To Saint Joseph's 66-55 In Hershey",
+    "url": "https://onwardstate.com/2026/12/22/penn-state-hoops-falls-to-saint-josephs-66-55-in-hershey/"
+   },
+   {
+    "name": "Yahoo Sports: BJ Ranson scores career-high 26 points, Saint Joseph's bests Penn State 66-55",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/bj-ranson-scores-career-high-023325977.html"
+   },
+   {
+    "name": "WGAL: Penn State's 22 turnovers prove costly in loss to Saint Joseph's in Hershey",
+    "url": "https://www.wgal.com/article/saint-josephs-beats-penn-state-hershey-second-half-turnaround/74776584"
+   },
+   {
+    "name": "Nittany Sports Now: St. Joe's Upends The Nittany Lions In Hershey",
+    "url": "https://nittanysportsnow.com/2026/12/penn-state-shooting-goes-cold-as-st-joseph-collects-victory-in-hershey/"
+   },
+   {
+    "name": "The Daily Collegian: Penn State men's basketball's Ivan Jurić ruled out against Saint Joseph's",
+    "url": "https://www.psucollegian.com/sports/men_basketball/penn-state-mens-basketballs-ivan-juri-ruled-out-against-saint-josephs/article_6f05b811-18c1-449b-80cf-7420dc8b6039.html"
+   },
+   {
+    "name": "Penn State Athletics: Defense Powers Penn State Past Lafayette in Return to Rec Hall",
+    "url": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
+   },
+   {
+    "name": "Onward State: Penn State hoops takes down UT Martin 85-67",
+    "url": "https://onwardstate.com/2026/12/16/penn-state-hoops-takes-down-ut-martin-85-67/"
+   },
+   {
+    "name": "University of Oregon Athletics: 2026-27 Men's Basketball Schedule",
+    "url": "https://goducks.com/sports/mens-basketball/schedule"
+   },
+   {
+    "name": "Penn State Athletics: Penn State Elevates Colby Meeks to Head Women's Tennis Coaching Position",
+    "url": "https://gopsusports.com/news/2026/12/22/penn-state-elevates-colby-meeks-to-head-womens-tennis-coaching-position"
+   },
+   {
+    "name": "Onward State: Penn State Wrestling Remains No. 1 In Latest NWCA Poll",
+    "url": "https://onwardstate.com/2026/12/22/penn-state-wrestling-stays-no-1-in-latest-nwca-poll/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-protect-college-sports-act-penn-state",
+  "date": "2026-12-22",
+  "section": "Analysis",
+  "headline": "Penn State backs college sports bill that puts 12 of its teams over international limit",
+  "dek": "The Protect College Sports Act cleared the Senate 71-27 and awaits President Trump's signature; it would raise the spending cap to $49 million and hold rosters to 20% international athletes from 2029.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Pegula Ice Arena",
+    "Bryce Jordan Center",
+    "Beaver Stadium"
+   ],
+   "alt": "Pegula Ice Arena, home of Penn State hockey, in University Park",
+   "caption": "Pegula Ice Arena in University Park (file photo). Both Penn State hockey teams are above the bill's 20% international limit, by StateCollege.com's count."
+  },
+  "body": [
+   "Penn State put its name behind a sweeping federal rewrite of college sports rules on Monday, Dec. 21, a day after Congress finished work on it. The Senate passed the Protect College Sports Act 71-27 early Sunday in Washington, ESPN reported, and the bill now needs only President Donald Trump's signature. For Penn State, it brings a higher spending ceiling, tighter transfer rules and a roster limit that a dozen of its teams would not meet today.",
+   "In a joint statement, President Neeli Bendapudi and athletic director Pat Kraft said the bill's passage \"marks a historic moment for intercollegiate athletics,\" as reported by Onward State. Penn State on SI quoted the same statement calling it an \"important step toward a more stable and sustainable future for college sports.\"",
+   "That is a shift in tone. In July, Bendapudi and Kraft wrote to Sen. John Fetterman with concerns about an earlier version, according to The Daily Collegian. Fetterman and Pennsylvania's other senator, Dave McCormick, both voted yes on Sunday.",
+   "## The 20% question",
+   "The provision that touches the most Penn State teams was added in the House: no more than 20% of any roster could be international athletes. It would take effect July 1, 2029, ESPN reported, and could be changed before then.",
+   "StateCollege.com audited the rosters by listed hometown and found 12 of Penn State's 31 varsity teams over that line, seven men's and five women's. Men's tennis is highest at 70% (7 of 10). Men's basketball, women's fencing, women's golf and women's tennis are each at 50%. Men's hockey is at 48% (12 of 25) and women's hockey at 41% (9 of 22). The Collegian put the total at 11 teams.",
+   "Men's basketball has the most visible problem. A 15-man roster could carry only three international players under the cap, the Collegian noted, and coach Mike Rhoades has seven. Through 12 games they had produced 50.4% of the team's points. \"I don't like it because I think higher education should give everybody in the world opportunities,\" Rhoades said last week, before the Senate vote. He added: \"You got to follow the rules. I don't make the rules.\"",
+   "## More money, in separate buckets",
+   "The bill sets a cap of $49 million per school for payments to athletes, up from about $21.5 million now. Yahoo Sports reported the breakdown: $22.5 million to retain players, $21.6 million for high school recruits and transfers, and $5 million for non-revenue sports. The higher cap would apply as soon as the bill is signed. The number is not new to Penn State, because the Big Ten adopted a framework with the same $49 million figure in October, according to Onward State.",
+   "A cap is a ceiling, not a budget. Schools still have to find the money, and Penn State is also paying for a $700 million Beaver Stadium renovation, Penn State on SI noted. The bill also bars the wealthiest schools from cutting women's and Olympic sports for nine years, ESPN reported.",
+   "## Transfers and coaches",
+   "Athletes would get one transfer without penalty, plus exceptions such as a head coach leaving. A second transfer outside those exceptions would cost a year of eligibility. Players would have five years to compete, starting when they enroll or turn 19, whichever comes first. Yahoo Sports reported that athletes who have already transferred are expected to get one more free move.",
+   "For coaches, the bill caps school-funded buyouts at one year's average salary and stops football staff from leaving for another program before their season ends. How the buyout cap would treat contracts already signed, including Matt Campbell's, is described differently in local reports, so the Ledger is leaving that open until the final text is applied.",
+   "## What happens next",
+   "Trump had not signed the bill as of the reports available Monday night. Yahoo Sports reported that he may do so on Jan. 1 at a College Football Playoff quarterfinal, with the Rose Bowl one of the sites under discussion. The House changes may not be settled either: Sen. Eric Schmitt, a co-sponsor, said the Senate could revisit them next year, according to ESPN.",
+   "Analysis: the spending and transfer rules will matter first, because the portal opens Jan. 4 and Campbell's staff is building its 2027 roster now. The international cap is the slower and larger issue. Coaches in hockey, tennis, fencing and basketball recruit years ahead, and a player who enrolls next fall could still be on a roster when the limit begins in July 2029. The next two recruiting classes will show whether those programs expect it to survive."
+  ],
+  "graphic": {
+   "left": {
+    "name": "12 of 31",
+    "note": "Penn State teams over 20%"
+   },
+   "mid": "71-27",
+   "right": {
+    "name": "$49M",
+    "note": "New cap per school"
+   },
+   "facts": [
+    [
+     "Status",
+     "Passed Congress, awaiting signature"
+    ],
+    [
+     "Senate vote",
+     "71-27, Dec. 20"
+    ],
+    [
+     "Current cap",
+     "About $21.5 million"
+    ],
+    [
+     "International limit",
+     "20% of each roster"
+    ],
+    [
+     "Limit begins",
+     "July 1, 2029"
+    ],
+    [
+     "Free transfers",
+     "One, with exceptions"
+    ]
+   ],
+   "barsTitle": "International athletes, % of roster (StateCollege.com count)",
+   "bars": [
+    {
+     "k": "Men's tennis",
+     "v": 70
+    },
+    {
+     "k": "Men's basketball",
+     "v": 50
+    },
+    {
+     "k": "Women's fencing",
+     "v": 50
+    },
+    {
+     "k": "Women's golf",
+     "v": 50
+    },
+    {
+     "k": "Women's tennis",
+     "v": 50
+    },
+    {
+     "k": "Men's hockey",
+     "v": 48
+    },
+    {
+     "k": "Women's hockey",
+     "v": 41
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Men's Basketball",
+    "text": "Penn State (9-4) plays Saint Joseph's (10-2) tonight, Dec. 22, at 7 p.m. ET at the GIANT Center in Hershey, on B1G+. It is the teams' first meeting since 2011, and Penn State leads the series 14-10. Leading scorer Ivan Jurić is likely to miss a second straight game with a back injury, according to a preview by The Sports Leader.",
+    "source": "https://sjuhawks.com/news/2026/12/21/mens-basketball-wraps-non-conference-schedule-against-penn-state.aspx"
+   },
+   {
+    "title": "Football",
+    "text": "Wide receiver Chase Sowell accepted an invitation Monday to the Senior Bowl, set for Jan. 30 in Mobile, Ala. He has 48 catches for 499 yards and six touchdowns this season and has said he plans to play in the Music City Bowl on Dec. 30 if healthy.",
+    "source": "https://www.psucollegian.com/football/penn-state-wr-chase-sowell-accepts-senior-bowl-invite/article_bfc00945-6657-4715-89e4-3ee25da57b0f.html"
+   }
+  ],
+  "sources": [
+   {
+    "name": "ESPN: Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
+    "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win"
+   },
+   {
+    "name": "ESPN: Now that the Protect College Sports Act has passed, what does it actually do?",
+    "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained"
+   },
+   {
+    "name": "Yahoo Sports: Protect College Sports Act, what you need to know about what's in the bill",
+    "url": "https://sports.yahoo.com/college-football/article/after-senate-passage-of-modified-protect-college-sports-act-heres-what-you-need-to-know-about-whats-in-the-bill-064613411.html"
+   },
+   {
+    "name": "Yahoo Sports: President Trump may sign college sports-altering bill at Rose Bowl game",
+    "url": "https://sports.yahoo.com/college-football/articles/president-trump-may-sign-college-183032058.html"
+   },
+   {
+    "name": "StateCollege.com: Which Penn State Sports Teams Exceed the PCSA's 20% International Roster Limit?",
+    "url": "https://www.statecollege.com/articles/penn-state-sports/which-penn-state-sports-teams-exceed-the-pcsas-20-international-roster-limit/"
+   },
+   {
+    "name": "Onward State via NewsBreak: Bendapudi and Kraft release joint statement on the Protect College Sports Act",
+    "url": "https://www.newsbreak.com/onward-state-1763463/5083694909109-penn-state-president-neeli-bendapudi-pat-kraft-release-joint-statement-regarding-protect-college-sports-act"
+   },
+   {
+    "name": "The Daily Collegian: The Senate passes Protect College Sports Act",
+    "url": "https://www.psucollegian.com/football/the-senate-passes-protect-college-sports-act-president-donald-trump-signature-next-to-codify-into/article_48148f22-dab1-4985-947c-c3d22421159f.html"
+   },
+   {
+    "name": "The Daily Collegian: How Protect College Sports Act could have major impact on Penn State men's basketball",
+    "url": "https://www.psucollegian.com/sports/men_basketball/how-protect-college-sports-act-could-have-major-impact-on-penn-state-men-s-basketball/article_e16584dd-dbce-4e67-a312-8794165a5c55.html"
+   },
+   {
+    "name": "Penn State on SI: How the Protect College Sports Act Is Both Good and Bad for Penn State",
+    "url": "https://www.si.com/college/pennstate/football/how-the-protect-college-sports-act-is-both-good-and-bad-for-penn-state"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak: What Does the Protect College Sports Act Mean for Penn State?",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5082178923358-what-does-the-protect-college-sports-act-mean-for-penn-state"
+   },
+   {
+    "name": "Onward State: What The Protect College Sports Act Means For Penn State Athletics",
+    "url": "https://onwardstate.com/2026/12/20/what-the-protect-college-sports-act-means-for-penn-state-athletics/"
+   },
+   {
+    "name": "Saint Joseph's University: Men's Basketball Wraps Non-Conference Schedule Against Penn State",
+    "url": "https://sjuhawks.com/news/2026/12/21/mens-basketball-wraps-non-conference-schedule-against-penn-state.aspx"
+   },
+   {
+    "name": "The Sports Leader: Penn State faces Saint Joseph's with Ivan Juric's status uncertain",
+    "url": "https://www.thesportsleader.com/2026/12/21/penn-state-faces-saint-josephs-with-ivan-jurics-status-uncertain/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-wrestling-collegiate-duals-sweep",
+  "date": "2026-12-21",
+  "section": "Wrestling",
+  "headline": "Penn State wrestling outscores three opponents 149-3 as Mesenbrink sets NCAA tech-fall record",
+  "dek": "The Nittany Lions beat Oregon State 50-0, Duke 57-0 and Binghamton 42-3 in Vestal, N.Y., setting a program scoring record and stretching their dual streak to 93.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "image": {
+   "queries": [
+    "Penn State wrestling",
+    "Penn State Nittany Lions wrestling",
+    "Rec Hall Penn State"
+   ],
+   "alt": "Penn State wrestlers competing on a mat",
+   "caption": "Penn State wrestling in competition (file photo); the Lions swept three duals in Vestal, N.Y., on Dec. 20."
+  },
+  "body": [
+   "Penn State wrestling finished the first half of its season the way it has finished most things lately: without much resistance. At the Collegiate Wrestling Duals at West Gym in Vestal, N.Y., on Sunday, Dec. 20, the top-ranked Nittany Lions beat Oregon State 50-0, Duke 57-0 and host Binghamton 42-3. Across the three duals they outscored their opponents 149-3, and they head into the holiday break 7-0.",
+   "The sweep pushed Penn State's dual-meet winning streak to 93 in a row, dating to the 2019-20 season. Penn State Athletics calls it the longest streak in NCAA wrestling history. The Lions won 29 of the 30 dual bouts they wrestled on Sunday, according to On3 and FloWrestling.",
+   "## A record day against Duke",
+   "The middle dual produced the headline number. Penn State's 57-0 win over Duke was the most points the program has ever scored in a single dual, according to Penn State Athletics and the Centre Daily Times. EssentiallySports reported that it was also the largest margin of victory in program history, topping a previous best of 55-0.",
+   "The Lions got there with six straight pins to open the dual, five of them in the first period, for a 36-0 lead. In order, Luke Lilledahl (125) pinned his opponent in 1:16, Braiden Weaver (133) in 1:38, Marcus Blaze (141) in 2:59, Shayne Van Ness (149) in 4:47, 157-pounder Kasak in 1:41 and PJ Duke (165) in 1:16, per On3's bout-by-bout results. Mitchell Mesenbrink, Asher Cunningham and Josh Barr then added technical falls, and heavyweight Connor Mirasola won by forfeit because Duke did not field a wrestler, EssentiallySports reported. Penn State had 25 takedowns to Duke's zero and scored bonus points at all 10 weights.",
+   "## Mesenbrink takes the tech-fall record",
+   "The individual milestone also came against Duke. Mesenbrink, ranked No. 1 at 174 pounds, beat Aidan Wallace 17-2 in 3:14 for his 46th career technical fall, which the Centre Daily Times described as making him \"the NCAA's all-time career technical fall leader.\" EssentiallySports reported that the previous record of 45 was shared by Isaiah Martinez and Kyle Shoop.",
+   "Mesenbrink did not stop there. He also teched Oregon State's Adrien Reyes 17-2 in 4:05 and, in the Binghamton dual, beat No. 21 Carter Baer 22-5 in 5:27, according to Penn State's official results. That leaves him with 47 career technical falls. (The Centre Daily Times listed the Baer score as 22-7; this story uses the official box score.)",
+   "## Bonus points everywhere, one loss at heavyweight",
+   "The opener against Oregon State set the tone. Lilledahl won by injury default, No. 11 Masanosuke Ono stepped in at 133 and won a 19-6 major decision, Van Ness and Cunningham recorded falls, and Connor Pierce, Duke, Mesenbrink and Mirasola all won by technical fall, per On3 and FloWrestling.",
+   "Binghamton (4-1) was the only team to score. Penn State won the first nine bouts for a 42-0 lead, with Lilledahl (17-2), Van Ness (17-2), Mesenbrink and Barr (19-3) all winning by technical fall and Pierce (3:16) and Duke (3:14) by fall. At heavyweight, No. 20 Charlie Tibbitts beat No. 14 Mirasola 8-6, the only dual bout Penn State lost all day.",
+   "Penn State Athletics counted the day's totals at 10 falls, 11 technical falls, four major decisions, an injury default and a forfeit, with a 92-5 edge in takedowns. Including extra bouts, the Lions went 31-2 on the day.",
+   "## What it means",
+   "Analysis: none of Sunday's opponents was expected to threaten Penn State, so the scores say more about the Lions' depth and pace than about any shift in the national picture. The heavyweight loss is the one thread worth watching; Mirasola's 8-6 defeat was the lone blemish in a lineup otherwise led by No. 1-ranked wrestlers at 125, 141, 165, 174 and 197.",
+   "The real tests start after the break. Penn State opens its Big Ten dual schedule at Rutgers on Saturday, Jan. 9, at Jersey Mike's Arena in Piscataway, N.J., with the first bout at 4 p.m. ET on Big Ten Network, according to Penn State Athletics."
+  ],
+  "graphic": {
+   "left": {
+    "name": "149",
+    "note": "Penn State points"
+   },
+   "mid": "3-0",
+   "right": {
+    "name": "3",
+    "note": "Opponents' points"
+   },
+   "facts": [
+    [
+     "Venue",
+     "West Gym, Vestal, N.Y."
+    ],
+    [
+     "Record",
+     "7-0"
+    ],
+    [
+     "Dual win streak",
+     "93"
+    ],
+    [
+     "Dual bouts won",
+     "29 of 30"
+    ],
+    [
+     "Takedowns",
+     "92-5"
+    ],
+    [
+     "Next",
+     "At Rutgers, Jan. 9, 4 p.m. ET"
+    ]
+   ],
+   "barsTitle": "Penn State points per dual",
+   "bars": [
+    {
+     "k": "vs. Oregon State",
+     "v": 50
+    },
+    {
+     "k": "vs. Duke",
+     "v": 57
+    },
+    {
+     "k": "vs. Binghamton",
+     "v": 42
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Women's Basketball: Penn State beat Fordham 68-66 at Rec Hall on Sunday, Dec. 20, behind 19 points from Devyn Quigley and 15 from Skylar Durley. Enjulina Gonzalez's turnaround jumper in the final 90 seconds put the Lady Lions (2-11) ahead for good. Purdue visits Rec Hall on Dec. 29 at 6 p.m. for the Big Ten home opener.",
+    "source": "https://gopsusports.com/news/2026/12/20/lady-lions-earns-68-66-win-over-fordham"
+   },
+   {
+    "text": "Men's Basketball: Penn State (9-4) plays Saint Joseph's on Tuesday, Dec. 22, in Hershey, after Saturday's 68-45 win over Lafayette at Rec Hall.",
+    "source": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Nittany Lions Dominate Collegiate Wrestling Duals, Defeat Binghamton 42-3",
+    "url": "https://gopsusports.com/news/2026/12/20/nittany-lions-dominate-collegiate-wrestling-duals-defeat-binghamton-42-3"
+   },
+   {
+    "name": "On3: Penn State wrestling goes 3-0 at the Collegiate Wrestling Duals; full match results",
+    "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/live-updates-penn-state-match-results-bout-scores-and-more-from-the-collegiate-wrestling-duals/"
+   },
+   {
+    "name": "FloWrestling: Penn State Runs The Table With Three Dominant Wins At The 2026 Journeymen Collegiate Duals",
+    "url": "https://www.flowrestling.org/articles/16684494-penn-state-wrestling-live-updates-results-from-journeymen-duals"
+   },
+   {
+    "name": "EssentiallySports: Penn State Creates NCAA History With Biggest-Ever Victory Margin Against Duke",
+    "url": "https://essentiallysports.com/penn-state-creates-ncaa-history-with-biggest-ever-victory-margin-against-duke"
+   },
+   {
+    "name": "Centre Daily Times via NewsBreak: Penn State wrestling, Mitchell Mesenbrink set records at Journeymen Collegiate Duals",
+    "url": "https://www.newsbreak.com/centre-daily-times-1592552/5082048814238-penn-state-wrestling-mitchell-mesenbrink-set-records-at-journeymen-collegiate-duals"
+   },
+   {
+    "name": "Penn State Athletics: Lady Lions Earn 68-66 Win over Fordham",
+    "url": "https://gopsusports.com/news/2026/12/20/lady-lions-earns-68-66-win-over-fordham"
+   },
+   {
+    "name": "Penn State Athletics: Defense Powers Penn State Past Lafayette in Return to Rec Hall",
+    "url": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-mbb-lafayette-rec-hall",
+  "date": "2026-12-20",
+  "section": "Men's Basketball",
+  "headline": "Josh Reed scores 22 as short-handed Penn State routs Lafayette 68-45 at Rec Hall",
+  "dek": "Without leading scorer Ivan Jurić, Penn State held Lafayette to 29.8% shooting and the fewest points by any opponent this season, improving to 9-4 before Tuesday's game in Hershey.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Rec Hall Penn State",
+    "Rec Hall University Park",
+    "Penn State Nittany Lions basketball"
+   ],
+   "alt": "Rec Hall, the historic Penn State athletics building on the University Park campus",
+   "caption": "Rec Hall on Penn State's University Park campus, where the Nittany Lions beat Lafayette on Dec. 19 (file photo)."
+  },
+  "body": [
+   "Penn State men's basketball went back to Rec Hall on Saturday, Dec. 19, and left with its most complete defensive game of the season. Graduate forward Josh Reed scored 22 points, 18 of them in the first half, as the Nittany Lions beat Lafayette 68-45 in front of 3,747 fans in University Park. Penn State (9-4) did it without sophomore center Ivan Jurić, its leading scorer and rebounder, and with only eight players in the rotation.",
+   "The win was Penn State's second in a row, following two lopsided Big Ten losses. It also closed the nonconference home schedule, The Daily Collegian noted: the Lions finished 8-0 at home against nonconference opponents, according to Penn State Athletics.",
+   "## Built on defense",
+   "Lafayette (5-8) never found the basket. The Leopards made 6 of 29 shots in the first half and finished at 29.8% (17 of 57) from the field and 22% (6 of 27) from three, per the official box score summary. Their 45 points were the fewest by any Penn State opponent this season, and the fifth time the Lions have held a team under 65.",
+   "Penn State led for 39 of the 40 minutes. After a 12-7 start, an 11-0 run made it 27-12, and the lead was 37-16 at halftime. The Lions forced 11 turnovers, made eight steals and committed just nine turnovers of their own, matching their season low. They also had 16 assists on 20 made field goals and a 28-8 edge in free throw attempts.",
+   "The second half was less tidy. Lafayette opened it on a 13-1 run, NBC Sports reported, and pulled within 13 with about 11 minutes left. Penn State answered quickly, pushing the margin back to 21 with 8:55 to go, according to SB Nation's recap, and the Leopards got no closer. The biggest lead was 25.",
+   "## Reed carries the first half",
+   "Reed was 7 of 10 from the floor, 2 of 3 from three and 6 of 6 at the line, with five rebounds. It was his third 20-point game of the season, and he is two points short of 800 for his career, Penn State Athletics said. He is shooting 92.6% (50 of 54) on free throws this year.",
+   "Help came from across the lineup. Redshirt junior Brant Byers made all three of his three-pointers for 12 points and added a season-high six rebounds; he has seven threes over his last two games. Graduate guard Dasonte Bowen had 10 points, seven assists and five rebounds, his fourth game with at least seven assists in the last five. Fifth-year forward Roko Prkačin just missed a double-double with nine points, a team-high nine rebounds and a season-high four steals. Junior Roberts Blums scored seven and passed 600 career points, and graduate guard Thomas Allard added seven points off the bench in 28 minutes.",
+   "For Lafayette, Cooper Kesler scored 17 points on 6-of-16 shooting.",
+   "## The Jurić question",
+   "The absence that mattered most was in street clothes. Jurić, a 7-footer averaging 14.8 points and 11.4 rebounds through 12 games, left Wednesday's win over UT Martin early with a lower back injury, Onward State reported. On Saturday he sat on the bench in a back brace; head coach Mike Rhoades called it back spasms, and a team spokesperson described him as \"day-to-day,\" according to the Collegian. Freshmen Andy Gemao and Aleksandar Zečević also remained out for undisclosed reasons, giving Penn State a season-high three missing players.",
+   "After Wednesday's game, Rhoades said Jurić's \"back tightened up on him\" and that he \"will live in the training room for the next two days.\" He also acknowledged how much the team leans on him: \"there's times he's carrying us, so we gotta take care of him,\" he said, as quoted by Onward State. Jurić opened the season with eight straight double-doubles, a program record.",
+   "## Analysis: what Hershey will test",
+   "Saturday showed Penn State can defend and share the ball without its center against a team that came in 0-6 on the road. The next opponent offers a harder look. The Lions finish their nonconference slate against Saint Joseph's on Tuesday, Dec. 22, at 7 p.m. at the Giant Center in Hershey, Pa., on BIG+. It is the same building where Penn State lost to Pittsburgh by 34 last season, the Collegian noted. Whether Jurić is available will shape how much of Saturday's formula carries over."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "9-4"
+   },
+   "mid": "68-45",
+   "right": {
+    "name": "Lafayette",
+    "note": "5-8"
+   },
+   "facts": [
+    [
+     "Venue",
+     "Rec Hall, University Park"
+    ],
+    [
+     "Attendance",
+     "3,747"
+    ],
+    [
+     "Halftime",
+     "37-16"
+    ],
+    [
+     "Largest lead",
+     "25"
+    ],
+    [
+     "Next",
+     "Saint Joseph's, Dec. 22, Hershey"
+    ]
+   ],
+   "barsTitle": "Penn State points by player",
+   "bars": [
+    {
+     "k": "Josh Reed",
+     "v": 22
+    },
+    {
+     "k": "Brant Byers",
+     "v": 12
+    },
+    {
+     "k": "Dasonte Bowen",
+     "v": 10
+    },
+    {
+     "k": "Roko Prkačin",
+     "v": 9
+    },
+    {
+     "k": "Roberts Blums",
+     "v": 7
+    },
+    {
+     "k": "Thomas Allard",
+     "v": 7
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Wrestling: Penn State (4-0) wrestles three duals today, Dec. 20, at the Collegiate Wrestling Duals at West Gym in Vestal, N.Y.: Oregon State at 11 a.m., Duke at 1 p.m. and Binghamton at 3 p.m. ET, all streaming on FloWrestling. The Lions are coming off a 40-3 win over West Virginia.",
+    "source": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
+   },
+   {
+    "text": "Wrestling: after the holiday break, Penn State opens its Big Ten dual schedule at Rutgers on Saturday, Jan. 9, at 4 p.m. ET on Big Ten Network.",
+    "source": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Defense Powers Penn State Past Lafayette in Return to Rec Hall",
+    "url": "https://gopsusports.com/news/2026/12/19/defense-powers-penn-state-past-lafayette-in-return-to-rec-hall"
+   },
+   {
+    "name": "The Daily Collegian: Penn State men's basketball thumps Lafayette in Return to Rec despite shortened lineup",
+    "url": "https://www.psucollegian.com/sports/men_basketball/penn-state-men-s-basketball-thumps-lafayette-in-return-to-rec-despite-shortened-lineup/article_f04597ef-fc00-4e78-8d71-d67a40dd20b3.html"
+   },
+   {
+    "name": "NBC Sports (AP): Josh Reed's 22 points lead Penn State over Lafayette 68-45",
+    "url": "https://nbcsports.com/mens-college-basketball/news/josh-reeds-22-points-lead-penn-state-over-lafayette-68-45"
+   },
+   {
+    "name": "SB Nation via Yahoo Sports: Penn State 68, Lafayette 45: Sloppy Win Without Jurić",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/penn-state-68-lafayette-45-212842517.html"
+   },
+   {
+    "name": "Onward State: Penn State Hoops Star Ivan Juric Ruled Out For Lafayette Game At Rec Hall",
+    "url": "https://onwardstate.com/2026/12/19/penn-state-hoops-star-ivan-juric-ruled-out-for-lafayette-game-at-rec-hall/"
+   },
+   {
+    "name": "Penn State Athletics: MATCH DAY: Penn State WREST at Collegiate Wrestling Duals",
+    "url": "https://gopsusports.com/news/2026/12/19/match-day-penn-state-wrest-at-collegiate-wrestling-duals"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-19-football-2027-roster-takes-shape",
+  "date": "2026-12-19",
+  "section": "Football",
+  "headline": "Alex Tatsch re-signs as Penn State's 2027 roster takes shape before the Music City Bowl",
+  "dek": "Linebacker Alex Tatsch is the latest Nittany Lion to commit to 2027, while Anthony Donkoh and Audavion Collins head for the NFL Draft 11 days before Penn State meets Kentucky on Dec. 30.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Nissan Stadium Nashville",
+    "Beaver Stadium",
+    "Penn State Nittany Lions football"
+   ],
+   "alt": "Nissan Stadium in Nashville, Tennessee, site of the Music City Bowl",
+   "caption": "Nissan Stadium in Nashville, where Penn State plays Kentucky in the Music City Bowl on Dec. 30 (file photo)."
+  },
+  "body": [
+   "Penn State's 2027 football roster gained another piece this week. Sophomore linebacker Alex Tatsch has re-signed with the program for next season, Onward State reported Thursday, Dec. 17, citing On3's Pete Nakos. The news arrived as head coach Matt Campbell's staff tries to settle who stays and who goes before the Nittany Lions (7-5) face No. 24 Kentucky in the Music City Bowl on Wednesday, Dec. 30, in Nashville.",
+   "Tatsch has three years of eligibility left, according to Onward State. The four-star recruit from Latrobe, Pa., played the first four games of 2026 and made 11 tackles before an undisclosed season-ending injury suffered in practice. Over two seasons he has 25 tackles, 2.5 tackles for loss and a forced fumble in 10 games. Campbell set the bar high in February: \"I think Tatsch has a chance to be one of the great linebackers of all time here,\" he said, as Onward State recalled.",
+   "## Who is coming back",
+   "Tatsch joins a growing list. Wide receiver Koby Howard announced his return on Dec. 11, and The Daily Collegian's roster tracker also lists tight end Ben Brahmer and linebacker Kooper Ebel (both Nov. 17), safety Jamison Patton and kicker Ryan Barker (both Nov. 24) and left guard Trevor Buhr (Dec. 15). Onward State noted that Tatsch is only the second player to officially re-sign, after Howard; Ebel has announced plans to return but nothing official yet.",
+   "Howard is the headline name. He had 344 yards and three total touchdowns in three nonconference games before his own season-ending injury, The Philadelphia Inquirer reported. \"Obviously to have him back, I think, is a pillar to what this team's got the ability to become,\" Campbell said. Offensive coordinator Taylor Mouser put it more simply: \"Very excited to get Koby Howard back.\"",
+   "The Inquirer also reported that four of five starting offensive linemen are projected back. Buhr, who announced Tuesday, made his reasoning plain: \"Really, for me, I got one year.\"",
+   "## Who is leaving",
+   "The exits are just as real. Right tackle Anthony Donkoh has declared for the NFL Draft, the Inquirer reported, joining linebacker Tony Rojas, whose decision the Ledger covered on Dec. 15. Cornerback Audavion Collins is also entering the 2027 draft, Nittany Lions Wire reported Thursday; Collins did not play in the regular-season finale at Maryland and will not play in the bowl.",
+   "The transfer portal opens Jan. 4. The Collegian's tracker lists wide receivers Ben Whitver and Lyrick Samuel, redshirt freshman defensive end Dayshaun Burnett and lineman Caleb Brewer as reported or expected portal entrants, all citing On3 reporting. Whitver, Samuel and Burnett have no recorded statistics at Penn State, according to the tracker.",
+   "On defense, coordinator D'Anton Lynn told reporters he is talking with Campbell and general manager Derek Hoodjer about how to fill gaps, and is watching portal players. \"We'll try and see who's a fit,\" Lynn said, according to the Inquirer.",
+   "## What Campbell says about the process",
+   "Campbell described retention as a moving target. \"As you guys know, it's complex,\" he said Monday, in comments reported by PennLive. He said his job is \"making sure we help them kind of navigate this journey,\" which involves \"agents, parents, all these things.\" He added: \"I would say I think we have a pretty clear understanding of where we're at,\" and said he expects \"an absolute understanding of exactly where we are\" when the team regathers on Christmas Day after a short post-finals break.",
+   "## The bowl lineup",
+   "That clarity matters for Nashville. Kickoff at Nissan Stadium is set for 3 p.m. ET on ESPN, according to the Music City Bowl. It is Penn State's first appearance in the game; Kentucky (8-4), in its first season under Will Stein, is making its seventh trip.",
+   "The Lions will be shorthanded. Howard and Collins will not play, Rojas is expected to be unavailable, and offensive linemen Brock Riker and Cooper Cousins are not expected to be available after surgeries, according to the Inquirer and Nittany Sports Now. Tatsch will also miss the game. Campbell said running back Carson Hansen is \"really close\" to returning, Nittany Sports Now reported.",
+   "Analysis: for a first-year staff, a bowl game played without several starters is less a final exam than a long look at 2027. The names that stay, and the ones that play in Nashville, will tell more about Campbell's second season than the score will."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Dec. 30",
+    "note": "Music City Bowl vs. Kentucky"
+   },
+   "mid": "Next",
+   "right": {
+    "name": "Jan. 4",
+    "note": "Transfer portal opens"
+   },
+   "facts": [
+    [
+     "Kickoff",
+     "3 p.m. ET · ESPN · Nissan Stadium"
+    ],
+    [
+     "Records",
+     "Penn State 7-5 · Kentucky 8-4 (No. 24 CFP)"
+    ],
+    [
+     "Latest return",
+     "LB Alex Tatsch, 3 years of eligibility"
+    ],
+    [
+     "To the NFL Draft",
+     "Tony Rojas, Anthony Donkoh, Audavion Collins"
+    ]
+   ],
+   "barsTitle": "Alex Tatsch, career (10 games)",
+   "bars": [
+    {
+     "k": "Tackles",
+     "v": 25
+    },
+    {
+     "k": "Tackles for loss",
+     "v": 2.5
+    },
+    {
+     "k": "Forced fumbles",
+     "v": 1
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Men's basketball: Penn State (8-4) plays Lafayette (5-7) at Rec Hall today, Saturday, Dec. 19, at 2:30 p.m. ET on Peacock. Ivan Jurić leads the Lions with 14.8 points and 11.4 rebounds per game; Lafayette is 0-5 on the road.",
+    "url": "https://gopsusports.com/news/2026/12/18/game-day-penn-state-mbb-vs-lafayette"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Onward State: Report: Penn State Football Linebacker Alex Tatsch To Return For 2027 Season",
+    "url": "https://onwardstate.com/2026/12/17/report-penn-state-football-linebacker-alex-tatsch-to-return-for-2027/"
+   },
+   {
+    "name": "The Philadelphia Inquirer: Penn State's 2027 roster outlook begins to take shape as key starters announce their return",
+    "url": "https://www.inquirer.com/college-sports/penn-state/matt-campbell-koby-howard-bowl-game-roster-outlook-20261217.html"
+   },
+   {
+    "name": "The Daily Collegian: Live updates, who will depart and return to Penn State for 2027",
+    "url": "https://www.psucollegian.com/football/live-updates-full-breakdown-on-who-will-depart-return-to-penn-state-for-2027/article_6f433ec5-b670-455d-b01c-913d8155788e.html"
+   },
+   {
+    "name": "PennLive via Yahoo Sports: Matt Campbell offers glimpse into Penn State's plan for roster retention",
+    "url": "https://sports.yahoo.com/college-football/articles/matt-campbell-offers-glimpse-penn-110157326.html"
+   },
+   {
+    "name": "Nittany Lions Wire via Yahoo Sports: Penn State CB Audavion Collins is entering 2027 NFL Draft",
+    "url": "https://sports.yahoo.com/nfl/articles/penn-state-cb-audavion-collins-172751262.html"
+   },
+   {
+    "name": "Nittany Sports Now: Matt Campbell on Penn State's bowl lineup and one last game with Rocco Becht",
+    "url": "https://nittanysportsnow.com/2026/12/matt-campbell-on-penn-states-bowl-lineup-and-one-last-game-with-rocco-becht/"
+   },
+   {
+    "name": "Visit Music City: Penn State and Kentucky selected for 2026 Liberty Mutual Music City Bowl",
+    "url": "https://www.visitmusiccity.com/media/press-release/2026/pennsylvania-state-university-and-university-kentucky-selected-2026"
+   },
+   {
+    "name": "Penn State Athletics: GAME DAY: Penn State MBB vs. Lafayette",
+    "url": "https://gopsusports.com/news/2026/12/18/game-day-penn-state-mbb-vs-lafayette"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-wvb-louisville-sweep-final-four",
+  "date": "2026-12-18",
+  "section": "Volleyball",
+  "headline": "Louisville sweeps Penn State in the Final Four, ending Kennedy Martin's career and a 27-7 season",
+  "dek": "No. 3 Louisville beat No. 9 Penn State 25-21, 26-24, 29-27 Thursday in San Antonio; Kennedy Martin's 20 kills could not stop the Cardinals from avenging the 2024 title match.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Alamodome San Antonio",
+    "Alamodome",
+    "Penn State Nittany Lions women's volleyball"
+   ],
+   "alt": "The Alamodome in San Antonio, Texas, host of the 2026 NCAA volleyball Final Four",
+   "caption": "The Alamodome in San Antonio, where Penn State's season ended in the national semifinals (file photo)."
+  },
+  "body": [
+   "Penn State volleyball's season ended Thursday night, Dec. 17, at the Alamodome in San Antonio, where No. 3 Louisville swept the No. 9 Nittany Lions 25-21, 26-24, 29-27 in the NCAA national semifinals, according to Penn State Athletics. Penn State finishes 27-7; Louisville improves to 33-4 and will play Pitt for the national title.",
+   "The match was a rematch of the 2024 championship, which Penn State won 3-1 for its eighth national title, as WGAL and Yahoo Sports noted. This time the Cardinals, winners of nine straight according to the official recap, reach the title match for the second time in three years.",
+   "## Close sets, same ending",
+   "None of the three sets was decided by more than four points. Louisville broke a 10-10 tie in the first set and used a 4-1 run to lead 21-18 on the way to 25-21, Nittany Sports Now reported. In the second, Penn State opened with a 3-0 run, led 15-13 at the media timeout and tied the set 22-22 after trailing by four, but Louisville took it 26-24.",
+   "The third set was the one that will sting. Penn State built a five-point cushion and led 18-13 after the media timeout, according to Nittany Sports Now. Louisville clawed back, and an ace by setter Nayelis Cabello tied it 20-20, ACC Sports reported. WGAL reported that at 28-27, on match point, Penn State could not get a block to go, and the Cardinals closed it out 29-27.",
+   "## The numbers that decided it",
+   "The gap showed most in efficiency. Louisville hit .298 to Penn State's .201, and Penn State committed 22 attack errors to Louisville's 13, according to ACC Sports' live report. Chloe Chicoine led all hitters with 16 kills on .333 hitting and added 10 digs, Penn State Athletics reported, while Chloe Meester added 13 kills and Cabello ran the offense with 41 assists, per ACC Sports.",
+   "For Penn State, Kennedy Martin finished with 20 kills, six digs, three blocks and an ace in her final collegiate match, according to the official recap. Whitney Lauenstein added nine kills, Emmi Sellman eight, and Gabrielle Nichols five on .714 hitting. Graduate setter Alexis Stucky had 37 assists and 12 digs.",
+   "Yahoo Sports' takeaways argued Louisville made Penn State one-dimensional, appearing to key on Martin or Lauenstein in each set; the two combined for 29 kills at a .240 clip.",
+   "Martin, speaking after the match, thought beyond the result. \"There are so many women who have come before us who have grown this sport,\" she said, according to WGAL.",
+   "## Analysis: a season that was more than its last night",
+   "It is easy to forget where this team stood in the fall. Penn State was 4-3 in Big Ten play after a loss at unranked UCLA, then won 11 straight to finish tied for second in the conference, Penn State Athletics noted. It won four NCAA Tournament matches, including the five-set Regional Final win that ended unbeaten, top-ranked Nebraska's season, which the Ledger covered on Dec. 14.",
+   "The semifinal was Penn State's 15th national semifinal appearance and its second in three years, and the tournament was its 46th straight, the only program to play in every NCAA Tournament since 1981, according to the official recap.",
+   "The bigger question is what comes next without Martin and Stucky. Both were named AVCA first-team All-Americans on Wednesday, The Daily Collegian reported. Martin, a Florida transfer, was Big Ten Player of the Year, a four-time All-American and the No. 1 overall pick in the 2026 Major League Volleyball draft; Stucky, also a transfer from Florida, came in for this season and is a two-time All-American. Replacing a right side who scored 20 in a national semifinal and the setter who ran the late-season streak is the offseason's first job.",
+   "Louisville and Pitt meet for the title on Sunday, Dec. 20, at 3:30 p.m. ET on ABC, ACC Sports reported. Pitt beat Wisconsin 3-1 in the other semifinal and is in its first national championship match."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "0 sets · 27-7"
+   },
+   "mid": "Final",
+   "right": {
+    "name": "Louisville",
+    "note": "3 sets · 33-4"
+   },
+   "facts": [
+    [
+     "Where",
+     "Alamodome, San Antonio · Thu., Dec. 17"
+    ],
+    [
+     "Sets",
+     "25-21, 26-24, 29-27 Louisville"
+    ],
+    [
+     "Hitting",
+     "Louisville .298 · Penn State .201"
+    ],
+    [
+     "Top hitter",
+     "Kennedy Martin, 20 kills"
+    ]
+   ],
+   "barsTitle": "Kills leaders in the semifinal",
+   "bars": [
+    {
+     "k": "Kennedy Martin (PSU)",
+     "v": 20
+    },
+    {
+     "k": "Chloe Chicoine (UL)",
+     "v": 16
+    },
+    {
+     "k": "Chloe Meester (UL)",
+     "v": 13
+    },
+    {
+     "k": "Whitney Lauenstein (PSU)",
+     "v": 9
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Men's hockey: Former Nittany Lion Matt DiMarsico, who scored 100 points at Penn State from 2023-25, was recalled Wednesday by the Colorado Avalanche from the AHL's Colorado Eagles, The Daily Collegian reported.",
+    "url": "https://www.psucollegian.com/sports/men_hockey/former-penn-state-mens-hockey-forward-matt-dimarsico-called-up-to-the-colorado-avalanche/article_08bd5057-8dc6-4c01-9d9f-d7d8fbe0e1e6.html"
+   },
+   {
+    "text": "Men's basketball: Penn State (8-4) hosts Lafayette in the Return to Rec game at Rec Hall on Saturday, Dec. 19, at 2:30 p.m. ET on Peacock, its last home game of 2026.",
+    "url": "https://gopsusports.com/news/2026/12/16/penn-state-returns-to-bjc-with-85-67-win-over-ut-martin"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: No. 9 Women's Volleyball Falls to No. 3 Louisville in NCAA National Semifinal",
+    "url": "https://gopsusports.com/news/2026/12/17/no-9-womens-volleyball-falls-to-no-3-louisville-in-ncaa-national-semifinal"
+   },
+   {
+    "name": "Nittany Sports Now: Penn State Volleyball Falls To Louisville In National Semifinal, 3-0",
+    "url": "https://nittanysportsnow.com/2026/12/penn-state-volleyball-falls-to-louisville-in-national-semifinal-3-0/"
+   },
+   {
+    "name": "ACC Sports: Louisville sweeps Penn State to reach NCAA volleyball national championship match",
+    "url": "https://accsports.com/news/live-updates-louisville-and-pitt-in-ncaa-volleyball-final-four-semifinals/"
+   },
+   {
+    "name": "WGAL: Louisville volleyball sweeps Penn State in Final Four",
+    "url": "https://www.wgal.com/article/louisville-sweeps-penn-state-san-antonio-play-national-title/74738360"
+   },
+   {
+    "name": "Yahoo Sports: Three Takeaways From Louisville's Sweep of Penn State in the NCAA Semifinals",
+    "url": "https://sports.yahoo.com/college-sports/articles/three-takeaways-louisvilles-sweep-penn-044500489.html"
+   },
+   {
+    "name": "The Daily Collegian: 2 Penn State women's volleyball players named AVCA First Team All-Americans",
+    "url": "https://www.psucollegian.com/sports/women_volleyball/2-penn-state-womens-volleyball-players-named-avca-first-team-all-americans/article_edd50d3b-dc36-4208-b8a9-841df839d2f8.html"
+   },
+   {
+    "name": "ACC Sports: Pitt beats Wisconsin to reach first NCAA volleyball national championship match",
+    "url": "https://accsports.com/news/live-updates-pitt-vs-wisconsin-in-ncaa-volleyball-final-four-semifinal/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-mbb-blums-ut-martin-85-67",
+  "date": "2026-12-17",
+  "section": "Men's Basketball",
+  "headline": "Roberts Blums hits five threes as Penn State answers two Big Ten blowouts by beating UT Martin",
+  "dek": "Penn State (8-4) beat UT Martin 85-67 Wednesday at the Bryce Jordan Center, shooting 44.8% from three with 21 assists on 29 baskets after losses to Nebraska and Illinois.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Bryce Jordan Center basketball",
+    "Bryce Jordan Center",
+    "Penn State Nittany Lions men's basketball"
+   ],
+   "alt": "The Bryce Jordan Center, Penn State's basketball arena in University Park",
+   "caption": "The Bryce Jordan Center in University Park, where Penn State beat UT Martin on Wednesday (file photo)."
+  },
+  "body": [
+   "Penn State men's basketball beat UT Martin 85-67 on Wednesday night, Dec. 16, at the Bryce Jordan Center, snapping a two-game losing streak and moving to 8-4 overall, according to Penn State Athletics. The Nittany Lions, 0-2 in the Big Ten, led 41-28 at halftime and never gave up the lead they took in the first period, Onward State reported.",
+   "The result mattered less for the opponent than for what came before it. Penn State arrived off a 98-69 home loss to Nebraska and a 115-63 loss at Illinois, its first two conference games, Penn State Athletics noted in its game preview. The Daily Collegian described Nebraska as No. 24 and Illinois as No. 2 at the time.",
+   "## Blums and Byers from deep",
+   "Roberts Blums led all Penn State scorers with a season-high 21 points on 8-of-11 shooting, including 5-of-7 from three-point range, according to the official recap. The Daily Collegian noted that Blums missed seven games early this season with a broken finger.",
+   "\"It's just about keeping our heads up and leaving the past where it is,\" Blums said, as quoted by the Collegian.",
+   "Brant Byers added 17 points off the bench, a season high according to Onward State, with four three-pointers on 10 attempts, per Sports Illustrated's Penn State site. Coach Mike Rhoades cared more about the attempts than the makes. \"He made four threes today, (but) I was more excited that he shot 10,\" Rhoades said, according to the Collegian.",
+   "Roko Prkačin and Josh Reed scored 12 points each, and point guard Dasonte Bowen had eight points and a team-high seven assists, Penn State Athletics reported. SI noted Bowen committed only one turnover.",
+   "UT Martin (8-6) got 23 points and five three-pointers from Sasha Savkov and 16 from Davi Remagen, while Arminas Vilkas grabbed 13 rebounds, the Associated Press reported via Yahoo Sports. The teams were meeting for the first time.",
+   "## The numbers that changed",
+   "Penn State shot 52.7% from the field (29-of-55) and 44.8% from three (13-of-29), and assisted on 21 of its 29 baskets, according to the official recap. It forced 13 turnovers and turned them into a 23-3 edge in points off turnovers, and its bench outscored UT Martin's 30-9.",
+   "The comparison with the previous week is stark. SI reported that Penn State shot 27% from three across the Nebraska and Illinois games combined, and Onward State counted 36 Penn State turnovers in those two games against 11 on Wednesday. The Skyhawks came in averaging 84 points per game, per Onward State, and were held to 67, with 28 points in the paint.",
+   "\"I liked how our guys responded,\" Rhoades said, according to the Collegian. Of the ball movement, he told SI: \"We got to do that to everybody.\"",
+   "## Analysis: a reset, with an injury question",
+   "A home win over an Ohio Valley Conference team does not erase a 52-point loss in Champaign, and nobody inside the program is claiming it does. What it offers is evidence that the offense works when the ball moves: 21 assists and a willingness to shoot from deep, which is the habit Rhoades singled out in Byers.",
+   "The concern is health. SI reported that Ivan Jurić, who entered the game averaging 16.0 points and 12.0 rebounds per Penn State Athletics, played 17 minutes, scored two points and left with a back injury, and that his availability for Saturday is unclear. The Collegian reported that Reed went down on a layup in the first half before staying in the game. Penn State's frontcourt depth will be tested quickly if Jurić misses time.",
+   "Next is Lafayette on Saturday, Dec. 19, at 2:30 p.m. ET in the Return to Rec game at Rec Hall, streaming on Peacock, according to Penn State Athletics. Onward State noted it is Penn State's final home game of 2026. Big Ten play resumes after that, and the two blowouts are the measure the Nittany Lions will be judged against."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "85 · 8-4, 0-2 Big Ten"
+   },
+   "mid": "Final",
+   "right": {
+    "name": "UT Martin",
+    "note": "67 · 8-6"
+   },
+   "facts": [
+    [
+     "Where",
+     "Bryce Jordan Center, Wed., Dec. 16"
+    ],
+    [
+     "Halftime",
+     "Penn State 41-28"
+    ],
+    [
+     "Top scorer",
+     "Roberts Blums, 21 pts (5-7 3PT)"
+    ],
+    [
+     "Next",
+     "Lafayette · Sat., Dec. 19 · 2:30 p.m. ET · Rec Hall"
+    ]
+   ],
+   "barsTitle": "Penn State's last three games: points scored",
+   "bars": [
+    {
+     "k": "vs. Nebraska (L)",
+     "v": 69
+    },
+    {
+     "k": "at Illinois (L)",
+     "v": 63
+    },
+    {
+     "k": "vs. UT Martin (W)",
+     "v": 85
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Volleyball: Penn State (27-6) faces No. 1 seed Louisville (32-4) tonight, Thursday, at 6:30 p.m. ET at the Alamodome in San Antonio on ESPN in the NCAA national semifinals, a rematch of the 2024 title match.",
+    "url": "https://volleyballmag.com/ncaa-volleyball-final-four-preview/"
+   },
+   {
+    "text": "Wrestling: No. 1 Penn State beat West Virginia 40-3 on Sunday at the Bryce Jordan Center to extend its winning streak to 90 duals; Tyler Kasak beat No. 2 Ty Watters 5-2 at 157 pounds.",
+    "url": "https://sports.yahoo.com/wrestling/articles/penn-state-wrestling-routs-west-165009424.html"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Penn State returns to BJC with 85-67 win over UT Martin",
+    "url": "https://gopsusports.com/news/2026/12/16/penn-state-returns-to-bjc-with-85-67-win-over-ut-martin"
+   },
+   {
+    "name": "Onward State: Penn State hoops takes down UT Martin 85-67",
+    "url": "https://onwardstate.com/2026/12/16/penn-state-hoops-takes-down-ut-martin-85-67/"
+   },
+   {
+    "name": "The Daily Collegian: Penn State men's basketball gets back on track with home victory over UT Martin",
+    "url": "https://www.psucollegian.com/sports/men_basketball/penn-state-men-s-basketball-gets-back-on-track-with-home-victory-over-ut-martin/article_ea0fc24c-d84f-4f13-95aa-a0e82cf51bb2.html"
+   },
+   {
+    "name": "Sports Illustrated (Penn State): Penn State basketball rebounds from blowout losses to find its game vs. UT Martin",
+    "url": "https://www.si.com/college/pennstate/basketball/penn-state-basketball-rebounds-from-blowout-losses-to-find-its-game-vs-ut-martin"
+   },
+   {
+    "name": "Yahoo Sports (AP): Blums has season highs with 5 3-pointers, 21 points to lead Penn State over UT Martin 85-67",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/blums-season-highs-5-3-020403280.html"
+   },
+   {
+    "name": "Penn State Athletics: Game day: Penn State MBB vs. UT Martin",
+    "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-volleyball-final-four-louisville-preview",
+  "date": "2026-12-16",
+  "section": "Volleyball",
+  "headline": "Penn State volleyball meets Louisville in a Final Four rematch of the 2024 title match",
+  "dek": "The Nittany Lions (27-6) face No. 1 seed Louisville (32-4) Thursday at 6:30 p.m. ET in San Antonio, chasing a second title in three seasons behind Kennedy Martin's 4.96 kills per set.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Alamodome San Antonio",
+    "Alamodome",
+    "Penn State Nittany Lions women's volleyball"
+   ],
+   "alt": "The Alamodome in San Antonio, Texas",
+   "caption": "The Alamodome in San Antonio, host of the 2026 NCAA women's volleyball Final Four (file photo)."
+  },
+  "body": [
+   "Penn State's women's volleyball team plays for a spot in the national championship match on Thursday, Dec. 17, when the Nittany Lions (27-6) meet Louisville (32-4) in the first NCAA national semifinal at 6:30 p.m. ET at the Alamodome in San Antonio, on ESPN, according to Volleyball Magazine. It is a rematch of the 2024 national final, which Penn State won 3-1 in Louisville for its eighth NCAA title.",
+   "Both teams arrive off five-set regional finals. Penn State, the No. 2 seed in its regional, ended No. 1 Nebraska's unbeaten season in Lincoln on Sunday. Louisville, a No. 1 seed, beat No. 2 SMU 3-2 at Freedom Hall by set scores of 25-27, 25-11, 18-25, 25-19 and 15-10, Volleyball Magazine reported.",
+   "\"What a match, we're stoked to win it and be going to the Final Four (National Semifinal) in San Antonio,\" Louisville coach Dan Meske said, as quoted by the magazine.",
+   "## What Penn State brings",
+   "The Nittany Lions run through Kennedy Martin. The Big Ten Player of the Year and AVCA Player of the Year finalist averages 4.96 kills per set and hits .365 for the season, and she has hit .422 across four NCAA Tournament matches, according to Volleyball Magazine. She had 22 kills, four aces and the match-winning kill in Lincoln, Sports Illustrated's Penn State site reported.",
+   "Whitney Lauenstein has given Martin a second option, with 18 kills against Oregon and 19 against Nebraska, per Volleyball Magazine. Setter Alexis Stucky had 49 assists and 10 digs in the regional final, and Gabrielle Nichols had seven blocks.",
+   "The run is also a recovery. Penn State lost three of four matches during a fall slide, including a sweep by Nebraska, then won 10 straight to close the regular season, SI reported. After the Nebraska win, coach Katie Schumacher-Cawley credited the opponent first, \"You don't go 34-0 for no reason,\" before adding that her team \"made a few less errors in that fifth set and found a way.\"",
+   "## What Louisville brings",
+   "Louisville is the more balanced statistical team. Senior outside hitter Chloe Chicoine averages 3.65 kills per set with 452 kills, sophomore opposite Kalyssa Blackshear has 405 kills on .332 hitting, and setter Nayelis Cabello averages 10.29 assists per set, according to Volleyball Magazine. Brooke Bultema leads the team with 141 blocks, and the Cardinals have held opponents to .160 hitting.",
+   "The block is the headline number. The Big Ten Conference noted that Louisville ranks third in the nation at 2.97 blocks per set. In the SMU match, Chicoine had 17 kills and 13 digs, Blackshear added 14 kills and six blocks, and Cabello had 51 assists.",
+   "## Analysis: experience against a first title",
+   "The two programs did not meet this season, so the 2024 final is the most recent evidence. Beyond that, the history is lopsided. This is Penn State's 15th national semifinal and Louisville's fourth, Volleyball Magazine noted; Penn State has eight national titles and Louisville none, after finishing runner-up in 2022. Penn State Athletics reported the Nittany Lions were 11-3 in their previous 14 semifinals.",
+   "The matchup on the floor looks closer than that record. Martin's attacking numbers are the best on either roster, but Louisville's defense is built to slow exactly that kind of hitter, and Penn State hit only .241 in Lincoln while being outscored in total points, as the Ledger reported Monday. If Stucky can keep Lauenstein and the middles involved, the Cardinals cannot commit their block to Martin alone. That, more than history, is the question Thursday answers.",
+   "Schumacher-Cawley will be coaching in her second Final Four, SI reported, and her team is back for the second time in three years. The winner plays Pitt or Wisconsin, who meet in the second semifinal at 9 p.m. ET on ESPN, in the national championship on Sunday, Dec. 20, at 3:30 p.m. ET on ABC."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "27-6 · No. 2 seed · 8 NCAA titles"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "Louisville",
+    "note": "32-4 · No. 1 seed · seeking first title"
+   },
+   "facts": [
+    [
+     "When",
+     "Thu., Dec. 17 · 6:30 p.m. ET · ESPN"
+    ],
+    [
+     "Where",
+     "Alamodome, San Antonio"
+    ],
+    [
+     "Last meeting",
+     "2024 NCAA final: Penn State won 3-1"
+    ],
+    [
+     "Final",
+     "Sun., Dec. 20 · 3:30 p.m. ET · ABC"
+    ]
+   ],
+   "barsTitle": "National semifinal appearances",
+   "bars": [
+    {
+     "k": "Penn State",
+     "v": 15
+    },
+    {
+     "k": "Louisville",
+     "v": 4
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Men's basketball: Penn State (7-4, 0-2 Big Ten) hosts UT Martin (8-4) tonight, Wednesday, at 6:30 p.m. ET at the Bryce Jordan Center on BIG+, after losses to Nebraska (98-69) and at Illinois (115-63). It is the programs' first meeting; Ivan Jurić averages 16.0 points and 12.0 rebounds.",
+    "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
+   },
+   {
+    "text": "Football: Nittany Lions Wire reported that four Penn State players are preparing to enter the transfer portal, which opens Jan. 4 and closes Jan. 13. The program has not confirmed the moves.",
+    "url": "https://sports.yahoo.com/college-football/articles/penn-state-sees-multiple-players-000502635.html"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Volleyball Magazine: NCAA volleyball Final Four preview: times, TV, key players",
+    "url": "https://volleyballmag.com/ncaa-volleyball-final-four-preview/"
+   },
+   {
+    "name": "Volleyball Magazine: NCAA volleyball Final Four set: regional final results",
+    "url": "https://volleyballmag.com/ncaa-volleyball-final-four-set/"
+   },
+   {
+    "name": "Big Ten Conference: Final Four: two Big Ten squads topple No. 1 seeds",
+    "url": "https://bigten.org/news/2026/12/14/volleyball-final-four-two-big-ten-squads-topple-no-1-seeds-to-advance-to-thursdays-semifinals.aspx"
+   },
+   {
+    "name": "Sports Illustrated (Penn State): 'What just happened?' How Penn State shocked Nebraska",
+    "url": "https://www.si.com/college/pennstate/olympic-sports/what-just-happened-how-penn-state-shocked-nebraska-in-ncaa-womens-volleyball"
+   },
+   {
+    "name": "Penn State Athletics: No. 9 women's volleyball ends No. 1 Nebraska's perfect season",
+    "url": "https://gopsusports.com/news/2026/12/13/no-9-womens-volleyball-ends-no-1-nebraskas-perfect-season-in-ncaa-regional-final"
+   },
+   {
+    "name": "ESPN: #2 Penn State vs. #1 Louisville (Semifinal) 12/17/26",
+    "url": "https://www.espn.com/watch/player/_/id/a4164868-039c-4a99-b483-cc6a7ec13d9a"
+   },
+   {
+    "name": "Penn State Athletics: Game day: Penn State MBB vs. UT Martin",
+    "url": "https://gopsusports.com/news/2026/12/15/game-day-penn-state-mbb-vs-ut-martin"
+   },
+   {
+    "name": "Yahoo Sports / Nittany Lions Wire: Penn State sees multiple players prepare to enter transfer portal",
+    "url": "https://sports.yahoo.com/college-football/articles/penn-state-sees-multiple-players-000502635.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-tony-rojas-declares-nfl-draft",
+  "date": "2026-12-15",
+  "section": "Football",
+  "headline": "Tony Rojas declares for the NFL Draft, leaving Penn State's bowl lineup in question",
+  "dek": "Penn State's AP third-team All-American linebacker, who led the team with 6.5 sacks, announced Monday he will enter the 2027 draft, 16 days before the Music City Bowl against Kentucky.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "image": {
+   "queries": [
+    "Nissan Stadium Nashville",
+    "Beaver Stadium",
+    "Penn State Nittany Lions football"
+   ],
+   "alt": "Nissan Stadium in Nashville, Tennessee",
+   "caption": "Nissan Stadium in Nashville, site of the Dec. 30 Music City Bowl between Penn State and Kentucky (file photo)."
+  },
+  "body": [
+   "Penn State linebacker Tony Rojas is leaving for the NFL. The senior announced on social media on Monday, Dec. 14, that he will enter the 2027 NFL Draft, giving up the one season of eligibility he had left, according to StateCollege.com and The Daily Collegian. The decision lands 16 days before the Nittany Lions face Kentucky in the Music City Bowl on Dec. 30 at Nissan Stadium in Nashville.",
+   "Rojas kept his message short. \"Thank you Nittany Nation it's been an honor,\" he wrote on X, as quoted by On3. StateCollege.com reported that the post thanked both of his head coaches, James Franklin and Matt Campbell, and said he will \"be proud to represent Penn State for the rest of my life.\"",
+   "He is the second Penn State player to declare for the draft this month. Tight end Andrew Rappleyea announced his own decision earlier, StateCollege.com reported.",
+   "## The season that made the decision",
+   "Rojas leaves after the most complete season of his career. In 2026 he led the Nittany Lions with 6.5 sacks, posted more than 90 tackles, made 16.5 tackles for loss and intercepted two passes, according to The Daily Collegian and On3. On3 noted that the 16.5 tackles for loss tied for the Big Ten lead.",
+   "The honors followed. The Associated Press named him a third-team All-American, and StateCollege.com reported he was a first-team All-Big Ten pick by the league's coaches and a second-team pick by the media. The Centre Daily Times described him as the program's only first-team All-Big Ten selection.",
+   "The numbers matter more because of what came before. Rojas was a four-star recruit in the 2023 class who played a rotational role as a freshman, then became a starter as a sophomore. His 2025 season ended after four games because of an injury suffered in practice, StateCollege.com reported. He came back this fall and played all 12 games, according to Kentucky Sports Radio, On3's Kentucky site.",
+   "Penn State fans will also remember one specific play: his interception return for a touchdown against SMU in the first round of the 2024 College Football Playoff, which On3 lists among his six career interceptions.",
+   "## The bowl question",
+   "What Rojas did not say on Monday is whether he will play in Nashville. The Daily Collegian and StateCollege.com both reported that his bowl plans were unclear. On3's Greg Pickel reported that Rojas is expected to opt out of the Music City Bowl. None of the reports cited a statement from the program on his availability, and the Ledger will treat his status as unconfirmed until the program or the player says otherwise.",
+   "If he does sit, he will not be the only absence. Kentucky Sports Radio reported that cornerback Audavion Collins, who opted out of the regular-season finale, is not expected to play in the bowl either, and that Rappleyea also plans to leave before the game.",
+   "## Analysis: what Penn State loses",
+   "The draft outlook explains the timing. The Daily Collegian reported that Rojas is No. 5 among linebackers on Mel Kiper Jr.'s most recent big board, and StateCollege.com said most projections have him as a Day 2 pick. For a player whose previous season ended after four games, a healthy, productive senior year is the best possible pitch to NFL teams.",
+   "For Penn State, the loss is about more than tackles. Rojas was the defense's most productive player behind the line of scrimmage, with a share of the conference lead in tackles for loss. The Nittany Lions will have to find that production in the bowl practices if he opts out, and on a 2027 roster that Campbell is still building in his second year. On3 put it simply: Rojas \"will be difficult for Penn State to replace in 2027.\"",
+   "For now, the next question is a short one. The Music City Bowl kicks off on Dec. 30, and Penn State's depth chart for Nashville will say more than any projection about how the program plans to fill the gap."
+  ],
+  "graphic": {
+   "left": {
+    "name": "6.5",
+    "note": "Sacks, team best"
+   },
+   "mid": "2026",
+   "right": {
+    "name": "16.5",
+    "note": "Tackles for loss"
+   },
+   "facts": [
+    [
+     "Announcement",
+     "Mon., Dec. 14, on X"
+    ],
+    [
+     "Draft class",
+     "2027 NFL Draft"
+    ],
+    [
+     "Honor",
+     "AP third-team All-American"
+    ],
+    [
+     "Kiper LB rank",
+     "No. 5"
+    ],
+    [
+     "Bowl status",
+     "Unconfirmed"
+    ],
+    [
+     "Next game",
+     "Music City Bowl vs. Kentucky, Dec. 30"
+    ]
+   ],
+   "barsTitle": "Rojas in 2026",
+   "bars": [
+    {
+     "k": "Tackles for loss",
+     "v": 16.5
+    },
+    {
+     "k": "Sacks",
+     "v": 6.5
+    },
+    {
+     "k": "Interceptions",
+     "v": 2
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "text": "Wrestling: No. 1 Penn State beat West Virginia 40-3 on Sunday at the Bryce Jordan Center before 10,122 fans, winning nine of 10 bouts for its 90th straight dual win. Tyler Kasak beat No. 2 Ty Watters 5-2 at 157 pounds. Next: the Collegiate Wrestling Duals in Vestal, N.Y., on Dec. 20.",
+    "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
+   },
+   {
+    "text": "Volleyball: after ending Nebraska's unbeaten season, Penn State faces No. 1 seed Louisville in the first NCAA national semifinal in San Antonio, scheduled for 6:30 p.m. ET on ESPN.",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/updated-2026-ncaa-women-volleyball-230356158.html"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com: Penn State LB Tony Rojas announces plans for 2027",
+    "url": "https://statecollege.com/articles/penn-state-football/penn-state-lb-tony-rojas-announces-plans-for-2027"
+   },
+   {
+    "name": "The Daily Collegian: Penn State LB Tony Rojas declares for NFL draft",
+    "url": "https://www.psucollegian.com/football/penn-state-lb-tony-rojas-declares-for-nfl-draft/article_5e01ee7c-c874-4287-a746-f6b9fddfdf9b.html"
+   },
+   {
+    "name": "On3: Penn State linebacker Tony Rojas declares for the 2027 NFL Draft",
+    "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/penn-state-linebacker-tony-rojas-declares-for-the-2027-nfl-draft/"
+   },
+   {
+    "name": "Kentucky Sports Radio (On3): Penn State could be without Tony Rojas at Music City Bowl",
+    "url": "https://on3.com/teams/kentucky-wildcats/news/penn-state-tony-rojas-nfl-draft-music-city-bowl"
+   },
+   {
+    "name": "Centre Daily Times via Yahoo Sports: Penn State LB Tony Rojas declares for the draft",
+    "url": "https://sports.yahoo.com/college-football/articles/penn-state-lb-tony-rojas-184058467.html"
+   },
+   {
+    "name": "Penn State Athletics: Kasak shines as Penn State dominates West Virginia",
+    "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
+   },
+   {
+    "name": "Yahoo Sports: 2026 NCAA women's volleyball bracket, Final Four TV schedule",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/updated-2026-ncaa-women-volleyball-230356158.html"
+   }
+  ],
+  "corrections": [
+   "Dec. 16: An earlier version of the volleyball brief said Thursday's national semifinal would air on ABC. It airs on ESPN; ABC carries Sunday's national championship."
+  ]
+ },
+ {
+  "id": "2026-12-14-volleyball-ends-nebraska-perfect-season",
+  "date": "2026-12-14",
+  "section": "Volleyball",
+  "headline": "Penn State volleyball ends Nebraska's perfect season in five sets and heads to the Final Four",
+  "dek": "Down 11-9 in the fifth set in Lincoln, the No. 9 Nittany Lions closed on a 6-1 run to beat No. 1 Nebraska 3-2 and hand the Huskers their only loss in 35 matches.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Bob Devaney Sports Center",
+    "Penn State Nittany Lions women's volleyball",
+    "Rec Hall Penn State"
+   ],
+   "alt": "The Bob Devaney Sports Center in Lincoln, Nebraska",
+   "caption": "The Bob Devaney Sports Center in Lincoln, where Penn State beat Nebraska in the NCAA Regional Final (file photo)."
+  },
+  "body": [
+   "Penn State's women's volleyball team is going to the Final Four. The No. 9 Nittany Lions beat No. 1 Nebraska 3-2 on Sunday, Dec. 13, in the NCAA Regional Final at the Bob Devaney Sports Center in Lincoln, Neb., winning by set scores of 25-22, 13-25, 26-24, 16-25 and 15-12, according to Penn State Athletics.",
+   "The result ended Nebraska's season at 34-1. The Huskers had won 34 straight matches, Volleyball Magazine reported, and they lost in front of a sellout crowd of more than 10,000. Penn State improved to 27-6.",
+   "## How the fifth set turned",
+   "The match swung back and forth by set. Penn State took a tight opener, Nebraska answered by winning the second 25-13, Penn State edged the third 26-24, and the Huskers forced a deciding set by winning the fourth 25-16.",
+   "Nebraska led 11-9 in the fifth. Penn State then scored five straight points to go up 14-11, according to Volleyball Magazine, and closed the match on a 6-1 run, as ESPN and Yahoo Sports described it.",
+   "The numbers did not favor the visitors. Nebraska outscored Penn State 108-95 in total points and hit .268 to Penn State's .241, ESPN reported. Yahoo Sports noted the Huskers also had more total kills. Penn State won the points that mattered.",
+   "## Martin, Lauenstein and the block",
+   "Kennedy Martin, the Big Ten Player of the Year, was named Regional MVP after leading all players with 22 kills, along with seven digs, four blocks and four aces, per Penn State Athletics. Whitney Lauenstein, a former Nebraska player, added 19 kills, four digs, three blocks and three aces and was named to the all-regional team. Her reaction, as quoted by ESPN, was one word, said twice: \"Surreal.\"",
+   "Setter Alexis Stucky, also all-regional, ran the offense with 49 assists and 10 digs. Gabrielle Nichols had a match-high seven blocks, Emmi Sellman had six kills, Kendall Northern had five kills without an error on seven attacks, and Haley Burgdorf added eight digs, according to the program.",
+   "For Nebraska, Andi Jackson led with 15 kills on .440 hitting, Harper Murray had 14, Teraya Sigler 13 and Virginia Adriano 11.",
+   "## Analysis: why it matters",
+   "This was not the likeliest outcome. Nebraska went undefeated in the regular season for the second straight year under coach Dani Busboom Kelly, dropped no more than one set to any other opponent, and swept 27 of its 34 wins, according to Yahoo Sports. The Huskers had also swept Penn State on Oct. 1. And as the Ledger noted in Sunday's preview, Penn State had won only once in Lincoln since 2005.",
+   "It is also the second straight year Nebraska has lost a regional final at home, ESPN noted, after Texas A&M beat the Huskers last season on the way to the national title.",
+   "For Penn State, the win completes a quick turnaround. The program lost in the second round last year, Yahoo Sports noted, one season after Katie Schumacher-Cawley led it to the 2024 national championship, its eighth title. That 2024 run also went through Nebraska, with a reverse-sweep win in the national semifinals.",
+   "## Next: Louisville in San Antonio",
+   "Penn State will play Louisville in the first national semifinal on Thursday, Dec. 17, at 6:30 p.m. ET at the Alamodome in San Antonio, on ESPN, according to Volleyball Magazine. Pitt and Wisconsin meet in the second semifinal at 9 p.m. ET, and the national championship is set for Sunday, Dec. 20, at 3:30 p.m. ET on ABC.",
+   "It will be Penn State's 15th national semifinal. The Nittany Lions were 11-3 in their previous 14, according to Penn State Athletics."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "3 sets · now 27-6"
+   },
+   "mid": "def.",
+   "right": {
+    "name": "Nebraska",
+    "note": "2 sets · ends 34-1"
+   },
+   "facts": [
+    [
+     "Set scores",
+     "25-22, 13-25, 26-24, 16-25, 15-12"
+    ],
+    [
+     "Hitting",
+     "PSU .241 · NEB .268"
+    ],
+    [
+     "Regional MVP",
+     "Kennedy Martin, 22 kills"
+    ],
+    [
+     "Next",
+     "vs. Louisville · Thu., Dec. 17 · 6:30 p.m. ET · ESPN"
+    ]
+   ],
+   "barsTitle": "Kills leaders",
+   "bars": [
+    {
+     "k": "Martin (PSU)",
+     "v": 22
+    },
+    {
+     "k": "Lauenstein (PSU)",
+     "v": 19
+    },
+    {
+     "k": "Jackson (NEB)",
+     "v": 15
+    },
+    {
+     "k": "Murray (NEB)",
+     "v": 14
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Wrestling wins 90th straight dual",
+    "text": "No. 1 Penn State beat No. 25 West Virginia 40-3 at the Bryce Jordan Center on Sunday, its 90th consecutive dual win. Tyler Kasak beat No. 2 Ty Watters 5-2 at 157. The Lions (4-0) next wrestle Dec. 20 at the Collegiate Wrestling Duals in Vestal, N.Y.",
+    "source": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
+   },
+   {
+    "title": "Football's bowl countdown",
+    "text": "Penn State and Kentucky meet in the Music City Bowl on Dec. 30 at 3 p.m. ET in Nashville, on ESPN.",
+    "source": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: No. 9 women's volleyball ends No. 1 Nebraska's perfect season in NCAA Regional Final",
+    "url": "https://gopsusports.com/news/2026/12/13/no-9-womens-volleyball-ends-no-1-nebraskas-perfect-season-in-ncaa-regional-final"
+   },
+   {
+    "name": "ESPN: Penn State eliminates top seed Nebraska in women's volleyball regional finals",
+    "url": "https://www.espn.com/college-sports/story/_/id/50775879/penn-state-eliminates-top-seed-nebraska-women-volleyball-regional-finals"
+   },
+   {
+    "name": "Yahoo Sports: Penn State upsets undefeated Nebraska to win NCAA volleyball regional final",
+    "url": "https://sports.yahoo.com/college-sports/article/penn-state-upsets-undefeated-nebraska-to-win-ncaa-volleyball-regional-final-004939100.html"
+   },
+   {
+    "name": "Volleyball Magazine: NCAA volleyball Final Four set",
+    "url": "https://volleyballmag.com/ncaa-volleyball-final-four-set/"
+   },
+   {
+    "name": "Penn State Athletics: Kasak shines as Penn State dominates West Virginia in first BJC dual of 2026-27",
+    "url": "https://gopsusports.com/news/2026/12/13/kasak-shines-as-penn-state-dominates-west-virginia-in-first-bjc-dual-of-2026-27"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-volleyball-one-win-from-final-four",
+  "date": "2026-12-13",
+  "section": "Volleyball",
+  "headline": "Penn State volleyball is one win from the Final Four, and unbeaten Nebraska stands in the way",
+  "dek": "The 26-6 Nittany Lions face 34-0 Nebraska in Sunday's NCAA Regional Final in Lincoln, a building where Penn State has won once in 15 tries since 2005.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 5,
+  "body": [
+   "Penn State's women's volleyball team will play for a trip to the Final Four on Sunday, Dec. 13, when it meets top-ranked Nebraska in the NCAA Regional Final at 3:30 p.m. ET at the Bob Devaney Sports Center in Lincoln, Neb. Penn State Athletics lists ABC as the broadcaster; Yahoo Sports notes the match can also be streamed on ESPN+.",
+   "The winner advances to the NCAA Final Four at the Alamodome in San Antonio, which begins Dec. 17, according to Yahoo Sports. It is Penn State's 22nd appearance in a regional final, per the program.",
+   "## How they got here",
+   "The No. 9 Nittany Lions (26-6) reached the regional final with a 3-1 win over No. 13 Oregon on Friday, taking the first two sets 25-12 and 25-12, dropping the third 25-22 and closing 25-21 in the fourth, according to Penn State Athletics. Penn State hit .378 as a team and held Oregon to .207.",
+   "Whitney Lauenstein led the attack with 18 kills on .441 hitting. Kennedy Martin added 17 kills on .467 hitting with 12 digs for a double-double, and Gabrielle Nichols posted a team-high four blocks while hitting .778.",
+   "The run began at Rec Hall, where Penn State opened the tournament with a 3-1 win over Fairfield on Dec. 4, with Martin recording 20 kills, and followed with a second-round sweep of Yale the next night, according to Penn State Athletics and The Daily Collegian.",
+   "## The size of the task",
+   "Nebraska is 34-0. The Huskers lead the nation in hitting percentage (.353) and in opponent hitting percentage (.127), and their roster includes Big Ten Setter of the Year Bergen Reilly and Big Ten Libero of the Year Olivia Mauch among six first-team all-conference picks, Yahoo Sports reported.",
+   "History also leans red. Nebraska leads the all-time series 31-13, has won the last three meetings, including a 3-0 sweep in State College in October, and Penn State is 1-14 in Lincoln since 2005, according to the same preview.",
+   "## The reason to believe",
+   "The last time Penn State beat Nebraska, it did so from the edge of elimination. In the 2024 NCAA semifinals, the Huskers led two sets to none and 22-16 in the fourth before Penn State completed a five-set reverse sweep, then beat Louisville for the program's eighth national title, Yahoo Sports recalled.",
+   "Coach Katie Schumacher-Cawley's team has a Big Ten Player of the Year in Martin, who led the conference in kills, points and points per set, and an all-Big Ten first-team setter in Alexis Stucky. Against a defense that has held opponents to .127 hitting all season, Penn State's efficiency from Friday, and Martin's volume, will likely decide whether the season continues in San Antonio."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "26-6 · No. 9"
+   },
+   "mid": "at",
+   "right": {
+    "name": "Nebraska",
+    "note": "34-0 · No. 1"
+   },
+   "facts": [
+    [
+     "First serve",
+     "Sun., Dec. 13 · 3:30 p.m. ET"
+    ],
+    [
+     "Venue",
+     "Bob Devaney Sports Center, Lincoln"
+    ],
+    [
+     "TV",
+     "ABC"
+    ],
+    [
+     "Winner goes to",
+     "Final Four, San Antonio"
+    ]
+   ],
+   "barsTitle": "All-time series",
+   "bars": [
+    {
+     "k": "Nebraska",
+     "v": 31
+    },
+    {
+     "k": "Penn State",
+     "v": 13
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "No. 1 wrestling hosts West Virginia at noon",
+    "text": "Penn State (3-0 in duals) meets No. 25 West Virginia today at noon at the Bryce Jordan Center on Big Ten Network, the first meeting since 2013. The Lions beat No. 19 Lehigh 35-6 on Dec. 6.",
+    "source": "https://wvusports.com/news/2026/12/12/wrestling-no-25-west-virginia-faces-no-1-penn-state-in-ranked-dual"
+   },
+   {
+    "title": "Football's bowl countdown",
+    "text": "Penn State and Kentucky meet in the Music City Bowl on Dec. 30 at 3 p.m. ET in Nashville, on ESPN.",
+    "source": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: No. 9 women's volleyball advances to regional final with 3-1 win over No. 13 Oregon",
+    "url": "https://gopsusports.com/news/2026/12/11/no-9-womens-volleyball-advances-to-regional-final-with-3-1-win-over-no-13-oregon"
+   },
+   {
+    "name": "Yahoo Sports: How to watch Penn State vs. Nebraska NCAA women's volleyball",
+    "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-penn-state-vs-nebraska-200002658.html"
+   },
+   {
+    "name": "Penn State Athletics: No. 9 women's volleyball opens NCAA Tournament with 3-1 win over Fairfield",
+    "url": "https://gopsusports.com/news/2026/12/04/no-9-womens-volleyball-opens-ncaa-tournament-with-3-1-win-over-fairfield"
+   },
+   {
+    "name": "The Daily Collegian: Penn State women's volleyball sweeps Yale in NCAA Tournament",
+    "url": "https://www.psucollegian.com/sports/women_volleyball/penn-state-women-s-volleyball-sweeps-yale-in-ncaa-tournament/article_fcfdda4b-b13e-43a3-b24f-4ee7974d7e27.html"
+   },
+   {
+    "name": "Daily Emerald: Oregon volleyball falls to Penn State in regional semifinal",
+    "url": "https://dailyemerald.com/196223/volleyball/oregon-volleyball-falls-to-penn-state-in-regional-semifinal/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-music-city-bowl-campbell-first-exam",
+  "date": "2026-12-13",
+  "section": "Football",
+  "headline": "In Nashville, Matt Campbell's first Penn State season gets one last exam",
+  "dek": "The 7-5 Nittany Lions meet 8-4 Kentucky in the Music City Bowl on Dec. 30, the seventh chapter of a series that is dead even after five decades.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 5,
+  "body": [
+   "Penn State's first season under Matt Campbell will end where the program has never played before. The Nittany Lions will face Kentucky in the Liberty Mutual Music City Bowl on Wednesday, Dec. 30, at 3 p.m. ET at Nissan Stadium in Nashville, with the game on ESPN, according to the bowl announcement from Penn State Athletics.",
+   "It is Penn State's first appearance in the Music City Bowl and Campbell's first postseason game in State College. \"For our seniors, it's one more chance to wear Penn State across their chest,\" Campbell said in the university's announcement.",
+   "## How Penn State got here",
+   "The Nittany Lions finished the regular season 7-5, winning four of their last five games, according to Onward State, the student-run news site. A loss to Rutgers kept them out of the upper half of the Big Ten pecking order, the same report noted, but the late surge was enough to land a bowl matched against an SEC opponent.",
+   "Campbell arrived from Iowa State in December 2025 and rebuilt the staff around offensive coordinator Taylor Mouser and defensive coordinator D'Anton Lynn, both in their first season with the program. The roster turnover was significant: the team's season record lists 23 incoming players who followed from Iowa State.",
+   "\"Postseason play is a reward for the work our student-athletes have put in all year,\" said Patrick Kraft, Penn State's vice president for intercollegiate athletics.",
+   "## Who Kentucky is",
+   "Kentucky enters at 8-4 overall and 5-4 in the SEC, and spent much of the fall in the national rankings, including No. 6 in the College Football Playoff selection committee's first release, Onward State reported. The Wildcats beat then-No. 9 Texas A&M, then-No. 10 LSU and then-No. 19 Louisville, according to StateCollege.com, but lost three of their final four games against a tougher closing stretch.",
+   "The Wildcats are coached by Will Stein, Oregon's offensive coordinator from 2023 to 2025, per Onward State. That is a familiar name in Happy Valley: Oregon beat Penn State in the 2024 Big Ten Championship Game and again in the 2025 White Out, both while Stein was calling the Ducks' offense.",
+   "## A series that refuses to tilt",
+   "This will be the seventh meeting between the programs, and the all-time series is tied 3-3, including 1-1 in bowl games. The teams split four regular-season games between 1975 and 1978. Penn State won the 1998 Outback Bowl 26-14; Kentucky answered with a 27-24 win in the Citrus Bowl after the 2018 season, the most recent meeting, according to StateCollege.com and Penn State Athletics.",
+   "## What to watch",
+   "Bowl games in December are increasingly decided by who shows up. Neither team's opt-out or transfer portal list had been made public as of Sunday morning, and the Ledger will track both as the game approaches. For Campbell, a win would close his first season at 8-5 and give a program in transition a first piece of postseason hardware under its new staff. For Penn State's seniors, as their coach put it, it is simply one more chance.",
+   "## For fans heading south",
+   "The ticket request window for season ticket holders, Nittany Lion Club members, Alumni Association members and students closed Dec. 8. Official Penn State bowl travel packages are listed at alumni.psu.edu/Bowl, and the athletics ticket office can be reached at 1-800-NITTANY on weekdays from 9 a.m. to 4 p.m."
+  ],
+  "briefs": [
+   {
+    "title": "Men's basketball routed at No. 2 Illinois",
+    "text": "Illinois beat Penn State 115-63 at the State Farm Center, shooting 64% from the field and 18-of-38 from three. Sophomore forward Ivan Jurić led the Nittany Lions with 19 points and 8 rebounds. Penn State hosts UT Martin on Wednesday, Dec. 16, at 6:30 p.m. ET at the Bryce Jordan Center (B1G+).",
+    "source": "https://gopsusports.com/news/2026/12/12/penn-state-falls-to-no-2-illinois-on-the-road"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Penn State to meet Kentucky in Liberty Mutual Music City Bowl",
+    "url": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl"
+   },
+   {
+    "name": "Penn State News: Penn State to meet Kentucky in Music City Bowl",
+    "url": "https://www.psu.edu/news/intercollegiate-athletics/story/penn-state-meet-kentucky-liberty-mutual-music-city-bowl"
+   },
+   {
+    "name": "Onward State: Penn State Football To Play Kentucky In Music City Bowl",
+    "url": "https://onwardstate.com/2026/12/06/penn-state-football-to-play-kentucky-in-music-city-bowl/"
+   },
+   {
+    "name": "StateCollege.com: Penn State's 2026 bowl destination and opponent announced",
+    "url": "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/"
+   },
+   {
+    "name": "Wikipedia: 2026 Penn State Nittany Lions football team",
+    "url": "https://en.wikipedia.org/wiki/2026_Penn_State_Nittany_Lions_football_team"
+   },
+   {
+    "name": "Penn State Athletics: Penn State falls to No. 2 Illinois on the road",
+    "url": "https://gopsusports.com/news/2026/12/12/penn-state-falls-to-no-2-illinois-on-the-road"
+   }
+  ],
+  "graphic": {
+   "left": {
+    "name": "Penn State",
+    "note": "7-5 · Big Ten"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "Kentucky",
+    "note": "8-4 · SEC"
+   },
+   "facts": [
+    [
+     "Kickoff",
+     "Wed., Dec. 30 · 3 p.m. ET"
+    ],
+    [
+     "Venue",
+     "Nissan Stadium, Nashville"
+    ],
+    [
+     "TV",
+     "ESPN"
+    ],
+    [
+     "Penn State in this bowl",
+     "First appearance"
+    ]
+   ],
+   "barsTitle": "All-time series, tied 3-3",
+   "bars": [
+    {
+     "k": "Penn State",
+     "v": 3
+    },
+    {
+     "k": "Kentucky",
+     "v": 3
+    }
+   ]
   }
+ }
 ]
