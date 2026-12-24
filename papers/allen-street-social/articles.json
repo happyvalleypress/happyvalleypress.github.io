@@ -1,5 +1,181 @@
 [
  {
+  "id": "2026-12-24-weekend-after-christmas-music-brunch-cave",
+  "date": "2026-12-24",
+  "section": "Weekend Guide",
+  "headline": "The weekend after Christmas: free music in Boalsburg, a $10 Millheim show and Sunday brunch",
+  "dek": "Boal City Brewing has free live music Friday and Saturday, Elk Creek Cafe hosts two Frog Holler members Saturday at 7:30 p.m. for $10, and Penn's Cave runs hourly tours both weekend days.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "The students are gone and several downtown bars have gone dark, but the weekend after Christmas has a real lineup around State College. Boal City Brewing in Boalsburg has free live music on Christmas night, Friday, Dec. 25, and again on Saturday. Elk Creek Cafe + Aleworks in Millheim has a $10 show Saturday at 7:30 p.m. Penn's Cave in Centre Hall is open for tours Saturday and Sunday. Here is how to fill the three days, and which doors not to bother trying.",
+   "## Friday: a Christmas night out that helps someone",
+   "Boal City Brewing, 281 Old Boalsburg Road, is opening from 5 to 9 p.m. on Christmas Day. Its annual Christmas Jam & Benefit runs from 6 to 8 p.m. with JT & Scott. The brewery calls it \"an evening of free live music,\" and donations are encouraged, with proceeds going to State College's Out of the Cold.",
+   "Downtown, The Phyrst, 111 E. Beaver Ave., is listed on the bar calendar Nittany Nights with the Donny Burns Duo from 7 to 9 p.m. and Ted & the Hi-Fi's from 10:30 p.m. to 2 a.m. That listing does not mention a cover or say whether Christmas changes the hours, so call first. You will also need your own ride: CATA buses do not run on Christmas Day.",
+   "## Saturday: a cave, a winery and three stages",
+   "Start underground. Penn's Cave, 222 Penn's Cave Road, runs cavern tours hourly from 11 a.m. to 4 p.m. on Saturdays and Sundays in December. Tickets are $26.50 for adults, $25.50 for seniors 65 and older and $16.50 for ages 2 to 12. By our math, two adults and two children would pay $86. The wildlife park is closed for the winter. The number is 814-364-1664.",
+   "Seven Mountains Wine Cellars, 324 Decker Valley Road in Spring Mills, has Mike Yeaney playing indoors from 1 to 4 p.m. The winery says to \"feel free to bring your own lunch or snacks.\" No price is listed for the music.",
+   "For dinner with a band, there are two easy choices. At Boal City, the Fatema's Kitchen food truck parks from 12:30 to 7:30 p.m., and the Americana duo Ted and Veronica play from 8 to 10:30 p.m. with no cover. Eat before the music, because the truck is due to leave first.",
+   "In Millheim, Elk Creek Cafe, 100 W. Main St., brings in Darren and Mike from the band Frog Holler from 7:30 to 10 p.m. The cafe lists the show at $10; one event site shows Eventbrite tickets from $12.51, so check the total before you pay. Regular Saturday dinner hours are 4 to 8 p.m., but the cafe has posted separate holiday hours, so call 814-349-8850 about the kitchen.",
+   "Staying downtown? Zeno's Pub, 100 W. College Ave., has the State College Municipal Rock Band from 8 to 10 p.m. Its events page does not mention a cover.",
+   "## Sunday: brunch, then an early show",
+   "Webster's Bookstore Cafe, 133 E. Beaver Ave., is listed for brunch from 10 a.m. to 2 p.m., with music from noon to 2 p.m. Barrel 21, 2255 N. Atherton St., has brunch in the same 10-to-2 window. Out in Millheim, Elk Creek's regular Sunday brunch runs from 11 a.m. to 2 p.m.",
+   "Later on, Nittany Nights has One Acre West at Pine Grove Hall, 101 E. Pine Grove Road in Pine Grove Mills, at 5 p.m. We could not see the date on the venue's own site, and no price is listed, so call 814-954-5419 before driving over.",
+   "## Who is closed, and where to park",
+   "Nittany Nights shows 3 Dots Downtown, Cafe 210 West and The Blue & White Pub closed all weekend. Doggie's Pub is closed through Jan. 3. In Bellefonte, Axemann Brewery is due to open Saturday but close again Sunday, and Blonde Bistro Brew Works returns Saturday at 5 p.m. University Wine Company is off until Tuesday, Dec. 29.",
+   "The upside of a quiet town is parking. Downtown garages, meters and lots are free with no time limit through Jan. 3.",
+   "Our take: make Saturday the big day. Do the cave in the late morning, then pick Boalsburg if you want free music or Millheim if you want a ticketed show. Pick a driver before the first round, since most of this is outside downtown. Holiday hours can change quickly, so call ahead. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Free",
+    "note": "Live music at Boal City, Friday and Saturday"
+   },
+   "mid": "·",
+   "right": {
+    "name": "$10",
+    "note": "Darren & Mike from Frog Holler, Elk Creek Cafe"
+   },
+   "facts": [
+    [
+     "Christmas Jam, Fri.",
+     "6–8 p.m. · 281 Old Boalsburg Road"
+    ],
+    [
+     "Penn's Cave, Sat.–Sun.",
+     "Tours hourly, 11 a.m.–4 p.m. · Centre Hall"
+    ],
+    [
+     "Mike Yeaney, Sat.",
+     "1–4 p.m. · Seven Mountains Wine Cellars"
+    ],
+    [
+     "Frog Holler duo, Sat.",
+     "7:30–10 p.m. · 100 W. Main St., Millheim"
+    ],
+    [
+     "Municipal Rock Band, Sat.",
+     "8–10 p.m. · Zeno's, 100 W. College Ave."
+    ],
+    [
+     "Webster's brunch, Sun.",
+     "10 a.m.–2 p.m.; music from noon"
+    ]
+   ],
+   "barsTitle": "What the weekend costs, listed prices ($)",
+   "bars": [
+    {
+     "k": "Cave tour, adult",
+     "v": 26.5
+    },
+    {
+     "k": "Cave tour, ages 2–12",
+     "v": 16.5
+    },
+    {
+     "k": "Elk Creek show",
+     "v": 10
+    },
+    {
+     "k": "Boal City music",
+     "v": 0
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Casino drawings Saturday and Sunday",
+    "text": "Happy Valley Casino, 2877 E. College Ave., holds hourly drawings from 5 to 10 p.m. Saturday. A separate promotion runs from 2 to 8 p.m. daily, Sunday through Wednesday. Entries are earned by playing with a Club card, and winners must be present. Guests must be 21 or older.",
+    "source": "https://www.hvcasino.com/promotions/spin-into-the-season"
+   },
+   {
+    "title": "Free crafts at Schlow on Monday",
+    "text": "Schlow Centre Region Library, 211 S. Allen St., has a drop-in Discovery Day for children on Monday, Dec. 28, from 10 a.m. to 2 p.m. No registration is required, and supplies are first come, first served.",
+    "source": "https://www.schlowlibrary.org/events/4945"
+   },
+   {
+    "title": "Skiers: Dec. 31 is only a projection",
+    "text": "OnTheSnow lists a projected Dec. 31 opening for Tussey Mountain. That is an estimate, not a confirmed date, so check with the mountain before loading the car.",
+    "source": "https://www.onthesnow.com/pennsylvania/tussey-mountain/ski-resort"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Boal City Brewing: Hours and events",
+    "url": "https://www.boalcitybrewing.com/"
+   },
+   {
+    "name": "Nittany Nights: State College bar and live music calendar",
+    "url": "https://nittanynights.com/"
+   },
+   {
+    "name": "CATA: Service calendar",
+    "url": "https://catabus.com/rider-tools/riders/service-calendar/"
+   },
+   {
+    "name": "Penn's Cave: Rates and schedules",
+    "url": "https://www.pennscave.com/2023-rates"
+   },
+   {
+    "name": "Penn's Cave & Wildlife Park",
+    "url": "https://www.pennscave.com/"
+   },
+   {
+    "name": "Seven Mountains Wine Cellars: December 2026 events",
+    "url": "https://sevenmountainswinecellars.com/events/month/2026-12/"
+   },
+   {
+    "name": "Elk Creek Cafe + Aleworks",
+    "url": "https://elkcreekcafe.com/"
+   },
+   {
+    "name": "Oazis: Darren & Mike from Frog Holler, Dec. 26, 2026",
+    "url": "https://oazis.app/en/event/darren-mike-from-frog-holler-celebratin-time"
+   },
+   {
+    "name": "Zeno's Pub: Events",
+    "url": "https://www.zenospub.com/events"
+   },
+   {
+    "name": "Pine Grove Hall: Venue information",
+    "url": "https://pinegrovehall.com/events"
+   },
+   {
+    "name": "Downtown State College Improvement District: Holiday Parking Program",
+    "url": "https://downtownstatecollege.com/events/holiday-parking-2-hours-free/"
+   },
+   {
+    "name": "Happy Valley Casino: Spin into the Season",
+    "url": "https://www.hvcasino.com/promotions/spin-into-the-season"
+   },
+   {
+    "name": "Happy Valley Casino: Winner Wonderland",
+    "url": "https://www.hvcasino.com/promotions/winner-wonderland"
+   },
+   {
+    "name": "Happy Valley Casino: FAQ",
+    "url": "https://www.hvcasino.com/visit-us/faq"
+   },
+   {
+    "name": "Schlow Centre Region Library: Discovery Day",
+    "url": "https://www.schlowlibrary.org/events/4945"
+   },
+   {
+    "name": "OnTheSnow: Tussey Mountain",
+    "url": "https://www.onthesnow.com/pennsylvania/tussey-mountain/ski-resort"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Penn's Cave Centre County Pennsylvania",
+    "Penn's Cave",
+    "Penns Cave"
+   ],
+   "alt": "Penn's Cave in Centre County, Pennsylvania",
+   "caption": "Penn's Cave in Centre Hall, open for weekend tours (file photo)."
+  }
+ },
+ {
   "id": "2026-12-23-new-years-eve-dinners-parties-prices",
   "date": "2026-12-23",
   "section": "Nightlife",

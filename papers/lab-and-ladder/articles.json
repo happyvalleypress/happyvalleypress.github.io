@@ -1,5 +1,142 @@
 [
  {
+  "id": "2026-12-24-shavers-creek-rock-weathering",
+  "date": "2026-12-24",
+  "section": "Environment & Agriculture",
+  "headline": "Farm acids weaken rock's carbon uptake but don't reverse it, Shaver's Creek study finds",
+  "dek": "Penn State-led researchers estimate that rock weathering on farmland in a local watershed draws down 12% less carbon dioxide than natural weathering, and found no sign that it releases the gas instead.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A stream near University Park has helped answer a question hanging over one proposed climate fix: whether acids from fertilizer and rain cancel out the carbon dioxide that rock can pull from the air. In the Shaver's Creek watershed, they shrink the benefit but do not erase it, according to a Penn State-led study in the Journal of Geophysical Research: Biogeosciences. The paper is dated Oct. 1, and Penn State described the results on Dec. 23.",
+   "The team estimates that weathering on farm fields there draws down 12% less carbon dioxide than natural, non-agricultural weathering. For silicate rocks the reduction was 22%. The researchers found no evidence that the fields had become a source of the gas.",
+   "## Why spread rock on a field",
+   "Rain picks up carbon dioxide and becomes a weak acid. When that acid dissolves minerals, part of the carbon ends up in the water, mostly as bicarbonate, instead of in the air. Enhanced rock weathering tries to speed this up by spreading crushed limestone or a silicate rock such as basalt on cropland. Farmers have their own reasons to do it, because the minerals balance soil acidity and replenish nutrients.",
+   "\"One way of moving toward a solution of the buildup of CO2 is through enhanced rock weathering,\" said Susan Brantley, Atherton Professor of Geosciences and the study's corresponding author.",
+   "The worry is about stronger acids. Fertilizer and acid rain can supply nitric and sulfuric acid, which dissolve rock without taking carbon dioxide from the air in the same way. With limestone there is a further risk, since the rock itself contains carbon that could be released.",
+   "## Reading a watershed through its water",
+   "The researchers did not spread rock and wait. They read the chemistry of water draining a 65-square-mile watershed that contains both limestone-type and silicate bedrock. Researchers and volunteers from the Shaver's Creek community and Trout Unlimited collected samples on seven dates.",
+   "The team measured elements released by dissolving rock and traces of fertilizer, and used nitrogen and oxygen isotopes to help estimate how farming and acid rain had changed the rate of carbon dioxide removal.",
+   "Strong acids from fertilizers \"did diminish the CO2 drawdown slightly,\" said co-author Jason Kaye, distinguished professor of soil biogeochemistry, but did not turn the system into a source.",
+   "The first author, Michael Forgeng, earned a master's degree in geosciences at Penn State in 2021 and is now a hydrogeologist with the New England Interstate Water Pollution Control Commission. The National Science Foundation funded the work.",
+   "## What the study does not show",
+   "This was an observational study of one watershed, not a trial with treated and untreated plots. It does not say how much carbon a farmer would remove by applying a given amount of rock. Nor do the percentages count the emissions from mining, crushing, hauling and spreading it.",
+   "There was also a warning sign downstream. Near the point where Shaver's Creek meets the Juniata River, one sample showed limestone forming again in the streambed. Brantley said that if limestone had been used to enhance weathering, no carbon dioxide would have been removed in that case. How widely this happens is not yet known.",
+   "Field trials address a different part of the question. In a four-year experiment on Illinois corn and soybean land, published in 2024 by a separate team, researchers applied 50 metric tons of crushed basalt per hectare each year. They estimated a cumulative removal potential of 10.5 metric tons of carbon dioxide per hectare, plus or minus 3.8.",
+   "## Why it matters",
+   "Brantley's conclusion is measured. The study shows \"it could be a viable idea to spread minerals on cropland,\" she said, while adding that much more work is needed to learn how much carbon dioxide can be removed once climate change and farming variables are included.",
+   "Analysis: The useful result here is a narrower one than \"rock on fields fixes carbon.\" A common objection was that acidic farm soils might wipe out the benefit or reverse it. In this watershed they did neither. But a loss of 12% to 22% is large enough to matter to anyone selling or buying carbon credits, because a calculation that ignores strong acids would overstate the removal. The streambed finding points the same way: checking the field alone may not be enough if some of the carbon escapes downstream."
+  ],
+  "graphic": {
+   "left": {
+    "name": "12%",
+    "note": "less CO2 drawn down by weathering on farm fields than by natural weathering"
+   },
+   "mid": "and",
+   "right": {
+    "name": "22%",
+    "note": "less CO2 drawn down by silicate rocks"
+   },
+   "facts": [
+    [
+     "Where",
+     "Shaver's Creek watershed, 65 square miles"
+    ],
+    [
+     "Study type",
+     "Observational, water chemistry"
+    ],
+    [
+     "Sampling",
+     "Seven dates, with community volunteers"
+    ],
+    [
+     "Became a CO2 source?",
+     "No evidence of it"
+    ],
+    [
+     "Journal",
+     "JGR: Biogeosciences"
+    ],
+    [
+     "Funder",
+     "National Science Foundation"
+    ]
+   ],
+   "barsTitle": "Estimated CO2 drawdown (natural weathering = 100)",
+   "bars": [
+    {
+     "k": "Natural weathering",
+     "v": 100
+    },
+    {
+     "k": "Farm fields",
+     "v": 88
+    },
+    {
+     "k": "Silicate rocks",
+     "v": 78
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Shaver's Creek Pennsylvania",
+    "Stone Valley Huntingdon County Pennsylvania",
+    "Pennsylvania farm field stream"
+   ],
+   "alt": "Rural landscape in Pennsylvania",
+   "caption": "A rural Pennsylvania landscape (illustrative). The study sampled water across the Shaver's Creek watershed."
+  },
+  "briefs": [
+   {
+    "title": "GLP-1 drugs linked to fewer heart events in people with fatty liver disease",
+    "text": "Penn State College of Medicine researchers examined records of more than 440,000 adults with steatotic liver disease and excess weight. Those who started a GLP-1 drug were 28% less likely to have a major cardiovascular event within a year. The study, reported Dec. 23, was observational and did not prove the drugs caused the difference.",
+    "source": "https://www.psu.edu/news/research/story/glp-1-use-linked-lower-risk-cardiovascular-risk-among-adults-liver-disease"
+   },
+   {
+    "title": "Arctic river plumes are arriving up to two weeks earlier",
+    "text": "Satellite images from 2003 to 2023 show spring sediment plumes arriving about two weeks earlier at the Lena River and about one week earlier at the Kolyma and Mackenzie. Elizabeth Tofte, who holds two Penn State degrees, led the study with adviser Anastasia Piliouras. At the Mackenzie, earlier ice melt may simply make plumes easier to see.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea"
+   },
+   {
+    "title": "Physics faculty pilot an AI tutor that holds back the answer",
+    "text": "A Penn State team has tested QUANTA, an AI tutor meant to support learning without simply giving solutions, in three physics courses. A larger course is planned for spring. The team is still measuring whether it helps students learn.",
+    "source": "https://www.psu.edu/news/eberly-college-science/story/qa-penn-state-team-builds-ai-tutor-help-physics-students-study"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Adding rock to farm fields removes CO2 from atmosphere without becoming source (Dec. 23, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/adding-rock-farm-fields-removes-co2-atmosphere-without-becoming"
+   },
+   {
+    "name": "Forgeng et al., Journal of Geophysical Research: Biogeosciences (2026), DOI 10.1029/2025JG009418",
+    "url": "https://doi.org/10.1029/2025JG009418"
+   },
+   {
+    "name": "Geology Page: Enhanced Rock Weathering: How Fertilizer Acids Affect CO2 (Dec. 24, 2026)",
+    "url": "https://www.geologypage.com/2026/12/enhanced-rock-weathering-fertilizer-acids-carbon-removal.html"
+   },
+   {
+    "name": "Beerling et al., Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits, PNAS (2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10907306/"
+   },
+   {
+    "name": "Penn State News: GLP-1 use linked to lower cardiovascular risk among adults with liver disease (Dec. 23, 2026)",
+    "url": "https://www.psu.edu/news/research/story/glp-1-use-linked-lower-risk-cardiovascular-risk-among-adults-liver-disease"
+   },
+   {
+    "name": "Penn State News: Satellite images illustrate Arctic river patterns amid melting sea ice (Dec. 22, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea"
+   },
+   {
+    "name": "Penn State News: Q&A: Penn State team builds AI tutor to help physics students study (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/eberly-college-science/story/qa-penn-state-team-builds-ai-tutor-help-physics-students-study"
+   }
+  ]
+ },
+ {
   "id": "2026-12-23-discovery-grant-summer-research",
   "date": "2026-12-23",
   "section": "Careers & Internships",

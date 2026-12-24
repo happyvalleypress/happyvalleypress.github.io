@@ -1,5 +1,149 @@
 [
  {
+  "id": "2026-12-24-centre-county-da-distracted-driving-holiday",
+  "date": "2026-12-24",
+  "section": "State College",
+  "headline": "Centre County DA has three pending fatal cases alleging phone distraction as holiday travel peaks",
+  "dek": "District Attorney Bernie Cantorna is asking drivers to put phones away over the holidays, in the first Christmas season that Pennsylvania's handheld ban carries a $50 fine.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "Centre County prosecutors are handling three separate cases in which people died and a driver is alleged to have been distracted by a cellphone, District Attorney Bernie Cantorna's office said this week. The office disclosed the number in a safety message issued Monday, Dec. 21, that asked residents and visitors to drive sober, rested and without a phone in hand through the holidays.",
+   "\"Put your phone away, drive sober, slow down and give yourself enough time to reach your destination,\" Cantorna said, as quoted by StateCollege.com. He said these \"are simple decisions that can save lives.\"",
+   "## What is known about the cases",
+   "The office did not name the people involved or describe the crashes. All three cases are pending, and the office noted that defendants are presumed innocent until proven guilty, The Daily Collegian reported. Cantorna said the allegations \"will be addressed through the judicial process.\"",
+   "Court filings give a sense of how often the issue comes up locally. The Collegian, citing the state's Unified Judicial System, reported that 58 distracted driving offenses were filed in Centre County from 2021 through 2025. Statewide, the total for the same period was 9,782, and people in their 20s and 30s were the most common offenders.",
+   "## What the law says now",
+   "This is the first holiday season in which a driver can be fined under Paul Miller's Law, the state's ban on handheld devices. It took effect in June 2025 with a year of warnings, and tickets began on June 5, 2026.",
+   "The ban also covers drivers who are stopped at a red light or in traffic. Police can pull someone over for that alone, CBS Pittsburgh reported. The fine is $50, plus court costs and fees. Drivers may still use hands-free technology for calls, navigation and music, and may use a phone to reach first responders in an emergency.",
+   "The consequences are far heavier when someone dies. A driver convicted of homicide by vehicle who was using a phone at the time can face up to five additional years in prison, according to the same report.",
+   "## The statewide picture",
+   "Pennsylvania's roads were safer overall last year. The state recorded 1,047 traffic deaths in 2025, the fewest since records began in 1928, PhillyVoice reported from state figures. Deaths in distracted driving crashes went the other way, rising to 54 from 49 in 2024.",
+   "The number of crashes involving a distracted driver fell to 9,174 in 2025, according to PennDOT's annual crash report, from 9,950 the year before. PennDOT's definition is broader than phones. It also includes eating, grooming and talking to passengers.",
+   "The same report counted 997 crashes and 10 deaths in its 2025 Christmas holiday period, plus 1,512 crashes and 17 deaths in the pre-Christmas period.",
+   "## If you are driving today",
+   "Weather may add to the risk. The Penn State student-run Campus Weather Service forecast, last updated Tuesday evening, called for rain in State College this morning and into the early afternoon, with a high of 61 degrees. It then expected a sharp drop, to a high of 31 on Christmas Day. A Tuesday report citing the National Weather Service said gusts could reach 30 to 40 mph statewide, with a chance of snow late today, mainly in eastern Pennsylvania and at higher elevations. Forecasts may have changed since, so check a current one before leaving.",
+   "The district attorney's office recommends that drivers silence notifications and keep the phone out of reach, set navigation and music before pulling out, and allow extra time. It also advises arranging a designated driver before drinking, taking breaks on long trips and making sure every passenger is buckled. Passengers, it said, should speak up when a driver is being unsafe.",
+   "## What to watch",
+   "Operation Safe Holiday, the statewide enforcement campaign, continues through New Year's Day with roving patrols and sobriety checkpoints. In Centre County, the three cases will move through the courts on their own schedules. The office has not said when any of them will next be heard."
+  ],
+  "graphic": {
+   "left": {
+    "name": "49",
+    "note": "Pennsylvania distracted driving deaths, 2024"
+   },
+   "mid": "to",
+   "right": {
+    "name": "54",
+    "note": "Pennsylvania distracted driving deaths, 2025"
+   },
+   "facts": [
+    [
+     "Pending fatal cases in Centre County alleging phone distraction",
+     "3"
+    ],
+    [
+     "Handheld phone fine",
+     "$50 plus costs"
+    ],
+    [
+     "Tickets began",
+     "June 5, 2026"
+    ],
+    [
+     "Centre County distracted driving offenses filed, 2021-25",
+     "58"
+    ],
+    [
+     "Distracted driver crashes statewide, 2025",
+     "9,174"
+    ]
+   ],
+   "barsTitle": "Pennsylvania traffic deaths in 2025 by factor (categories can overlap)",
+   "bars": [
+    {
+     "k": "Not wearing a seat belt",
+     "v": 259
+    },
+    {
+     "k": "Impaired driving",
+     "v": 258
+    },
+    {
+     "k": "Distracted driving",
+     "v": 54
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Pennsylvania launches tracking system for rape kits",
+    "text": "Survivors can now check the status of their kit confidentially through TrackKit, without taking part in a criminal investigation. Lawmakers and advocates, including Centre Safe Executive Director Jennifer Pencek, discussed the system Monday at Penn Highlands State College, StateCollege.com reported.",
+    "source": "https://www.statecollege.com/articles/local-news/every-survivor-deserves-support-lawmakers-advocates-highlight-pa-s-new-rape-kit-tracking-system-in-state-college/"
+   },
+   {
+    "title": "ClearWater Conservancy's new home in Houserville nears opening",
+    "text": "The Hamer Community Conservation Center, a building of more than 10,000 square feet on 12 acres near Spring Creek, has solar panels, a geothermal system and workshop space. A ribbon-cutting is planned for spring 2027, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-22/clearwater-conservancys-new-hq-built-with-community-education-in-mind"
+   }
+  ],
+  "sources": [
+   {
+    "name": "The Daily Collegian, \"Centre County district attorney urges safe holiday driving amid fatal distracted driving cases,\" Dec. 21, 2026",
+    "url": "https://www.psucollegian.com/news/crime_courts/centre-county-district-attorney-urges-safe-holiday-driving-amid-fatal-distracted-driving-cases/article_448133cd-e85c-4fe4-9b34-0b2f76f5ec3a.html"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak, \"Amid Fatal Crash Cases, Centre County DA Urges Responsible Driving This Holiday Season,\" Dec. 23, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5086925125700-amid-fatal-crash-cases-centre-county-da-urges-responsible-driving-this-holiday-season"
+   },
+   {
+    "name": "CBS Pittsburgh, report on ticketing under Paul Miller's Law, June 5, 2026",
+    "url": "https://www.cbsnews.com/pittsburgh/news/pennsylvania-tickets-driving-cell-phone-what-to-know-paul-millers-law/"
+   },
+   {
+    "name": "PennDOT, \"Pennsylvania Crash Facts & Statistics,\" 2025 edition",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/travelinpa/safety/documents/2025_cfb_linked.pdf"
+   },
+   {
+    "name": "PhillyVoice, \"Traffic deaths in Pennsylvania hit an all-time low in 2025,\" April 29, 2026",
+    "url": "https://www.phillyvoice.com/pennsylvania-traffic-deaths-car-crashes-2025/"
+   },
+   {
+    "name": "WTAJ via Yahoo News, \"As warning period ends, PA drivers are urged to not use their phones or face fine,\" April 1, 2026",
+    "url": "https://www.yahoo.com/news/articles/warning-period-ends-pa-drivers-193906485.html"
+   },
+   {
+    "name": "Campus Weather Service, State College forecast, updated Dec. 22, 2026",
+    "url": "https://cws.met.psu.edu/state-college/"
+   },
+   {
+    "name": "Bucks County Courier Times via Yahoo News, \"PA weather forecast for Christmas Eve 2026,\" Dec. 22, 2026",
+    "url": "https://www.yahoo.com/news/weather-news/articles/pa-weather-forecast-christmas-eve-193320243.html"
+   },
+   {
+    "name": "WKOK, \"PennDOT Launches Holiday Crackdown on Impaired Driving,\" Dec. 5, 2026",
+    "url": "https://www.wkok.com/penndot-launches-holiday-crackdown-on-impaired-driving/"
+   },
+   {
+    "name": "StateCollege.com, \"'Every Survivor Deserves Support.' Lawmakers, Advocates Highlight Pa.'s New Rape Kit Tracking System in State College,\" Dec. 21, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/every-survivor-deserves-support-lawmakers-advocates-highlight-pa-s-new-rape-kit-tracking-system-in-state-college/"
+   },
+   {
+    "name": "WPSU, \"ClearWater Conservancy's new HQ built with community education in mind,\" Dec. 22, 2026",
+    "url": "https://radio.wpsu.org/2026-12-22/clearwater-conservancys-new-hq-built-with-community-education-in-mind"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Atherton Street State College Pennsylvania",
+    "U.S. Route 322 Centre County Pennsylvania",
+    "Interstate 99 Centre County Pennsylvania"
+   ],
+   "alt": "A road in Centre County, Pennsylvania",
+   "caption": "A road in Centre County (illustrative file photo)."
+  }
+ },
+ {
   "id": "2026-12-23-centre-county-tax-increase-approved",
   "date": "2026-12-23",
   "section": "State College",
