@@ -1,5 +1,138 @@
 [
  {
+  "id": "2026-12-25-youtube-vegetable-fermentation-safety",
+  "date": "2026-12-25",
+  "section": "Discoveries",
+  "headline": "Popular YouTube videos on fermenting vegetables often skip key safety steps, Penn State study finds",
+  "dek": "A review of 100 videos with about 43 million combined views found they often failed to stress keeping vegetables submerged, checking acidity or basic hygiene.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "If a new crock or a set of mason jars turned up under the tree this morning, be careful where you learn to use it. Penn State food scientists reviewed 100 popular YouTube videos on fermenting vegetables at home and found three common gaps, each tied to a food safety risk. The study appears in the November/December issue of Food Protection Trends, and Penn State described it on Dec. 16.",
+   "The videos often failed to stress keeping vegetables under the brine, checking acidity, or basic hygiene. Together the 100 videos had drawn about 43 million views.",
+   "## How the videos were judged",
+   "The team searched YouTube for 10 vegetables: cabbage, peppers, cucumbers, beets, garlic, tomatoes, carrots, onions, green beans and cauliflower. For each one, they took the 10 most-viewed videos and compared the advice with food safety guidelines and recommended fermentation practices.",
+   "Jasmine Williams, the first author, earned a master's degree in food science at Penn State and is now a food safety specialist at CookUnity in Brooklyn, New York. The senior author is Luke LaBorde, professor emeritus of food science. The U.S. Department of Agriculture's National Institute of Food and Agriculture supported the work.",
+   "Sauerkraut drew the most views. Fermented peppers came second, which LaBorde takes as a sign that people are experimenting beyond the usual cabbage and cucumbers.",
+   "## The three gaps",
+   "The first is oxygen. Vegetables need to stay submerged in salt water, which limits their contact with air and helps prevent surface mold and the growth of undesirable microbes. \"If videos do not explain how to keep vegetables submerged, viewers may unknowingly use unsafe fermentation methods,\" LaBorde said.",
+   "The second is acidity. Beneficial bacteria turn out lactic acid, which lowers the pH and holds back harmful microorganisms. \"Monitoring pH provides information about whether the fermentation process is progressing appropriately,\" LaBorde said. He cautioned that food looking or smelling normal is not a reliable sign that it is safe.",
+   "The third is cleanliness: washing hands, cleaning equipment and containers, and using clean utensils. \"Poor hygiene can introduce unwanted microorganisms into the fermentation process,\" he said.",
+   "The researchers also want more precise advice on salt. The right amount encourages the desirable bacteria and draws water out of the vegetables to form brine. Too little or too much can interfere with fermentation, so LaBorde recommends following a scientifically tested recipe.",
+   "## What tested guidance says",
+   "For sauerkraut, Penn State Extension calls for 3 tablespoons of canning or pickling salt for every 5 pounds of shredded cabbage, and warns that changing the ratio could make the product unsafe. If the juice does not cover the cabbage, top it up with brine made from 1½ tablespoons of salt per quart of water.",
+   "Extension says kraut kept at 70 to 75 degrees Fahrenheit takes about three to four weeks. At 60 to 65 degrees it takes about six, and below 60 it may not ferment at all. If there is surface mold, a slimy texture or a bad smell, do not taste it.",
+   "For acidity, University of Minnesota Extension gives a number to look for: a ferment is ready when bubbling has stopped and the pH is 4.6 or lower. If the reading is still higher, it advises continuing to ferment and checking again every one to two days.",
+   "## What the study does not show",
+   "The researchers assessed advice, not food. They did not report testing any jars or tracing any illnesses to the videos. The publicly available summary and abstract also do not say how many of the 100 videos missed each step, so the results should not be read as a failure rate. And a sample built from the most-viewed videos says little about less popular ones, which could be better or worse.",
+   "Analysis: The gaps share a feature that may help explain them. Submerging, measuring and washing are the dull parts of a recipe, and they are easy to cut from a video. That makes the finding useful even without percentages. A viewer can keep the video for technique and use a tested recipe for the salt, the temperature and the finish line. It also gives extension educators a short list of what to put on screen, in a format that people are plainly watching."
+  ],
+  "graphic": {
+   "left": {
+    "name": "100",
+    "note": "most-viewed videos reviewed, 10 for each of 10 vegetables"
+   },
+   "mid": "and",
+   "right": {
+    "name": "43M",
+    "note": "combined views, approximately"
+   },
+   "facts": [
+    [
+     "Gap 1",
+     "Keeping vegetables under the brine"
+    ],
+    [
+     "Gap 2",
+     "Monitoring pH"
+    ],
+    [
+     "Gap 3",
+     "Basic hygiene"
+    ],
+    [
+     "Most viewed",
+     "Sauerkraut, then fermented peppers"
+    ],
+    [
+     "Journal",
+     "Food Protection Trends"
+    ],
+    [
+     "Funder",
+     "USDA NIFA"
+    ]
+   ],
+   "barsTitle": "Weeks to ferment sauerkraut, by temperature (Penn State Extension, upper estimate)",
+   "bars": [
+    {
+     "k": "70–75°F",
+     "v": 4
+    },
+    {
+     "k": "60–65°F",
+     "v": 6
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "sauerkraut fermentation jar",
+    "fermented vegetables jars",
+    "sauerkraut"
+   ],
+   "alt": "Fermented vegetables",
+   "caption": "Fermented vegetables (illustrative). Sauerkraut was the most-viewed subject among the videos studied."
+  },
+  "briefs": [
+   {
+    "title": "Scranton engineering students build for local manufacturers",
+    "text": "Twenty-five mechanical engineering students at Penn State Scranton presented seven team projects on Dec. 10. Three teams worked with SIMONA America Industries and four with Pleasant Mount Welding. Projects included a scrap recovery system and slide gates for wastewater treatment.",
+    "source": "https://www.psu.edu/news/scranton/story/engineering-students-showcase-projects-developed-regional-industry-partners"
+   },
+   {
+    "title": "Humidity makes heat waves harder on bumble bees",
+    "text": "In a study published Dec. 9 in Proceedings of the Royal Society B, heat combined with high humidity lowered bumble bee worker numbers, foraging trips and pollen consumption. High humidity alone reduced the survival of workers and founder queens. Penn State's Ruud Schilder is the senior author.",
+    "source": "https://www.psu.edu/news/agricultural-sciences/story/heat-plus-high-humidity-may-have-negative-health-impacts-bumble-bees"
+   },
+   {
+    "title": "DARPA backs a plant-based 3D printing resin",
+    "text": "Penn State is leading a $6.4 million DARPA project, announced in early December, to make 3D printing resin from lignin, a natural polymer in wood and other plants. The process would use ethanol made from plant sugars instead of supplied hydrogen gas. Stephen Chmely is the principal investigator.",
+    "source": "https://3dprinting.com/news/penn-state-leads-a-6-4-million-darpa-project-to-make-3d-printing-resin-from-plants/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: For guidance on fermenting vegetables, take YouTube advice with a grain of salt (Dec. 16, 2026)",
+    "url": "https://www.psu.edu/news/research/story/guidance-fermenting-vegetables-take-youtube-advice-grain-salt"
+   },
+   {
+    "name": "Williams et al., Evaluation of YouTube Videos as a Source of Home Vegetable Fermentation Information, Food Protection Trends (2026), abstract, DOI 10.4315/FPT-26-008",
+    "url": "https://www.foodprotection.org/publications/food-protection-trends/archive/2026-11-evaluation-of-youtube-videos-as-a-source-of-home-vegetable-fermentation-information/"
+   },
+   {
+    "name": "Penn State Extension: Let's Preserve: Sauerkraut",
+    "url": "https://extension.psu.edu/lets-preserve-sauerkraut"
+   },
+   {
+    "name": "University of Minnesota Extension: Fermentation",
+    "url": "https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/fermentation"
+   },
+   {
+    "name": "Penn State News: Engineering students showcase projects developed with regional industry partners (Dec. 23, 2026)",
+    "url": "https://www.psu.edu/news/scranton/story/engineering-students-showcase-projects-developed-regional-industry-partners"
+   },
+   {
+    "name": "Penn State News: Heat plus high humidity may have negative health impacts on bumble bees (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/heat-plus-high-humidity-may-have-negative-health-impacts-bumble-bees"
+   },
+   {
+    "name": "3DPrinting.com: Penn State Leads a $6.4 Million DARPA Project to Make 3D Printing Resin From Plants (Dec. 2, 2026)",
+    "url": "https://3dprinting.com/news/penn-state-leads-a-6-4-million-darpa-project-to-make-3d-printing-resin-from-plants/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-24-shavers-creek-rock-weathering",
   "date": "2026-12-24",
   "section": "Environment & Agriculture",

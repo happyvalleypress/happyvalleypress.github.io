@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-25-text-call-sign-in-codes-end-feb-1",
+  "date": "2026-12-25",
+  "section": "Student Guide",
+  "headline": "Penn State sign-in codes by text or call end Feb. 1: how to switch over break",
+  "dek": "Students who still use text or voice codes for Canvas, LionPATH and Outlook must add another method by Feb. 1, 2027, or they will be locked out until they do.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "If you sign in to Canvas or LionPATH with a code sent by text, or by answering a phone call, you have until Monday, Feb. 1, to change how you do it. On that date Microsoft, which runs Penn State's sign-in system, stops offering both options. Students who have not added another method will not be able to get into secure Penn State services until they do.",
+   "The switch lands three weeks into the spring semester, which starts Jan. 11. Winter break is a better time to handle it than the night an assignment is due, especially if you unwrapped a new phone this morning.",
+   "## What changes on Feb. 1",
+   "The change covers multifactor authentication, or MFA: the second check you complete after typing your password. It applies whether text or voice is your main method or only your backup.",
+   "Penn State IT names Outlook, Canvas and LionPATH among the affected services, along with Workday and SIMBA. Since Sept. 1, people who rely on texts or calls have been seeing a prompt to register something else, with a \"Not now\" button that delays it for 24 hours. From Feb. 1, the university says, the prompt can no longer be skipped or postponed.",
+   "## What to use instead",
+   "Penn State recommends a passkey. Instead of typing a password and then a code, you unlock your device with your face, a fingerprint or a PIN. A passkey can be kept on a phone, on a computer, in a password manager or on a physical security key.",
+   "The other common choice is Microsoft Authenticator, the app that asks you to match a number. It keeps working after Feb. 1, although Penn State does not class it as phishing-resistant. It is still worth having, because lab computers and some apps do not support passkeys yet. You will also need your password in those places.",
+   "The university's advice is to enroll more than one method, with the backup on a different physical device. That way, a lost or broken phone does not lock you out.",
+   "## Do it in three steps",
+   "First, check what you have. Sign in to Microsoft's security page, mysignins.microsoft.com/security-info, with your Penn State account and look at the methods listed. If you see only a phone number, this change affects you.",
+   "Second, add a sign-in method from that same page. Penn State's IT knowledge base has separate articles on choosing a method, enrolling a passkey and adding a backup.",
+   "Third, test the new method while the old one still works. Sign out, sign back in, and only then remove anything you no longer need.",
+   "## Got a new phone today?",
+   "Keep the old one within reach until you finish. If it is still enrolled, you can use it to approve the new phone from the security page. Do not count on a phone backup to do the job: Microsoft says restoring Authenticator brings back only the name of a work or school account, and you have to sign in again to finish the setup.",
+   "If your old phone is gone and you cannot sign in, submit a Get Help ticket or contact the IT Service Desk.",
+   "Your mobile id+ card has to be moved too. Penn State's instructions are to remove the old credential at id.psu.edu/deactivate, take the card out of the old device's wallet, enroll the new phone in MFA, and then add the card again through the Transact eAccounts app. Do it before you travel back, so your card is ready when you reach campus.",
+   "## If you get stuck",
+   "The IT Service Desk is at 814-865-4357 and ITservicedesk@psu.edu, with chat at it.psu.edu/support. It normally answers around the clock, but break can be different. Last year the desk closed on Christmas Day and New Year's Day and kept shorter hours in between. We did not find a published schedule for this year, so you may have to wait for a reply.",
+   "One caution: a deadline like this is useful cover for scammers. Rather than tapping a link in a message about your account, type the address yourself or start from Penn State's IT site."
+  ],
+  "graphic": {
+   "title": "Switch your sign-in",
+   "items": [
+    {
+     "big": "Feb. 1",
+     "label": "Text and voice codes stop working"
+    },
+    {
+     "big": "2",
+     "label": "Methods to set up, ideally on different devices"
+    }
+   ],
+   "facts": [
+    [
+     "Affected",
+     "Canvas, LionPATH, Outlook, Workday, SIMBA"
+    ],
+    [
+     "Recommended",
+     "Passkey"
+    ],
+    [
+     "Good backup",
+     "Microsoft Authenticator number matching"
+    ],
+    [
+     "Where to change it",
+     "mysignins.microsoft.com/security-info"
+    ],
+    [
+     "Help",
+     "IT Service Desk, 814-865-4357"
+    ]
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Drop and add deadlines come fast in January",
+    "text": "For full-semester spring courses at University Park, the regular drop deadline is Saturday, Jan. 16, and the regular add deadline is Sunday, Jan. 17, both at 11:59 p.m. ET. Classes begin Jan. 11.",
+    "source": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "title": "Student startups get a one-week window",
+    "text": "Applications for the Inc.U Competition open Jan. 11 and close Jan. 17, with a video required. Undergraduate teams can win $15,000, $10,000 or $5,000, and finalists pitch live March 20.",
+    "source": "https://invent.psu.edu/programs/inc-u-competition/"
+   },
+   {
+    "title": "First-years can apply to the Presidential Leadership Academy",
+    "text": "Applications are open until Feb. 15 for first-year students at University Park with a GPA of 3.2 or higher, in any major. Thirty students are selected each year.",
+    "source": "https://www.psu.edu/news/schreyer-honors-college/story/presidential-leadership-academy-applications-now-open-first-year"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: SMS and voice phone MFA users reminded to switch (Dec. 6, 2026)",
+    "url": "https://www.psu.edu/news/information-technology/story/sms-and-voice-phone-mfa-users-reminded-switch-stronger-authentication"
+   },
+   {
+    "name": "Penn State News: Microsoft to discontinue SMS and voice phone call MFA methods (Oct. 12, 2026)",
+    "url": "https://www.psu.edu/news/information-technology/story/microsoft-discontinue-sms-and-voice-phone-call-multifactor"
+   },
+   {
+    "name": "Penn State News: What is phishing-resistant MFA and how do I enroll? (Nov. 9, 2026)",
+    "url": "https://www.psu.edu/news/information-technology/story/what-phishing-resistant-multi-factor-authentication-and-how-do-i"
+   },
+   {
+    "name": "Penn State News: Changes coming to strengthen MFA protections (Aug. 28, 2026)",
+    "url": "https://www.psu.edu/news/information-technology/story/changes-coming-strengthen-multifactor-authentication-protections"
+   },
+   {
+    "name": "Penn State id+ Card Office: New devices",
+    "url": "https://idcard.psu.edu/new-devices"
+   },
+   {
+    "name": "Penn State News: New device? Verify recovery, MFA, activate mobile id+ (Nov. 17, 2025)",
+    "url": "https://www.psu.edu/news/information-technology/story/new-device-verify-recovery-mfa-activate-mobile-id-connect-wi-fi"
+   },
+   {
+    "name": "Microsoft Learn: Transfer Microsoft Authenticator to a new phone",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-transfer-authenticator-new-phone"
+   },
+   {
+    "name": "Penn State IT: Support",
+    "url": "https://www.it.psu.edu/support/"
+   },
+   {
+    "name": "Penn State News: Winter break hours for the IT Service Desk (Dec. 18, 2025)",
+    "url": "https://www.psu.edu/news/information-technology/story/winter-break-hours-it-service-desk-computer-labs-and-mediatech-support"
+   },
+   {
+    "name": "Office of the University Registrar: 2026-27 Academic Calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "Invent Penn State: Inc.U Competition",
+    "url": "https://invent.psu.edu/programs/inc-u-competition/"
+   },
+   {
+    "name": "Penn State News: Presidential Leadership Academy applications open (Dec. 2, 2026)",
+    "url": "https://www.psu.edu/news/schreyer-honors-college/story/presidential-leadership-academy-applications-now-open-first-year"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Pattee Library Penn State",
+    "Pattee and Paterno Library",
+    "Penn State University Park campus"
+   ],
+   "alt": "Pattee Library on Penn State's University Park campus",
+   "caption": "Pattee Library at University Park, where the IT Service Desk has a walk-up location during the semester (file photo)."
+  }
+ },
+ {
   "id": "2026-12-24-spring-2027-campus-shows-student-tickets",
   "date": "2026-12-24",
   "section": "Arts & Culture",

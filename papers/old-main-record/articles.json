@@ -1,5 +1,139 @@
 [
  {
+  "id": "2026-12-25-penn-state-arctic-river-plumes-earlier",
+  "date": "2026-12-25",
+  "section": "Research",
+  "headline": "Spring mud plumes at three Arctic rivers now appear earlier, Penn State satellite study finds",
+  "dek": "Using 21 years of NASA imagery, researchers found that sediment appears about two weeks sooner off Russia's Lena River and about a week sooner at two other Arctic rivers.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "Each spring, Arctic rivers swell with meltwater and push clouds of muddy water into the sea. A Penn State-led study of satellite images from 2003 through 2023 found that those plumes now show up earlier at three major rivers. The shift is about two weeks at the Lena in Russia, and about one week at the Kolyma in Russia and the Mackenzie in Canada.",
+   "The university highlighted the work on Tuesday, Dec. 22. The paper was published Oct. 1 in the Journal of Geophysical Research: Oceans.",
+   "Elizabeth Tofte, the lead author, earned a bachelor's degree at Penn State in 2024 and a master's in geosciences there this year. Tofte is now a doctoral student at the University of St. Andrews in Scotland. The project's adviser was Anastasia Piliouras, an assistant professor in Penn State's Department of Geosciences. Nya Lumbert, an undergraduate at Oregon State University, also contributed.",
+   "## What the team measured",
+   "The researchers studied six river systems: the Yukon and Colville in Alaska, the Mackenzie, and Russia's Lena, Kolyma and Ob-Yenisei. They wrote an algorithm to work through daily images, mostly from a NASA satellite instrument called MODIS, and used an index of how murky the water looked to track the mud.",
+   "They then compared the arrival of each plume with river flow records, which let them estimate how long sediment takes to travel during spring floods. The plumes usually begin forming between mid-May and early July.",
+   "\"As the ice breaks up, river-derived sediment forms this cloud of murky water that flows around the coast,\" Tofte said in the university's announcement.",
+   "## Not every river behaves the same way",
+   "The team found two patterns in how sea ice breaks up. At the Colville and Kolyma, ice melts first along the coast, where river water enters. At the Yukon and Mackenzie, melting starts offshore, at the edge of an underwater shelf of sediment. The Lena and Ob-Yenisei showed both patterns. The researchers suggest that underwater channels at the Yukon and Mackenzie may carry warm river water farther out.",
+   "Timing differed as well. Near the Lena, the melt period ended about a day earlier each year. At the Kolyma, both the start and the end of the melt moved earlier. The earlier melt seen at Russian river mouths did not extend to the North American ones, although melting offshore of the Mackenzie now begins sooner.",
+   "## Why it matters beyond the Arctic",
+   "Sea ice shields shorelines from erosion, and open water absorbs more sunlight than ice does. Knowing when and where the ice gives way can therefore help scientists predict coastal erosion and ocean warming. The authors say climate models need to account for local conditions, because each river responds to warming in its own way.",
+   "Communities along the Arctic coast are the most directly exposed, but the researchers say the effects reach further. \"What happens in the Arctic doesn't stay in the Arctic,\" Piliouras said in the announcement.",
+   "The study arrives in a year of other warning signs. The Arctic Report Card 2026, a peer-reviewed assessment released this month, found that the region's late-winter sea ice peaked at a record low for the second consecutive year.",
+   "## What the study does not show",
+   "The Mackenzie result comes with a caution. Earlier ice melt there may simply give satellites a clearer view of mud that was already flowing beneath the ice, rather than showing that the sediment itself arrives sooner. At the Lena and Kolyma, the authors read the shift as a real change in delivery.",
+   "Satellites also see only the water near the surface, not the full depth of a plume or the total amount of sediment. Clouds block some images, and Tofte noted the resulting gaps and encouraged other scientists to build on the work.",
+   "## What happens next",
+   "The research was supported through the U.S. Department of Energy's Office of Science. Another project backed by the department, called Arctic SYNAPSE, plans to use the data."
+  ],
+  "graphic": {
+   "left": {
+    "name": "1%",
+    "note": "Approximate share of the world's seawater held by the Arctic Ocean"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "11%",
+    "note": "Approximate share of global river water it receives"
+   },
+   "facts": [
+    [
+     "Satellite record studied",
+     "2003 to 2023"
+    ],
+    [
+     "River systems",
+     "6"
+    ],
+    [
+     "Usual start of plumes",
+     "Mid-May to early July"
+    ],
+    [
+     "End of Lena melt period",
+     "About 1 day earlier each year"
+    ],
+    [
+     "Published",
+     "Oct. 1, 2026"
+    ]
+   ],
+   "barsTitle": "How much earlier spring plumes appear, in days (approximate)",
+   "bars": [
+    {
+     "k": "Lena (Russia)",
+     "v": 14
+    },
+    {
+     "k": "Kolyma (Russia)",
+     "v": 7
+    },
+    {
+     "k": "Mackenzie (Canada)",
+     "v": 7
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Free Christmas dinner is served downtown today",
+    "text": "State College Presbyterian Church, 132 W. Beaver Ave., is hosting a free ham dinner from 3 to 6 p.m., with a vegan option on request, according to StateCollege.com's holiday listings.",
+    "source": "https://www.statecollege.com/articles/community/holiday-weekend-to-new-years-day-what-to-do-around-state-college/"
+   },
+   {
+    "title": "Four Centre Region municipalities raise property taxes for 2027",
+    "text": "College, Ferguson and Patton townships join State College in raising rates, StateCollege.com reported. Ferguson's 2-mill increase passed 3-2 and adds about $209 a year per $100,000 of assessed value. Halfmoon and Harris townships held rates flat.",
+    "source": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "title": "Penn Highlands to stop restocking ambulances in February",
+    "text": "The health system, which works with EMS providers across 26 counties, cited rising supply costs. Several central Pennsylvania agencies plan to meet in early January and urge a reversal. Penn Highlands said it will meet with its EMS partners after the new year, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-21/rural-ems-agencies-speak-out-as-penn-highlands-hospitals-plan-to-stop-restocking-ambulances"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News, \"Satellite images illustrate Arctic river patterns amid melting sea ice,\" Dec. 22, 2026",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea"
+   },
+   {
+    "name": "EurekAlert, \"Satellite images illustrate Arctic river patterns amid melting sea ice,\" Dec. 22, 2026",
+    "url": "https://www.eurekalert.org/news-releases/1157085"
+   },
+   {
+    "name": "Geology Page, \"Arctic River Sediment Plumes Are Appearing Earlier,\" December 2026",
+    "url": "https://www.geologypage.com/2026/12/arctic-river-sediment-plumes-spring-ice-breakup.html"
+   },
+   {
+    "name": "American Geophysical Union, \"Arctic Report Card 2026,\" December 2026",
+    "url": "https://arcticreportcard.org/"
+   },
+   {
+    "name": "StateCollege.com, \"From Christmas to New Year's Day: What to Do Around State College,\" December 2026",
+    "url": "https://www.statecollege.com/articles/community/holiday-weekend-to-new-years-day-what-to-do-around-state-college/"
+   },
+   {
+    "name": "StateCollege.com, \"4 Centre Region Municipalities Increase Real Estate Taxes for 2027,\" Dec. 24, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "name": "WPSU, \"Rural EMS agencies speak out as Penn Highlands hospitals plan to stop restocking ambulances,\" Dec. 21, 2026",
+    "url": "https://radio.wpsu.org/2026-12-21/rural-ems-agencies-speak-out-as-penn-highlands-hospitals-plan-to-stop-restocking-ambulances"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Lena River Delta satellite",
+    "Mackenzie River Delta",
+    "Arctic river delta sea ice"
+   ],
+   "alt": "An Arctic river delta",
+   "caption": "An Arctic river delta (illustrative file image)."
+  }
+ },
+ {
   "id": "2026-12-24-centre-county-da-distracted-driving-holiday",
   "date": "2026-12-24",
   "section": "State College",
