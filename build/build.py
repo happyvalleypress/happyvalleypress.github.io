@@ -466,7 +466,7 @@ def main():
         for i, sl in enumerate(slides, 1):
             sl["n"] = i
             sl["file"] = f'{i}-{sl["slug"]}.jpg'
-        cap = ig_caption(day, story_items, tag=False)
+        cap = ig_caption(day, story_items)
         orden = "; ".join(f'{sl["n"]} = {sl["label"]}' for sl in slides)
         agent = (f"Publica en Instagram @happyvalleypress un carrusel con las {len(slides)} imágenes adjuntas, "
                  f"en este orden exacto (por el número del nombre de archivo): {orden}. "
