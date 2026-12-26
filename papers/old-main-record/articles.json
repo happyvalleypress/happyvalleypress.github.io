@@ -1,5 +1,154 @@
 [
  {
+  "id": "2026-12-26-scasd-school-tax-exception",
+  "date": "2026-12-26",
+  "section": "State College",
+  "headline": "State College schools weigh option to raise property taxes as much as 5.75% for 2027-28",
+  "dek": "Administrators want to keep open a state exception worth about $3 million above the 3.6% cap. The school board has not voted, and applying would not commit it to an increase.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "The State College Area School Board spent part of its Monday, Dec. 21, meeting on a question that could shape next year's largest local tax bill: whether to seek state permission to raise property taxes beyond Pennsylvania's normal limit. The district faces a projected shortfall in its 2027-28 budget, the Centre County Gazette reported.",
+   "The limit, known as the Act 1 index, is 3.6% for 2027-28. A special education exception could add up to 2.15 percentage points, according to the Gazette. Together, that would put the ceiling at 5.75%.",
+   "No increase has been approved. Applying for the exception would not commit the board to going above the index, the Gazette reported. CitizenPortal, a service that summarizes public meetings, said administrators recommended keeping the option open and that the board gave guidance without taking a formal vote.",
+   "## What it could cost a homeowner",
+   "The current rate is 52.9597 mills. It took effect July 1 after the board approved a 3.5% increase, the most the index allowed for this year. StateCollege.com reported in June that the increase would cost the average residential owner about $134 a year.",
+   "Scaling that figure gives a rough sense of the stakes. By the Record's estimate, a 3.6% increase would add about $138 a year for the same average owner, and a 5.75% increase about $221. These are illustrations of the ceiling, not district projections, and they leave out homestead reductions and rebates.",
+   "## Why the budget is tight",
+   "The current budget already spends more than it takes in. It sets expenses at $221.8 million against revenue of $214.5 million, with the difference covered by reserves: about $3 million in funds committed to debt service and $4.3 million from the unassigned fund balance.",
+   "Pay and benefits are a major pressure. Contracted wages have risen about 5.5% a year since 2023 and were projected at $99.3 million for 2026-27. Health insurance has climbed about 10% a year and was expected to reach $22.3 million.",
+   "The district leans heavily on local taxpayers. About 79% of its revenue is local, including $134.5 million from real estate taxes, while the state supplies about 19%. The special education exception would be worth about $3 million, according to CitizenPortal's account of the board's Dec. 7 discussion. The reports the Record reviewed did not give the size of the 2027-28 shortfall.",
+   "## How the state exception works",
+   "Under Act 1, a district that wants to exceed its index must either win voter approval or qualify for an exception. The Pennsylvania Department of Education recognizes four: two for certain school construction debt, one for special education spending and one for retirement contributions.",
+   "The department reviews the district's data and sets the dollar amount. If it approves, the board can go above the index without a referendum. If it refuses, the district must cut the increase back to the index or put the question to voters.",
+   "## A year of rising local taxes",
+   "The discussion comes as other local property taxes are already set to rise. Centre County commissioners voted 2-1 this month for a 2.6-mill increase, and State College Borough added 3 mills for 2027. College, Ferguson and Patton townships also raised their rates. School taxes are levied separately, and any change would come later, with the fiscal year that starts July 1.",
+   "## What happens next",
+   "The state calendar sets the first deadline at Jan. 28. By then, the district must either make a proposed preliminary budget available to the public or pass a resolution promising to stay within the index. Choosing the resolution would close off the exception.",
+   "If the board keeps the option open, it would have to adopt a preliminary budget by Feb. 17 and request the exception by March 4. The state would rule by March 24. A final budget is due by June 30, so residents have about six months to weigh in before the rate is settled."
+  ],
+  "graphic": {
+   "left": {
+    "name": "3.6%",
+    "note": "Act 1 index, the normal cap on a 2027-28 school tax increase"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "5.75%",
+    "note": "Ceiling if the state approves the special education exception"
+   },
+   "facts": [
+    [
+     "Current tax rate",
+     "52.9597 mills"
+    ],
+    [
+     "Value of the exception",
+     "About $3 million"
+    ],
+    [
+     "2026-27 expenses",
+     "$221.8 million"
+    ],
+    [
+     "First state deadline",
+     "Jan. 28, 2027"
+    ],
+    [
+     "Final budget due",
+     "June 30, 2027"
+    ]
+   ],
+   "barsTitle": "Added yearly cost for the average homeowner, in dollars (2027-28 figures are Record estimates)",
+   "bars": [
+    {
+     "k": "2026-27 increase (3.5%)",
+     "v": 134
+    },
+    {
+     "k": "2027-28 at the index (3.6%)",
+     "v": 138
+    },
+    {
+     "k": "2027-28 with exception (5.75%)",
+     "v": 221
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "ClearWater Conservancy readies new home on Spring Creek",
+    "text": "The conservation group's building in Houserville, more than 10,000 square feet on 12 acres, will have community space, solar panels and an accessible path to the creek. A ribbon-cutting is planned for spring 2027, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-22/clearwater-conservancys-new-hq-built-with-community-education-in-mind"
+   },
+   {
+    "title": "CATA wants opinions on a new bus look",
+    "text": "The transit authority is testing a new exterior design on two buses and asking riders and residents to complete a short online survey. It will stay open through the spring, CATA said.",
+    "source": "https://catabus.com/announcements/press-releases/cata-seeks-feedback-on-new-bus-design-concept/"
+   },
+   {
+    "title": "Rock Spring water customers keep their rates under new owner",
+    "text": "Pennsylvania American Water took over the Ferguson Township system, with about 480 connections, through eminent domain on Dec. 1. Current rates stay in place, and the first quarterly bill is expected in February, Spotlight PA reported.",
+    "source": "https://www.spotlightpa.org/statecollege/2026/12/pennsylvania-american-water-rock-spring-centre-county-eminent-domain-puc-rural-issues/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Centre County Gazette via NewsBreak (excerpt), \"Board continues to address 2027-28 budget, projected shortfall,\" Dec. 24, 2026",
+    "url": "https://www.newsbreak.com/news/5088765526014-board-continues-to-address-2027-28-budget-projected-shortfall"
+   },
+   {
+    "name": "CitizenPortal, \"School board weighs budget flexibility as special-education costs rise,\" Dec. 21, 2026",
+    "url": "https://citizenportal.ai/articles/13240383/pennsylvania/school-districts/state-college-area-sd/school-board-weighs-budget-flexibility-as-special-education-costs-rise"
+   },
+   {
+    "name": "CitizenPortal, \"State College Area district weighs tax flexibility as special-education costs rise,\" Dec. 7, 2026",
+    "url": "https://citizenportal.ai/articles/12859503/Pennsylvania/School-Districts/State-College-Area-SD/State-College-Area-district-weighs-tax-flexibility-as-special-education-costs-rise"
+   },
+   {
+    "name": "StateCollege.com, \"State College School Board Approves 2026-27 Budget With Tax Increase,\" June 2, 2026",
+    "url": "https://www.statecollege.com/articles/education/state-college-school-board-approves-2026-27-budget-with-tax-increase/"
+   },
+   {
+    "name": "Pennsylvania Department of Education, Special Session Act 1 timeline for the 2027-28 fiscal year",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/ssact1%20timeline%202027-28%20fiscal.pdf"
+   },
+   {
+    "name": "Pennsylvania Department of Education, \"Referendum Exceptions\"",
+    "url": "https://www.pa.gov/agencies/education/programs-and-services/schools/grants-and-funding/property-tax-relief/referendum-exceptions"
+   },
+   {
+    "name": "StateCollege.com, \"4 Centre Region Municipalities Increase Real Estate Taxes for 2027,\" Dec. 24, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "name": "WPSU, \"ClearWater Conservancy's new HQ built with community education in mind,\" Dec. 22, 2026",
+    "url": "https://radio.wpsu.org/2026-12-22/clearwater-conservancys-new-hq-built-with-community-education-in-mind"
+   },
+   {
+    "name": "CATA, \"CATA Seeks Feedback on New Bus Design Concept,\" Dec. 16, 2026",
+    "url": "https://catabus.com/announcements/press-releases/cata-seeks-feedback-on-new-bus-design-concept/"
+   },
+   {
+    "name": "Spotlight PA, \"Eminent domain brings struggling rural Pa. water system under new ownership,\" Dec. 8, 2026",
+    "url": "https://www.spotlightpa.org/statecollege/2026/12/pennsylvania-american-water-rock-spring-centre-county-eminent-domain-puc-rural-issues/"
+   },
+   {
+    "name": "PR Newswire, \"Pennsylvania American Water Acquires Rock Spring Water Company,\" Dec. 1, 2026",
+    "url": "https://www.prnewswire.com/news-releases/pennsylvania-american-water-acquires-rock-spring-water-company-302954562.html"
+   }
+  ],
+  "image": {
+   "queries": [
+    "State College Area High School",
+    "State College Pennsylvania downtown",
+    "Centre County Pennsylvania"
+   ],
+   "alt": "A view of the State College, Pennsylvania, area",
+   "caption": "The State College area in Centre County, Pennsylvania (file photo)."
+  }
+ },
+ {
   "id": "2026-12-25-penn-state-arctic-river-plumes-earlier",
   "date": "2026-12-25",
   "section": "Research",

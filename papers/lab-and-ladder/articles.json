@@ -1,5 +1,127 @@
 [
  {
+  "id": "2026-12-26-dengue-mosquito-trap-servicing",
+  "date": "2026-12-26",
+  "section": "Health & Medicine",
+  "headline": "Singapore's two-week schedule for dengue mosquito traps is nearly optimal, Penn State researcher's model finds",
+  "dek": "A model of Singapore's 68,000-trap network found 12 days the most cost-effective interval, and simulations for Bangkok showed gains of about 30% from tailoring schedules by district.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A mosquito trap is cheap. Sending someone to look after it, again and again, is not. A study whose first author is Yvonne Zhu, an assistant professor of supply chain and information systems at Penn State's Smeal College of Business, works out how often those visits need to happen for a citywide trap network to be worth its cost in the fight against dengue. It was published online Sept. 18 in Production and Operations Management and announced in a Dec. 8 news release.",
+   "For Singapore, which has more than 68,000 of the traps, the most cost-effective gap between visits was 12 days. The two-week schedule the city-state already uses came out nearly optimal.",
+   "## Why the schedule matters",
+   "Dengue is a viral disease spread mainly by the Aedes aegypti mosquito. The World Health Organization says about half of the world's population is at risk, estimates 100 million to 400 million infections a year, and notes that there is no specific treatment. That puts much of the burden on controlling mosquitoes.",
+   "The devices in the study are called lethal ovitraps. They are small, typically black cylinders holding water, a chemical lure, and insecticide or adhesive strips. They imitate a breeding site, draw in females carrying eggs and kill them. Fluids have to be refilled and strips replaced, and the labor for that costs far more than making the traps.",
+   "Zhu worked with Shuzhen Sim of Singapore's Environmental Health Institute, Joel Aik of Duke-NUS Medical School and Joel Goh of NUS Business School. They combined a model of how dengue spreads with labor costs and route mapping, then compared 20 years of infections and healthy life lost with and without a trap network.",
+   "## What the model found in Singapore",
+   "The yardstick comes from the WHO. A measure counts as cost-effective if saving one year of healthy life costs less than three times a country's economic output per person, and very cost-effective if it costs less than one times that figure.",
+   "Using Singapore data from 2018 and 2019, any interval from six to 19 days met the standard. That leaves a cushion if staff are short or a city wants to add traps. A uniform two-week round also \"has the benefit of operational convenience,\" Zhu said.",
+   "More frequent visits would save more health at a higher price. Going from 14 days to seven would raise the cost of each healthy year saved by nearly 20%, but the network would save about 63% more healthy years.",
+   "## Bangkok shows the harder choice",
+   "The team then simulated a network for Bangkok. Of the layouts tested, placing traps according to population density across the city's 50 districts worked best. With 50,000 trap locations, giving each district its own service interval improved cost-effectiveness by about 30% over a single citywide interval, enough to reach the \"very cost-effective\" level for the city as a whole.",
+   "Looked at one by one, though, only the 18 most densely populated districts could be made cost-effective. Concentrating on them would improve the numbers and leave residents of the other 32 without coverage, a tradeoff between efficiency and fairness that the authors point out.",
+   "## Limits of the study",
+   "These are modeled results, not a field trial, and the Bangkok network is a simulation. The study also examines a single tool. \"In practice, dengue prevention relies on a combination of complementary strategies,\" Zhu said. The researchers think their estimates may be conservative, because the model leaves out savings on health care and the value of the mosquito data that traps can provide.",
+   "Analysis: The Singapore figures reward a second look. If weekly service saves 63% more healthy years and each one costs nearly 20% more, total spending comes to almost double, by our arithmetic. Put another way, each additional healthy year gained by switching would cost roughly one and a half times what a healthy year costs under the two-week schedule. The most cost-effective interval is therefore not automatically the right one. A city with money to spare could reasonably choose to visit more often, and one with a thin budget could stretch the rounds to 19 days and still meet the WHO standard, if its conditions resemble Singapore's. The model can price those options. Deciding which districts get traps remains a political choice."
+  ],
+  "graphic": {
+   "left": {
+    "name": "12 days",
+    "note": "most cost-effective service interval in the Singapore model"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "14 days",
+    "note": "interval Singapore already uses, rated near-optimal"
+   },
+   "facts": [
+    [
+     "Singapore network",
+     "More than 68,000 traps"
+    ],
+    [
+     "Cost-effective range",
+     "6 to 19 days"
+    ],
+    [
+     "Bangkok gain",
+     "About 30% from district-specific intervals"
+    ],
+    [
+     "Bangkok districts",
+     "18 of 50 cost-effective individually"
+    ],
+    [
+     "Study type",
+     "Modeling and simulation, 20-year horizon"
+    ],
+    [
+     "Journal",
+     "Production and Operations Management"
+    ]
+   ],
+   "barsTitle": "Weekly service in Singapore, indexed to the two-week schedule = 100 (approximate)",
+   "bars": [
+    {
+     "k": "Two-week schedule",
+     "v": 100
+    },
+    {
+     "k": "Weekly: cost per healthy year",
+     "v": 120
+    },
+    {
+     "k": "Weekly: healthy years saved",
+     "v": 163
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Aedes aegypti mosquito",
+    "ovitrap mosquito",
+    "dengue mosquito"
+   ],
+   "alt": "An Aedes aegypti mosquito",
+   "caption": "Aedes aegypti, the main mosquito that spreads dengue (illustrative)."
+  },
+  "briefs": [
+   {
+    "title": "Why climate models get the tropical Pacific backward",
+    "text": "Climate models show the eastern equatorial Pacific warming and little warming in the west, while observations show the opposite. A Penn State study of 45 models and three observational data sets, announced Dec. 10, points to overestimated winds over the western Pacific, which cool the ocean surface too much. Doctoral student Allen Mewhinney is the corresponding author.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/tracing-oceans-energy-reveals-clues-about-climate-modeling"
+   },
+   {
+    "title": "$16 million to build phone tests for early dementia signs",
+    "text": "The National Institute on Aging awarded $16 million over five years to develop brief, frequent smartphone tests that separate early dementia-related decline in midlife from normal daily ups and downs. Penn State's Martin Sliwinski is one of three principal investigators on the project, called TEMPO. The validated tools are to be released free of charge.",
+    "source": "https://www.eurekalert.org/news-releases/1153866"
+   }
+  ],
+  "sources": [
+   {
+    "name": "EurekAlert, Penn State news release: New framework measures cost-effectiveness of mosquito traps for dengue control (Dec. 8, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1155055"
+   },
+   {
+    "name": "Zhu, Sim, Aik and Goh, Cost-effectiveness of a network of lethal ovitraps for dengue control, Production and Operations Management (2026), abstract, DOI 10.1177/10591478261492770",
+    "url": "https://journals.sagepub.com/doi/10.1177/10591478261492770"
+   },
+   {
+    "name": "World Health Organization: Dengue fact sheet (updated Aug. 21, 2025)",
+    "url": "https://who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+   },
+   {
+    "name": "Penn State News: Tracing the ocean's energy reveals clues about climate modeling discrepancy (Dec. 10, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/tracing-oceans-energy-reveals-clues-about-climate-modeling"
+   },
+   {
+    "name": "EurekAlert, Penn State news release: $16M NIH grant to develop, disseminate online tools for assessing dementia risk (Dec. 3, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1153866"
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-youtube-vegetable-fermentation-safety",
   "date": "2026-12-25",
   "section": "Discoveries",
