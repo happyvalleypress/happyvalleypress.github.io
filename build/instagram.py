@@ -60,7 +60,8 @@ def main():
         print(f"No articles for {day}; nothing to post."); return
     items = pkg["items"]
     cap = caption(day, items)
-    images = [pkg["cover"]] + [it["image"] for it in items]
+    # carousel order (lead story, summary position) is decided at build time by ig_order
+    images = [sl["image"] for sl in pkg["slides"]] if pkg.get("slides") else [pkg["cover"]] + [it["image"] for it in items]
     print(cap); print(images)
     if DRY:
         return
