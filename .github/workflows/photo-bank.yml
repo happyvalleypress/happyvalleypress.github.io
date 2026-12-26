@@ -1,0 +1,24 @@
+name: Refresh photo bank
+# Rebuilds photo_bank.json (the pool of Wikimedia Commons photos the papers rotate through)
+# by hand only, from the Actions tab: new photos go straight to Instagram, so look at them first.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: photo-bank-${{ github.ref }}
+jobs:
+  bank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build/photo_bank.py
+      - name: Commit the refreshed bank
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photo_bank.json
+          git diff --cached --quiet || { git commit -m "Refresh photo bank"; git push; }

@@ -1,7 +1,11 @@
 name: Post daily Instagram carousel
+# Runs as soon as the site is published (GitHub's own schedules start hours late). The first
+# publish of the morning posts; later ones see that day's post and skip it.
 on:
-  schedule:
-    - cron: "35 12 * * *"   # 7:35 a.m. ET (EST); 8:35 during daylight time
+  workflow_run:
+    workflows: ["Build and publish site"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       day:
@@ -13,20 +17,21 @@ on:
         default: "0"
 permissions:
   contents: read
+concurrency:
+  group: instagram
+  cancel-in-progress: false
 jobs:
   post:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Wait for today's site build
-        run: sleep 60
       - name: Publish
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           IG_DAY: ${{ github.event.inputs.day }}
-          DRY_RUN: ${{ github.event.inputs.dry_run || (secrets.IG_TOKEN == '' && '1' || '0') }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || (secrets.BUFFER_API_KEY == '' && '1' || '0') }}
         run: python build/instagram.py

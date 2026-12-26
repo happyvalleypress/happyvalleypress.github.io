@@ -1,0 +1,1172 @@
+{
+ "_about": "Searches used by build/photo_bank.py to fill photo_bank.json. Each entry: Commons search query, extra topic tags (words the article text is matched against), and how many photos to keep.",
+ "_exclude": [
+  "File:1913-1914 basketball game, no. 38, Vassar College, May 1913 LCCN2013646085.jpg",
+  "File:1925 Penn State Nittany Lions football varsity squad.jpg",
+  "File:1940 Census Enumeration District Descriptions - Pennsylvania - Luzerne County - ED 40-115, ED 40-116, ED 40-117, ED 40-118 - NARA - 5858383.jpg",
+  "File:197 pound NCAA collegiate wrestling match between Thomas Dineen (SDSU) vs. Brian Burburija (USAFA) 2025-01-18 (54290936132).jpg",
+  "File:197 pound NCAA collegiate wrestling match between Thomas Dineen (SDSU) vs. Brian Burburija (USAFA) 2025-01-18 (54292068488).jpg",
+  "File:2024-09-04 15 27 34 \"Welcome to Ferguson Township\" sign along northbound Pennsylvania State Route 26 as it crosses Tussey Mountain and enters Ferguson Township, Centre County from Jackson Township, Huntingdon County in Pennsylvania.jpg",
+  "File:Allen Street Hardware, Buffalo, New York - Bastille Day 2019.jpg",
+  "File:Amerks Alumni at 2011 Home Opener.jpg",
+  "File:Arlington State College Library, students studying (10010394).jpg",
+  "File:Armed Forces Indoor Volleyball Tournament 130508-F-EX835-722.jpg",
+  "File:Azadi Indoor Stadium 2.jpg",
+  "File:Azadi Indoor Stadium 4.jpg",
+  "File:Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg",
+  "File:Brown v Columbia basketball game.jpg",
+  "File:CalOldMain.JPG",
+  "File:Colby College goal in January 17, 2009 men's ice hockey game against Middlebury College (3227700424).jpg",
+  "File:First game of intercollegiate ice hockey plaque.jpg",
+  "File:Gov. Wolf Recognizes Nurses at Penn State Health Milton S. Hershey Medical Center National Nurses Week Event (40839623853).jpg",
+  "File:Gov. Wolf Recognizes Nurses at Penn State Health Milton S. Hershey Medical Center National Nurses Week Event (46889568355).jpg",
+  "File:Grey squirrel in snow.jpg",
+  "File:Hall of Rendall - Dovecot and cows - geograph.org.uk - 8186436.jpg",
+  "File:Harvard Pep band at basketball game.jpg",
+  "File:Horn & Hardart Philadelphia One East Penn Square 1978.jpg",
+  "File:Informal Meeting of Ministers Responsible for Competitiveness (Industry) Handshake (39119244335).jpg",
+  "File:Informal meeting of environment ministers. Handshake Siim Kiisler and Archie Young (35104353913).jpg",
+  "File:Lecture hall 2, Henan University of Chinese Medicine.jpg",
+  "File:M&NJ locomotive 2174 at Campbell Hall station.jpg",
+  "File:MSU Billings, Parking Garage, 2025.jpg",
+  "File:Marie Stopes in her laboratory, 1904 - Restoration.jpg",
+  "File:More than 800 students graduate from Bagong Silang Elementary School in their togas in Caloocan City on July 8, 2022 (55416).jpg",
+  "File:Mortarboards, away! (9739307).jpg",
+  "File:Ohio University Lecture Hall.jpg",
+  "File:Old Main Penn State.png",
+  "File:Old main 1880s.jpg",
+  "File:Penn State Football vs Penn 1911.png",
+  "File:Penn State Lioness returns to Inspire Future STEM Airmen 10109450.jpg",
+  "File:Penn State Nittany Lions starters vs. Georgia Tech, 1924.jpg",
+  "File:Penn berks athletics mark.png",
+  "File:Pregame, University of Arizona Wildcats vs. University of Nevada Wolf Pack, Mackay Stadium, Reno, Nevada (21186053639).jpg",
+  "File:Pregame, University of Arizona Wildcats vs. University of Nevada Wolf Pack, Mackay Stadium, Reno, Nevada (21372968025).jpg",
+  "File:STEM Career Fair (30412112410).jpg",
+  "File:STEM Career Fair (30624254501).jpg",
+  "File:STEM Career Fair (30675907756).jpg",
+  "File:Sias Library - Students Studying 2017.jpg",
+  "File:Spectators at Ralph Wilson Stadium 11-16-08.JPG",
+  "File:Swift Observatory rendering back alpha (SVS13926).png",
+  "File:University of Pennsylvania Walnut Street.jpg",
+  "File:WPSE Money Radio.png",
+  "File:Gov. Wolf Recognizes Nurses at Penn State Health Milton S. Hershey Medical Center National Nurses Week Event (33928946708).jpg",
+  "File:Gov. Wolf Recognizes Nurses at Penn State Health Milton S. Hershey Medical Center National Nurses Week Event (40839603613).jpg"
+ ],
+ "happy-valley-ledger": [
+  {
+   "q": "Beaver Stadium",
+   "tags": [
+    "football",
+    "stadium",
+    "game"
+   ],
+   "n": 5
+  },
+  {
+   "q": "Penn State Nittany Lions football",
+   "tags": [
+    "football",
+    "game",
+    "bowl",
+    "nfl",
+    "draft",
+    "quarterback"
+   ],
+   "n": 6
+  },
+  {
+   "q": "Penn State White Out",
+   "tags": [
+    "football",
+    "crowd",
+    "fans"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Blue Band",
+   "tags": [
+    "football",
+    "band",
+    "game"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Nittany Lion mascot",
+   "tags": [
+    "mascot",
+    "fans"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Bryce Jordan Center",
+   "tags": [
+    "basketball",
+    "arena"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State Nittany Lions basketball",
+   "tags": [
+    "basketball",
+    "men",
+    "women"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Rec Hall Penn State",
+   "tags": [
+    "volleyball",
+    "wrestling",
+    "gymnastics",
+    "arena"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State wrestling",
+   "tags": [
+    "wrestling",
+    "match"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Penn State volleyball",
+   "tags": [
+    "volleyball",
+    "ncaa",
+    "tournament"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Pegula Ice Arena",
+   "tags": [
+    "hockey",
+    "ice",
+    "arena"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State hockey",
+   "tags": [
+    "hockey",
+    "ice"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Jeffrey Field Penn State",
+   "tags": [
+    "soccer",
+    "field"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Medlar Field Lubrano Park",
+   "tags": [
+    "baseball",
+    "field"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State lacrosse",
+   "tags": [
+    "lacrosse"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State softball",
+   "tags": [
+    "softball"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State vs. Michigan football",
+   "tags": [
+    "football",
+    "game",
+    "big",
+    "ten"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Penn State Ohio State football",
+   "tags": [
+    "football",
+    "game",
+    "big",
+    "ten"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State Nittany Lions football Beaver Stadium game",
+   "tags": [
+    "football",
+    "game",
+    "fans"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State women's volleyball",
+   "tags": [
+    "volleyball",
+    "ncaa",
+    "tournament",
+    "final",
+    "four"
+   ],
+   "n": 3
+  }
+ ],
+ "old-main-record": [
+  {
+   "q": "Old Main Pennsylvania State University",
+   "tags": [
+    "administration",
+    "president",
+    "trustees",
+    "university",
+    "budget"
+   ],
+   "n": 5
+  },
+  {
+   "q": "Penn State University Park campus",
+   "tags": [
+    "campus",
+    "university"
+   ],
+   "n": 5
+  },
+  {
+   "q": "Penn State Behrend",
+   "tags": [
+    "behrend",
+    "erie",
+    "campus",
+    "campuses"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Altoona",
+   "tags": [
+    "altoona",
+    "campus",
+    "campuses"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Harrisburg",
+   "tags": [
+    "harrisburg",
+    "campus",
+    "campuses"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Berks",
+   "tags": [
+    "berks",
+    "reading",
+    "campus",
+    "campuses"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Abington",
+   "tags": [
+    "abington",
+    "campus",
+    "campuses"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Brandywine",
+   "tags": [
+    "brandywine",
+    "campus",
+    "campuses"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Hazleton",
+   "tags": [
+    "hazleton",
+    "campus",
+    "campuses",
+    "closing"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Wilkes-Barre",
+   "tags": [
+    "wilkes",
+    "barre",
+    "campus",
+    "campuses",
+    "closing"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Mont Alto",
+   "tags": [
+    "mont",
+    "alto",
+    "campus",
+    "campuses"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Dickinson Law",
+   "tags": [
+    "law",
+    "school",
+    "carlisle"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Pennsylvania State Capitol",
+   "tags": [
+    "state",
+    "budget",
+    "funding",
+    "legislature",
+    "lawmakers",
+    "governor",
+    "shapiro",
+    "appropriation"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Centre County Courthouse Bellefonte",
+   "tags": [
+    "county",
+    "court",
+    "commissioners",
+    "tax",
+    "centre"
+   ],
+   "n": 2
+  },
+  {
+   "q": "State College Pennsylvania",
+   "tags": [
+    "borough",
+    "town",
+    "council",
+    "state",
+    "college",
+    "local"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Allen Street State College",
+   "tags": [
+    "borough",
+    "downtown",
+    "business"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Willard Building Penn State",
+   "tags": [
+    "campus",
+    "building"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Sackett Building Penn State",
+   "tags": [
+    "campus",
+    "building"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Mount Nittany",
+   "tags": [
+    "nittany",
+    "valley",
+    "region",
+    "community"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Health Milton S. Hershey Medical Center",
+   "tags": [
+    "health",
+    "hospital",
+    "insurance",
+    "employees",
+    "benefits"
+   ],
+   "n": 2
+  }
+ ],
+ "nittany-notebook": [
+  {
+   "q": "HUB Robeson Center",
+   "tags": [
+    "students",
+    "hub",
+    "clubs",
+    "events",
+    "union"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Pattee Library",
+   "tags": [
+    "library",
+    "libraries",
+    "books",
+    "study",
+    "finals"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Paterno Library",
+   "tags": [
+    "library",
+    "libraries",
+    "books",
+    "study"
+   ],
+   "n": 2
+  },
+  {
+   "q": "THON Penn State dance marathon",
+   "tags": [
+    "thon",
+    "dance",
+    "marathon",
+    "fundraiser",
+    "charity"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Pollock Halls Penn State",
+   "tags": [
+    "housing",
+    "dorm",
+    "residence",
+    "halls"
+   ],
+   "n": 2
+  },
+  {
+   "q": "West Halls Penn State",
+   "tags": [
+    "housing",
+    "dorm",
+    "residence",
+    "halls"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State students campus",
+   "tags": [
+    "students",
+    "campus",
+    "class",
+    "semester"
+   ],
+   "n": 4
+  },
+  {
+   "q": "Nittany Lion Shrine",
+   "tags": [
+    "tradition",
+    "lion",
+    "shrine",
+    "photo",
+    "graduation"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State Arboretum",
+   "tags": [
+    "arboretum",
+    "garden",
+    "walk",
+    "outdoors",
+    "break"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Penn State campus snow",
+   "tags": [
+    "winter",
+    "snow",
+    "break",
+    "weather"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Berkey Creamery",
+   "tags": [
+    "creamery",
+    "ice",
+    "cream",
+    "food"
+   ],
+   "n": 2
+  },
+  {
+   "q": "CATA bus State College",
+   "tags": [
+    "bus",
+    "transit",
+    "cata",
+    "parking",
+    "commute",
+    "shuttle"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Eisenhower Auditorium",
+   "tags": [
+    "concert",
+    "show",
+    "arts",
+    "performance",
+    "commencement"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Schwab Auditorium",
+   "tags": [
+    "concert",
+    "show",
+    "arts",
+    "performance",
+    "theater"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Palmer Museum of Art",
+   "tags": [
+    "museum",
+    "art",
+    "exhibit",
+    "arts"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State commencement",
+   "tags": [
+    "commencement",
+    "graduation",
+    "graduates",
+    "diplomas"
+   ],
+   "n": 2
+  },
+  {
+   "q": "parking garage",
+   "tags": [
+    "parking",
+    "permits",
+    "deck",
+    "cars"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Pollock Commons Penn State",
+   "tags": [
+    "dining",
+    "food",
+    "housing",
+    "meal"
+   ],
+   "n": 1
+  }
+ ],
+ "allen-street-social": [
+  {
+   "q": "Downtown State College PA",
+   "tags": [
+    "downtown",
+    "shops",
+    "restaurants"
+   ],
+   "n": 4
+  },
+  {
+   "q": "College Avenue State College",
+   "tags": [
+    "college",
+    "avenue",
+    "downtown",
+    "opening",
+    "restaurant"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Allen Street State College",
+   "tags": [
+    "allen",
+    "street",
+    "downtown",
+    "nightlife",
+    "bars"
+   ],
+   "n": 3
+  },
+  {
+   "q": "State Theatre State College",
+   "tags": [
+    "theatre",
+    "theater",
+    "movies",
+    "show",
+    "concert",
+    "film"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Berkey Creamery",
+   "tags": [
+    "creamery",
+    "ice",
+    "cream",
+    "dessert"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Tussey Mountain",
+   "tags": [
+    "ski",
+    "skiing",
+    "winter",
+    "outdoors",
+    "concert"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Bellefonte Pennsylvania",
+   "tags": [
+    "bellefonte",
+    "day",
+    "trip",
+    "victorian",
+    "weekend"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Boalsburg Pennsylvania",
+   "tags": [
+    "boalsburg",
+    "village",
+    "weekend"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Rothrock State Forest",
+   "tags": [
+    "hike",
+    "hiking",
+    "outdoors",
+    "forest",
+    "trail"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penns Cave",
+   "tags": [
+    "cave",
+    "outdoors",
+    "trip"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Centre County Pennsylvania farm",
+   "tags": [
+    "farm",
+    "farmers",
+    "market",
+    "local"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State tailgate",
+   "tags": [
+    "tailgate",
+    "game",
+    "day",
+    "football",
+    "parking"
+   ],
+   "n": 2
+  },
+  {
+   "q": "fried chicken",
+   "tags": [
+    "chicken",
+    "fried",
+    "hot",
+    "popeyes",
+    "food",
+    "restaurant",
+    "opening"
+   ],
+   "n": 3
+  },
+  {
+   "q": "pizza slice",
+   "tags": [
+    "pizza",
+    "food",
+    "restaurant",
+    "late",
+    "night"
+   ],
+   "n": 2
+  },
+  {
+   "q": "coffee shop latte",
+   "tags": [
+    "coffee",
+    "cafe",
+    "study",
+    "breakfast"
+   ],
+   "n": 3
+  },
+  {
+   "q": "craft beer taps brewery",
+   "tags": [
+    "beer",
+    "brewery",
+    "bar",
+    "bars",
+    "drinks",
+    "nightlife"
+   ],
+   "n": 3
+  },
+  {
+   "q": "cheeseburger fries",
+   "tags": [
+    "burger",
+    "burgers",
+    "food",
+    "restaurant",
+    "fast",
+    "diner"
+   ],
+   "n": 2
+  },
+  {
+   "q": "ramen bowl",
+   "tags": [
+    "ramen",
+    "noodles",
+    "asian",
+    "food",
+    "restaurant",
+    "soup"
+   ],
+   "n": 2
+  },
+  {
+   "q": "tacos",
+   "tags": [
+    "tacos",
+    "mexican",
+    "food",
+    "restaurant"
+   ],
+   "n": 2
+  },
+  {
+   "q": "bubble tea",
+   "tags": [
+    "tea",
+    "boba",
+    "bubble",
+    "drinks",
+    "dessert"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Indian curry dish",
+   "tags": [
+    "indian",
+    "curry",
+    "tikka",
+    "food",
+    "restaurant"
+   ],
+   "n": 1
+  },
+  {
+   "q": "fireworks new year",
+   "tags": [
+    "new",
+    "year",
+    "years",
+    "eve",
+    "night",
+    "first",
+    "fireworks",
+    "celebration"
+   ],
+   "n": 2
+  },
+  {
+   "q": "ice sculpture",
+   "tags": [
+    "ice",
+    "sculpture",
+    "sculptures",
+    "first",
+    "night",
+    "winter"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Christmas lights town street",
+   "tags": [
+    "holiday",
+    "holidays",
+    "christmas",
+    "lights",
+    "winter",
+    "december"
+   ],
+   "n": 2
+  },
+  {
+   "q": "live music bar stage",
+   "tags": [
+    "live",
+    "music",
+    "band",
+    "concert",
+    "show",
+    "nightlife"
+   ],
+   "n": 2
+  }
+ ],
+ "lab-and-ladder": [
+  {
+   "q": "Millennium Science Complex",
+   "tags": [
+    "materials",
+    "science",
+    "lab",
+    "research"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Huck Life Sciences Building",
+   "tags": [
+    "biology",
+    "life",
+    "sciences",
+    "research"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Westgate Building Penn State",
+   "tags": [
+    "computing",
+    "information",
+    "technology",
+    "ai",
+    "engineering"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Health Milton S. Hershey Medical Center",
+   "tags": [
+    "health",
+    "medicine",
+    "medical",
+    "hospital",
+    "clinicians",
+    "patients"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Breazeale Reactor",
+   "tags": [
+    "nuclear",
+    "reactor",
+    "energy"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Innovation Park",
+   "tags": [
+    "startup",
+    "startups",
+    "innovation",
+    "business",
+    "industry"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Ag Progress Days",
+   "tags": [
+    "agriculture",
+    "farm",
+    "crops",
+    "farming"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Osmond Laboratory Penn State",
+   "tags": [
+    "physics",
+    "science",
+    "lab"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Davey Laboratory",
+   "tags": [
+    "astronomy",
+    "physics",
+    "science",
+    "lab"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Pittsburgh skyline",
+   "tags": [
+    "pittsburgh",
+    "city",
+    "employers",
+    "jobs"
+   ],
+   "n": 3
+  },
+  {
+   "q": "Philadelphia skyline",
+   "tags": [
+    "philadelphia",
+    "city",
+    "employers",
+    "jobs"
+   ],
+   "n": 2
+  },
+  {
+   "q": "laboratory pipette scientist",
+   "tags": [
+    "lab",
+    "laboratory",
+    "study",
+    "research",
+    "scientists",
+    "experiment"
+   ],
+   "n": 3
+  },
+  {
+   "q": "microscope laboratory",
+   "tags": [
+    "microscope",
+    "cells",
+    "biology",
+    "study",
+    "research"
+   ],
+   "n": 3
+  },
+  {
+   "q": "electron micrograph cells",
+   "tags": [
+    "cells",
+    "cell",
+    "immune",
+    "bacteria",
+    "protein",
+    "gut",
+    "mouse"
+   ],
+   "n": 3
+  },
+  {
+   "q": "laboratory mouse",
+   "tags": [
+    "mouse",
+    "mice",
+    "study",
+    "animal"
+   ],
+   "n": 2
+  },
+  {
+   "q": "DNA double helix",
+   "tags": [
+    "dna",
+    "genetics",
+    "gene",
+    "genome",
+    "protein"
+   ],
+   "n": 2
+  },
+  {
+   "q": "honey bee flower",
+   "tags": [
+    "bees",
+    "bee",
+    "pollinators",
+    "pollination",
+    "crops",
+    "insects"
+   ],
+   "n": 2
+  },
+  {
+   "q": "solar panels field",
+   "tags": [
+    "solar",
+    "energy",
+    "climate",
+    "renewable",
+    "power"
+   ],
+   "n": 2
+  },
+  {
+   "q": "wind turbines",
+   "tags": [
+    "wind",
+    "energy",
+    "climate",
+    "renewable"
+   ],
+   "n": 2
+  },
+  {
+   "q": "industrial robot arm",
+   "tags": [
+    "robot",
+    "robotics",
+    "ai",
+    "automation",
+    "engineering",
+    "manufacturing"
+   ],
+   "n": 2
+  },
+  {
+   "q": "computer server room",
+   "tags": [
+    "computing",
+    "data",
+    "ai",
+    "supercomputer",
+    "cyber"
+   ],
+   "n": 2
+  },
+  {
+   "q": "corn field Pennsylvania",
+   "tags": [
+    "crops",
+    "corn",
+    "agriculture",
+    "yields",
+    "farm"
+   ],
+   "n": 2
+  },
+  {
+   "q": "Penn State Nittany Lion Inn",
+   "tags": [
+    "alumni",
+    "event",
+    "conference"
+   ],
+   "n": 1
+  },
+  {
+   "q": "Penn State Thomas Building",
+   "tags": [
+    "research",
+    "campus",
+    "science"
+   ],
+   "n": 1
+  },
+  {
+   "q": "TRIGA reactor",
+   "tags": [
+    "nuclear",
+    "reactor",
+    "fuel",
+    "energy",
+    "breazeale"
+   ],
+   "n": 2
+  }
+ ]
+}

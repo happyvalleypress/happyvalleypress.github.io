@@ -19,7 +19,7 @@ BASE = os.environ.get("SITE_BASE_URL", SITE["base_url"]).rstrip("/")          # 
 PATH = SITE.get("base_path", "").rstrip("/")  # e.g. "" or "/repo-name"
 NET = SITE["network_name"]
 sys.path.insert(0, str(ROOT / "build"))
-import brands, photos as photolib
+import brands, ig_order, photos as photolib
 PINS = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
@@ -50,20 +50,27 @@ def load_photo(path):
         return None
 
 
-def attach_photo(p, a, dest_dir, used):
+def attach_photo(p, a, dest_dir, history):
     """Finds an openly licensed photo for an article, saves photo.jpg + card.jpg next to it and
     returns (local path, public metadata) or (None, None)."""
     try:
-        info = photolib.resolve(a, p, PINS, used)
+        info = (photolib.resolve(a, p, PINS, set()) if a["id"] == "_house"
+                else photolib.pick(a, p, PINS, history))
     except Exception as err:
         print(f"photo lookup failed for {a.get('id')}: {err}")
         info = None
-    if not info:
-        return None, None
     dest = dest_dir / "photo.jpg"
-    if not photolib.download(info, dest):
+    for _ in range(3):  # a failed download (Commons rate limits) moves on to the next best photo
+        if not info:
+            return None, None
+        if photolib.download(info, dest):
+            break
+        if a["id"] == "_house":
+            return None, None
+        history = {**history, info["file"]: [a["date"]]}
+        info = photolib.pick(a, p, PINS, history)
+    else:
         return None, None
-    used.add(info["file"])
     from PIL import Image
     im = Image.open(dest)
     card = im.copy(); card.thumbnail((720, 720)); card.save(dest_dir / "card.jpg", "JPEG", quality=80, progressive=True)
@@ -380,22 +387,29 @@ def main():
     papers = SITE["papers"]
     photo_files = {}  # (slug, id) -> local photo path
     for p in papers:
+        arts = json.loads((ROOT / "papers" / p["slug"] / "articles.json").read_text())
+        p["articles"] = sorted(arts, key=lambda a: a["date"], reverse=True)
+    # Photos are chosen oldest story first across all papers, so each day avoids every photo
+    # used in the weeks before it (any paper) and the daily carousel never looks like yesterday's.
+    history = {}  # Commons file -> dates used
+    queue = [(p, a) for p in papers for a in p["articles"]]
+    queue.sort(key=lambda x: (x[1]["date"], papers.index(x[0])))
+    for p, a in queue:
+        path, meta = attach_photo(p, a, OUT / p["slug"] / a["id"], history)
+        if meta:
+            a["photo"] = meta
+            photo_files[(p["slug"], a["id"])] = path
+            history.setdefault(meta["file"], []).append(a["date"])
+
+    for p in papers:
         src = ROOT / "papers" / p["slug"]
         template = (src / "index.html").read_text()
-        arts = json.loads((src / "articles.json").read_text())
-        arts = sorted(arts, key=lambda a: a["date"], reverse=True)
-        p["articles"] = arts
+        arts = p["articles"]
         d = OUT / p["slug"]
-        d.mkdir()
-        used = set()
-        for a in arts:
-            path, meta = attach_photo(p, a, d / a["id"], used)
-            if meta:
-                a["photo"] = meta
-                photo_files[(p["slug"], a["id"])] = path
+        d.mkdir(exist_ok=True)
         (d / "articles.json").write_text(json.dumps(arts, ensure_ascii=False, indent=1))
         # paper-level share image
-        house_path, house = attach_photo(p, {"id": "_house", "section": None, "headline": p["name"]}, d / "_house", set())
+        house_path, house = attach_photo(p, {"id": "_house", "section": None, "headline": p["name"]}, d / "_house", {})
         brands.og_card(p, {"headline": p["tagline"], "section": p["beat"], "date": arts[0]["date"] if arts else "2026-01-01"},
                        load_photo(house_path), house, d / "og.jpg", kicker="New every morning at 7 a.m. ET")
         feed = url(p["slug"] + "/feed.xml")
@@ -418,30 +432,64 @@ def main():
         (d / "feed.xml").write_text(rss([(p, a) for a in arts[:30]], p["name"], url(p["slug"] + "/"), p["description"], feed))
 
     everything.sort(key=lambda x: x[1]["date"], reverse=True)
-    # Instagram daily package: cover + one slide per paper (newest article of that day)
-    days = sorted({a["date"] for _, a in everything}, reverse=True)[:3]
-    ig_index = {}
-    for day in days:
+    # Instagram daily package: one slide per paper (newest article of that day) + the newsstand
+    # summary. ig_order picks the lead story and where the summary goes, so the grid varies.
+    all_days = sorted({a["date"] for _, a in everything}, reverse=True)
+    days_items = {}
+    for day in all_days[:14]:
         seen, items = set(), []
         for p, a in everything:
             if a["date"] == day and p["slug"] not in seen and not a.get("no_social"):
                 seen.add(p["slug"]); items.append((p, a))
-        items.sort(key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
         if items:
-            brands.ig_cover(day, items, [load_photo(photo_files.get((p["slug"], a["id"]))) for p, a in items], OUT / "ig" / f"{day}.jpg")
-            ig_index[day] = {"cover": url(f"ig/{day}.jpg"),
-                             "items": [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
-                                        "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
-                                        "photo_credit": (f'{a["photo"]["author"]} ({a["photo"]["license"]}, Wikimedia Commons)' if a.get("photo") else ""),
-                                        "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')} for p, a in items]}
+            days_items[day] = items
+    ig_plan = ig_order.plan(days_items)
+    days = all_days[:3]
+    ig_index = {}
+    from instagram import caption as ig_caption
+    for day in days:
+        if day not in ig_plan:
+            continue
+        pl = ig_plan[day]
+        # the summary keeps the papers' usual order; the carousel uses the planned order
+        items = sorted(days_items[day], key=lambda x: [q["slug"] for q in papers].index(x[0]["slug"]))
+        brands.ig_cover(day, items, [load_photo(photo_files.get((p["slug"], a["id"]))) for p, a in items], OUT / "ig" / f"{day}.jpg")
+        story_items = [{"paper": p["name"], "slug": p["slug"], "id": a["id"], "headline": a["headline"],
+                        "dek": a.get("dek", ""), "section": a.get("section", ""), "sponsored": bool(a.get("sponsored")),
+                        "photo_credit": (f'{a["photo"]["author"]} ({a["photo"]["license"]}, Wikimedia Commons)' if a.get("photo") else ""),
+                        "image": url(f'{p["slug"]}/{a["id"]}/ig.jpg'), "url": url(f'{p["slug"]}/{a["id"]}/')}
+                       for p, a in pl["stories"]]
+        slides = [{"kind": "story", "slug": it["slug"], "label": it["paper"], "image": it["image"],
+                   "src": f'{it["slug"]}/{it["id"]}/ig.jpg'} for it in story_items]
+        slides.insert(pl["summary_pos"] - 1, {"kind": "summary", "slug": "portada", "label": "Resumen (portada con los 5 periódicos)",
+                                              "image": url(f"ig/{day}.jpg"), "src": f"ig/{day}.jpg"})
+        for i, sl in enumerate(slides, 1):
+            sl["n"] = i
+            sl["file"] = f'{i}-{sl["slug"]}.jpg'
+        cap = ig_caption(day, story_items)
+        orden = "; ".join(f'{sl["n"]} = {sl["label"]}' for sl in slides)
+        agent = (f"Publica en Instagram @happyvalleypress un carrusel con las {len(slides)} imágenes adjuntas, "
+                 f"en este orden exacto (por el número del nombre de archivo): {orden}. "
+                 "No cambies el orden ni pongas otra imagen primero. Usa esta descripción:\n\n" + cap)
+        ig_index[day] = {"cover": url(f"ig/{day}.jpg"), "items": story_items, "slides": slides,
+                         "lead": story_items[0]["slug"], "summary_position": pl["summary_pos"],
+                         "scores": pl["scores"], "caption": cap, "agent_text": agent}
+        # ready-to-send kit: numbered images in carousel order + caption + agent block
+        kit = OUT / "ig" / day
+        kit.mkdir(parents=True, exist_ok=True)
+        for sl in slides:
+            shutil.copyfile(OUT / sl["src"], kit / sl["file"])
+        (kit / "texto.txt").write_text(cap + "\n")
+        (kit / "agente.txt").write_text(agent + "\n")
     (OUT / "ig").mkdir(exist_ok=True)
     (OUT / "ig" / "index.json").write_text(json.dumps(ig_index, indent=1))
-    from instagram import caption as ig_caption
     blocks = []
     for day, pkg in ig_index.items():
-        imgs = [pkg["cover"]] + [it["image"] for it in pkg["items"]]
-        cap = ig_caption(day, pkg["items"], tag=False)
-        blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
+        imgs = [sl["image"] for sl in pkg["slides"]]
+        cap = pkg["caption"]
+        order = " · ".join(f'{sl["n"]}. {sl["label"]}' for sl in pkg["slides"])
+        blocks.append(f'<section><h2>{e(day)}</h2><p>1. Long-press each image and save it (in this order). 2. Copy the caption. 3. Post as one carousel on @happyvalleypress.</p>'
+                      f'<p>Order: {e(order)}</p>'
                       f'<div class="imgs">' + "".join(f'<a href="{e(u)}" download><img src="{e(u)}" alt="slide {i+1}"></a>' for i, u in enumerate(imgs)) + '</div>'
                       f'<textarea id="c-{e(day)}" rows="14">{e(cap)}</textarea>'
                       f'<button onclick="navigator.clipboard.writeText(document.getElementById(\'c-{e(day)}\').value).then(()=>this.textContent=\'Copied!\')">Copy caption</button></section>')
