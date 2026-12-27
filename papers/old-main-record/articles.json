@@ -1,5 +1,151 @@
 [
  {
+  "id": "2026-12-27-centre-region-fire-director",
+  "date": "2026-12-27",
+  "section": "State College",
+  "headline": "Centre Region's fire program changes leaders Dec. 31 after calls jumped nearly 19% in 2025",
+  "dek": "Shawn Kauffman retires Thursday, and former Scranton chief John Judge takes over a mostly volunteer service that answered 1,697 incidents last year, including 79 at Penn State.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "The person in charge of fire protection for State College, Penn State's University Park campus and most of the surrounding townships retires Thursday, Dec. 31. Shawn Kauffman has led the Centre Region fire program since 2023. His successor, former Scranton fire chief John Judge, has been working beside him since Nov. 23, StateCollege.com reported Saturday.",
+   "Judge inherits a busier service. The program responded to 1,697 incidents in 2025, up 18.75% from the year before, according to its annual report. When Kauffman was appointed in 2023, StateCollege.com put the typical load at about 1,200 a year.",
+   "## What the job covers",
+   "The director works for the Centre Region Council of Governments, the body through which local municipalities share services. The post oversees the Alpha Fire Company, the fire marshal's office and the regional hazardous materials team.",
+   "Together they protect about 93,000 people across 104 square miles: State College Borough, College, Ferguson and Patton townships, and southern Benner Township. Alpha also provides automatic mutual aid in Harris and Halfmoon townships.",
+   "The borough alone accounted for 769 of last year's incidents, or about 45%. Penn State is counted separately in the report, with 79.",
+   "## Most calls are not fires",
+   "Fires and fire investigations made up 7% of incidents in 2025. The largest category, at 32%, was \"good intent\" calls, a term fire services generally use when someone reports a problem in good faith and no emergency is found. False alarms were another 28%.",
+   "Part of last year's jump had specific causes. The report counts 86 incidents from an April windstorm and about 30 new cardiac arrest medical assists. Those explain fewer than half of the added incidents, by the Record's calculation.",
+   "The report describes a \"mostly volunteer fire department\" with between 95 and 105 active volunteers. Time on duty is growing: shift hours rose by 8,974 in 2025 to 94,061. Training hours grew 25% to 13,299.",
+   "## Who is leaving, and who is arriving",
+   "Kauffman, a lifelong Patton Township resident, began as a junior member of the Boalsburg Fire Company in 1986 and joined Alpha two years later as a Penn State undergraduate. He went to work for the council of governments in 1998 and became the region's first full-time emergency management coordinator in 2008.",
+   "College and Patton townships honored him with proclamations this month. His son, Patton Township police officer Michael Kauffman, read the one from the Patton supervisors on Dec. 9. \"Under his leadership, the program undertook strategic planning and welcomed its first paid firefighters,\" he said, according to StateCollege.com.",
+   "Judge spent nearly 25 years with the Scranton Fire Department and was named chief in 2020. He oversaw 141 personnel at seven stations there. He was one of four candidates who reached longer interviews with council staff, consultants and Alpha volunteers, and one of three who advanced to a daylong assessment.",
+   "The new role differs from the old one. Scranton has a large city department, while the Centre Region depends on volunteers working alongside career staff. Ben Estell, the council's executive director, told StateCollege.com that Judge showed \"a collaborative leadership style, strong administrative experience\" and a commitment to that combined model.",
+   "## What residents pay",
+   "Municipalities finance the program through the council of governments, so its costs reach residents through local taxes. The annual report shows about $2.19 million for operations and $693,000 for capital needs in 2026. Combined, that is about 8% more than in 2025.",
+   "College Township has tied part of its 2027 tax increase directly to this service. Of the 0.65 mills it added, 0.29 mills will go to its fire protection fund, StateCollege.com reported.",
+   "## What to watch",
+   "The 2026 incident total will show whether last year's jump was a one-time spike or a new normal. The other number to follow is the volunteer count, because it shapes how much paid staffing the region may need. The reports the Record reviewed did not describe Judge's plans for either."
+  ],
+  "graphic": {
+   "left": {
+    "name": "1,697",
+    "note": "Incidents the Centre Region fire program answered in 2025"
+   },
+   "mid": "for",
+   "right": {
+    "name": "93,000",
+    "note": "People served across 104 square miles"
+   },
+   "facts": [
+    [
+     "Increase from 2024",
+     "18.75%"
+    ],
+    [
+     "Active volunteers",
+     "95 to 105"
+    ],
+    [
+     "Shift hours, 2025",
+     "94,061"
+    ],
+    [
+     "Share that were fires or investigations",
+     "7%"
+    ],
+    [
+     "Leadership change",
+     "Dec. 31, 2026"
+    ]
+   ],
+   "barsTitle": "Incidents by location, 2025",
+   "bars": [
+    {
+     "k": "State College Borough",
+     "v": 769
+    },
+    {
+     "k": "Ferguson Township",
+     "v": 262
+    },
+    {
+     "k": "Patton Township",
+     "v": 254
+    },
+    {
+     "k": "College Township",
+     "v": 231
+    },
+    {
+     "k": "Mutual aid",
+     "v": 85
+    },
+    {
+     "k": "Penn State",
+     "v": 79
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Airbnb listings may help flag eviction risk",
+    "text": "A model using Airbnb data identified areas at high risk of eviction where court records are hard to get, a team including Penn State researchers found. The number of listings was the most useful signal, the university said.",
+    "source": "https://www.psu.edu/news/research/story/airbnb-data-may-help-predict-evictions-researchers-find"
+   },
+   {
+    "title": "Penn State heads to the Farm Show Jan. 9-16",
+    "text": "The university will bring an AI-powered Extension tool, a virtual solar array tour and a milking demonstration to Harrisburg. Admission is free and parking is $15. The agriculture dean will co-host a town hall Jan. 12.",
+    "source": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com via NewsBreak, \"Retiring Centre Region Fire Director Recognized for Decades of Service,\" Dec. 26, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5091903989672-retiring-centre-region-fire-director-recognized-for-decades-of-service"
+   },
+   {
+    "name": "Centre Region Council of Governments, regional fire protection program, 2025 Annual Report",
+    "url": "https://www.crcog.net/uploads/dm/8050/12__2025_Annual_Report.pdf"
+   },
+   {
+    "name": "StateCollege.com, \"Scranton Fire Chief Named Next Centre Region Fire Director,\" September 2026",
+    "url": "https://www.statecollege.com/articles/local-news/scranton-fire-chief-named-next-centre-region-fire-director/"
+   },
+   {
+    "name": "WVIA News via WPSU, \"Scranton Fire Chief Judge retiring to take position leading State College area fire protection agency,\" Sept. 28, 2026",
+    "url": "https://radio.wpsu.org/2026-09-28/scranton-fire-chief-judge-retiring-to-take-position-leading-state-college-area-fire-protection-agency"
+   },
+   {
+    "name": "StateCollege.com, \"Kauffman Named Centre Region Fire Director,\" Sept. 3, 2023",
+    "url": "https://www.statecollege.com/articles/local-news/kauffman-named-centre-region-fire-director/"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak, \"4 Centre Region Municipalities Increase Real Estate Taxes for 2027,\" Dec. 24, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5088608603651-4-centre-region-municipalities-increase-real-estate-taxes-for-2027"
+   },
+   {
+    "name": "Penn State News, \"Airbnb data may help predict evictions, researchers find,\" Dec. 15, 2026",
+    "url": "https://www.psu.edu/news/research/story/airbnb-data-may-help-predict-evictions-researchers-find"
+   },
+   {
+    "name": "Penn State News, \"Penn State to showcase agricultural innovations at 2027 Pennsylvania Farm Show,\" Dec. 16, 2026",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/penn-state-showcase-agricultural-innovations-2027-pennsylvania-farm"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Alpha Fire Company State College",
+    "State College Pennsylvania downtown",
+    "State College borough"
+   ],
+   "alt": "A view of State College, Pennsylvania",
+   "caption": "State College, Pennsylvania, part of the area served by the Centre Region fire program (file photo)."
+  }
+ },
+ {
   "id": "2026-12-26-scasd-school-tax-exception",
   "date": "2026-12-26",
   "section": "State College",

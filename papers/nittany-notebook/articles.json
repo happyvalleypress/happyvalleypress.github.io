@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-27-student-health-insurance-spring-jan-19",
+  "date": "2026-12-27",
+  "section": "Campus Life",
+  "headline": "Penn State's student health plan is open for spring sign-ups until Jan. 19",
+  "dek": "Fall-only coverage ends Thursday, Dec. 31, and spring/summer coverage costs undergraduates $2,679, so break is the time to check what insurance you will have in January.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "If you bought Penn State's student health insurance for the fall semester only, that coverage ends Thursday, Dec. 31. Enrollment for spring and summer is open now through Tuesday, Jan. 19, on LionPATH for most students. If you are covered some other way, this is still a good week to confirm that your plan will be active when classes start Jan. 11.",
+   "The plan is called SHIP, short for Student Health Insurance Plan. It is offered at every Penn State campus except World Campus.",
+   "## What it costs",
+   "Spring/summer coverage is $2,679 for an undergraduate and $3,250 for a graduate or law student. The full-year undergraduate price is $4,365, up $747 from last year. When Penn State announced the rates in July, it said the changes \"reflect the sustained rise in healthcare and prescription drug costs across the country.\"",
+   "Graduate assistants, fellows and trainees pay far less, about $650 for spring/summer, because the university covers 80% of the premium. They enroll through Workday, not LionPATH.",
+   "For undergraduates, the premium is due when you enroll, by credit card or e-check. International students are billed through LionPATH instead.",
+   "## Who can sign up",
+   "Undergraduates need at least six in-person credits. Graduate students generally need four in-person credits or certain 600-level courses. You must also actively attend classes for the first 31 days of coverage.",
+   "If you already chose the annual plan, you are covered through Aug. 12. If you are not sure which one you bought, email uhs-insurance@psu.edu before you pay again.",
+   "## What you get",
+   "The annual deductible is $250, but deductibles and copays are waived at University Health Services, the clinic on the University Park campus. Prescriptions filled at its pharmacy cost $0 on the plan. Elsewhere in the network, an office visit has a $10 copay and prescriptions run $10, $30 or $60. An emergency room visit is $150, waived if you are admitted.",
+   "One rule catches people who travel. University Park students need a referral from University Health Services before getting care more than 25 miles from the Student Health Center, and the office does not write referrals after the fact.",
+   "## International students: watch the deadline",
+   "If you are a new international student this spring, you have to act either way. Enroll, or request a waiver with proof of other qualifying coverage, by Jan. 19. If you do neither, you will be enrolled automatically and the premium will go on your student account.",
+   "Returning international students cannot request a waiver for spring. Those are accepted only in the fall, unless you are new or a transfer student.",
+   "## Before you pay, compare",
+   "SHIP is hard to undo. Penn State says there are no refunds or cancellations once you enroll. The exception is withdrawing within the first 31 days, when the premium is returned minus any claims paid.",
+   "So check your other options first. If you are on a parent's plan, ask whether it has in-network doctors near campus and covers lab work, prescriptions and hospital care there, not only emergencies.",
+   "Pennsylvania residents can also shop on Pennie, the state's insurance marketplace. The deadline for coverage starting Jan. 1 passed on Dec. 22. You can still enroll through Jan. 15, but that coverage begins Feb. 1.",
+   "## How to enroll",
+   "Register for spring classes first, then wait 24 to 48 hours. Log in to LionPATH, open the Health Insurance quick link or the task on your To-Do List, click Enroll and follow the steps.",
+   "Penn State offices are closed until Monday, Jan. 4. After that, the Student Health Insurance Office answers questions at 814-865-4847. If you get sick before then, the same number has an advice nurse around the clock; choose option 3. In an emergency, call 911."
+  ],
+  "graphic": {
+   "title": "Student health plan, spring 2027",
+   "items": [
+    {
+     "big": "Jan. 19",
+     "label": "Last day to enroll for spring and summer"
+    },
+    {
+     "big": "$2,679",
+     "label": "Undergraduate price for spring/summer"
+    }
+   ],
+   "facts": [
+    [
+     "Fall-only coverage ends",
+     "Dec. 31"
+    ],
+    [
+     "Spring/summer coverage ends",
+     "Aug. 12"
+    ],
+    [
+     "Undergraduate minimum",
+     "6 in-person credits"
+    ],
+    [
+     "Annual deductible",
+     "$250, waived at UHS"
+    ],
+    [
+     "Insurance office",
+     "814-865-4847"
+    ]
+   ],
+   "barsTitle": "Spring/summer price by student type ($)",
+   "bars": [
+    {
+     "k": "Graduate and law",
+     "v": 3250
+    },
+    {
+     "k": "Undergraduate",
+     "v": 2679
+    },
+    {
+     "k": "Graduate assistants",
+     "v": 650
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Spring Career Days are Jan. 27-28",
+    "text": "Employers offering internships and full-time jobs will be at the HUB-Robeson Center from 11 a.m. to 4 p.m. both days. Career Services lists the companies attending online, so you can start your shortlist over break.",
+    "source": "https://studentaffairs.psu.edu/career-readiness/career-events/spring-career-day"
+   },
+   {
+    "title": "New Year's Eve 5K crosses campus",
+    "text": "The Resolution Run starts at 6:30 p.m. Thursday, Dec. 31, at College Avenue and Allen Street. Entry is $30 through Dec. 30 and $35 on race day; if you are 19 or younger, it is $20, then $25.",
+    "source": "https://firstnightstatecollege.com/resolution-run/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Student Affairs: Student Health Insurance Plan for Penn State (checked Dec. 27, 2026)",
+    "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance/ship-penn-state"
+   },
+   {
+    "name": "Penn State Student Affairs: Health Insurance requirements and waivers",
+    "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance"
+   },
+   {
+    "name": "Penn State News: Rates announced for 2026-27 Student Health Insurance Plan (July 1, 2026)",
+    "url": "https://www.psu.edu/news/student-affairs/story/rates-announced-2026-27-student-health-insurance-plan"
+   },
+   {
+    "name": "Penn State Student Affairs: Medical Services",
+    "url": "https://studentaffairs.psu.edu/health-wellbeing/medical-services"
+   },
+   {
+    "name": "WGAL: Sign up for Pennie by midnight on Dec. 22 (Dec. 22, 2026)",
+    "url": "https://www.wgal.com/article/pennie-healthcare-registration-deadline/74774637"
+   },
+   {
+    "name": "Pennsylvania Legal Aid Network: Pennie deadline extended (Dec. 16, 2026)",
+    "url": "https://palegalaid.net/news/pennies-open-enrollment-deadline-has-been-extended-2027-coverage-until-december-22"
+   },
+   {
+    "name": "Office of the University Registrar: 2026-27 Academic Calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "Penn State Student Affairs: Spring Career Days",
+    "url": "https://studentaffairs.psu.edu/career-readiness/career-events/spring-career-day"
+   },
+   {
+    "name": "First Night State College: Resolution Run",
+    "url": "https://firstnightstatecollege.com/resolution-run/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Student Health Center Penn State",
+    "Old Main Penn State",
+    "Penn State University Park campus"
+   ],
+   "alt": "A building on the Penn State University Park campus",
+   "caption": "The Penn State University Park campus, where University Health Services runs the Student Health Center (file photo)."
+  }
+ },
+ {
   "id": "2026-12-26-music-city-bowl-student-guide-nashville",
   "date": "2026-12-26",
   "section": "Student Guide",

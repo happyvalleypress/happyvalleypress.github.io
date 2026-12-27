@@ -1,5 +1,126 @@
 [
  {
+  "id": "2026-12-27-potassium-niobate-film-electro-optic-record",
+  "date": "2026-12-27",
+  "section": "Engineering & AI",
+  "headline": "Squeezed crystal film sets a record for turning electrical signals into light, in deep cold",
+  "dek": "Penn State-led researchers measured 43,000 picometers per volt in potassium niobate at 5 kelvin, about 1,000 times lithium niobate's figure, but have not yet built a working device.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A crystal film about one-2,000th the thickness of a human hair has shown the largest electro-optic response measured in any material, according to a Penn State-led team. That is the property devices use to turn electrical signals into light. The material is potassium niobate, the paper appears in Advanced Functional Materials, and Penn State announced the result Dec. 17. The record was set at 5 kelvin, about 450 degrees below zero Fahrenheit.",
+   "The measured peak was 43,000 picometers per volt, the standard unit for how strongly a crystal's optical behavior shifts under voltage. The authors put that at about 1,000 times the figure for lithium niobate, the industry's standard material.",
+   "## Why data centers care",
+   "Computers think in electricity, but fiber-optic networks carry light. Devices called modulators translate one into the other, and each translation costs energy. Many rely on the electro-optic effect: apply an electric field to certain crystals and the way light travels through them changes. The stronger the effect, the less voltage a device needs and the smaller it can be.",
+   "Demand for that kind of shrinkage is growing. Venkatraman Gopalan, a distinguished professor of materials science and engineering and of physics at Penn State and the paper's corresponding author, said \"advancements in data processing are demanding devices about 1,000 times smaller than the status quo.\"",
+   "## A crystal that sways",
+   "The trick was strain. The team grew the film on a different crystal, gadolinium scandate, whose atomic spacing squeezes potassium niobate by about 1.1%. Below about 275 kelvin, or roughly 35 degrees Fahrenheit, the squeezed film settles into a structure it would not otherwise adopt.",
+   "In that structure, the crystal's built-in electrical polarization can swing sideways when a field is applied. The researchers call it swaying, and they supported the explanation with theory, laser measurements and X-rays. Aiden Ross, the doctoral student who led the theory work, said calculations showed that \"by straining the crystal, we could make potassium niobate much more sensitive to applied electric fields.\"",
+   "The effect held up in the lab. At 5 kelvin the response varied by only about 1% to 2% over four hours, and it survived 100 million electrical cycles. Sankalpa Hazra, who finished a Penn State doctorate this year and now works at the chip-equipment company ASM, is the lead author. The sample films were grown in a Cornell University lab.",
+   "## What the record does not show",
+   "The team has not built a modulator. It simulated one, and the model suggests a half-centimeter device could switch with 0.28 volts. On the usual yardstick, voltage multiplied by length, that is about 16 times better than a room-temperature lithium niobate device. But the simulated chip would have to be cold.",
+   "Speed is also open. The tests ran up to 1 megahertz, a ceiling the authors attribute to their optical setup. They expect the material to work at gigahertz rates, the range high-speed links need, but have not tested it.",
+   "Then there is the substrate. The record film sits on a specialty crystal, while industry builds on silicon. In a companion paper published in Advanced Materials in September, many of the same researchers grew potassium niobate on silicon for the first time, using a thin adapter layer. At room temperature those films reached up to 146 picometers per volt, far below the cold record.",
+   "\"Creating these materials on silicon will make them more straightforward for companies to adopt,\" said Brynn Brower, a physics doctoral student on the project. What remains is to bring the two results together. The authors calculate that a gentler squeeze, under 0.8%, could keep the useful structure stable above room temperature. That has not been demonstrated. The researchers have filed a provisional patent on the work.",
+   "Analysis: The thousandfold figure needs careful reading. It compares the film's peak response, reached while its polarization is switching at one particular field and with light striking at an angle, with lithium niobate's steady, linear response. With light arriving straight on, the setup used for the device simulation, the film's peak was about 2,670 picometers per volt, roughly one-sixteenth of the headline number. That is still large, and it is the fairer guide to a real chip. The nearest fit may be quantum computers, many of which already run at very low temperatures. For ordinary data centers, any savings on voltage would have to be weighed against the cost of cooling, unless the strain calculation holds up and the effect can be brought to room temperature."
+  ],
+  "graphic": {
+   "left": {
+    "name": "43,000 pm/V",
+    "note": "peak electro-optic response, measured at 5 kelvin"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "146 pm/V",
+    "note": "best room-temperature result for the film grown on silicon"
+   },
+   "facts": [
+    [
+     "Material",
+     "Potassium niobate thin film"
+    ],
+    [
+     "Strain",
+     "About 1.1% compression"
+    ],
+    [
+     "Structure appears below",
+     "About 275 kelvin (35°F)"
+    ],
+    [
+     "Tested up to",
+     "1 megahertz"
+    ],
+    [
+     "Study type",
+     "Lab measurements plus device simulation"
+    ],
+    [
+     "Journal",
+     "Advanced Functional Materials"
+    ]
+   ],
+   "barsTitle": "Voltage times length needed to switch light, in volt-centimeters (lower is better)",
+   "bars": [
+    {
+     "k": "Potassium niobate, cold (simulated)",
+     "v": 0.14
+    },
+    {
+     "k": "Lithium niobate, room temperature",
+     "v": 2.2
+    },
+    {
+     "k": "Barium titanate on silicon, 4 kelvin",
+     "v": 5
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "Millennium Science Complex Penn State",
+    "optical fiber light",
+    "data center servers"
+   ],
+   "alt": "The Millennium Science Complex on Penn State's University Park campus",
+   "caption": "The Millennium Science Complex, home of Penn State's Materials Research Institute (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "Polymer physicist Ralph Colby wins a national prize",
+    "text": "The American Physical Society has awarded its 2027 Polymer Physics Prize to Ralph Colby, a Penn State professor of materials science and engineering, for work on ion-containing polymers, the university announced Dec. 14. The prize carries $10,000. Colby will receive it and give an invited talk at the society's Global Physics Summit in Atlanta in April.",
+    "source": "https://www.psu.edu/news/earth-and-mineral-sciences/story/materials-science-and-engineering-professor-awarded-polymer"
+   },
+   {
+    "title": "Sixteen Schreyer Scholars named to a $400,000 award program",
+    "text": "Sixteen students who joined the Schreyer Honors College in their second or third year have been named Martinson Scholars, Penn State said Dec. 8. The award is part of a five-year, $400,000 commitment from venture capitalist John Martinson. A related program he supports funds study abroad, coaching, mentorship and internships for students who enter the college after their first year.",
+    "source": "https://www.psu.edu/news/schreyer-honors-college/story/martinson-gift-creates-pathways-second-and-third-year-schreyer"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Crystalline film may help improve energy-efficient computing (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/crystalline-film-may-help-improve-energy-efficient-computing"
+   },
+   {
+    "name": "Hazra et al., Exceptional Electro-Optic Coefficient Unlocked via Polarization Swaying in KNbO3 Thin Films, Advanced Functional Materials (2026), DOI 10.1002/adfm.79070",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79070"
+   },
+   {
+    "name": "Hazra et al., Epitaxially Integrated Electro-Optic KNbO3 Thin Films on Silicon, Advanced Materials (Sept. 28, 2026), DOI 10.1002/adma.75067",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13755664/"
+   },
+   {
+    "name": "Penn State News: Materials science and engineering professor awarded Polymer Physics Prize (Dec. 14, 2026)",
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/materials-science-and-engineering-professor-awarded-polymer"
+   },
+   {
+    "name": "Penn State News: Martinson gift creates pathways for second- and third-year Schreyer Scholars (Dec. 8, 2026)",
+    "url": "https://www.psu.edu/news/schreyer-honors-college/story/martinson-gift-creates-pathways-second-and-third-year-schreyer"
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-dengue-mosquito-trap-servicing",
   "date": "2026-12-26",
   "section": "Health & Medicine",
