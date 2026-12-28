@@ -1,5 +1,218 @@
 [
  {
+  "id": "2026-12-28-downtown-restaurants-2026-opened-closed",
+  "date": "2026-12-28",
+  "section": "Openings & Closings",
+  "headline": "Eight in, seven out: the downtown State College food spots that opened and closed in 2026",
+  "dek": "Shaq's Big Chicken arrived in February, Duck Donuts left in June and Calder Way lost three spots from August to November. Here is what is new, what it costs and what is due in early 2027.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "If you have not eaten downtown since last winter, some of your regular stops are gone. By our count from local news reports, at least eight places to eat or drink opened in downtown State College in 2026 and at least seven closed. Six of the eight arrivals came after Aug. 25, so many alumni and visitors have not tried them yet.",
+   "This is a count of what local outlets reported, not an official list, and we may have missed a quiet change or two.",
+   "## The new places",
+   "Big Chicken, Shaquille O'Neal's chain, held its grand opening Feb. 5 at 480 E. College Ave. Sizzling Bites followed on May 21 at 129 S. Pugh St., the former downtown Sheetz. It is a halal grill with gyros at $10.99 and platters from $11.99 to $12.49, according to StateCollege.com's opening report.",
+   "Then came the late-summer rush. Indian Latin Kitchen opened Aug. 26 at 404 E. Calder Way, serving butter chicken and birria ramen from the same kitchen. Its lunch buffet was $15.95 at opening and runs from 11:30 a.m. to 3 p.m.",
+   "Brooklyn Bodega Deli & Grill opened the last weekend of August at 340 E. College Ave., with chopped cheese, bagels and breakfast sandwiches. The Blue & White Pub opened around the same time beside the bottle shop at 222 W. Beaver Ave. It is listed as closed for break right now.",
+   "Baby's Diner had its soft launch Sept. 10 at 131 S. Garner St. The menu is halal and runs from breakfast to milkshakes. The name nods to Baby's Burgers and Shakes, which closed in 2020, but the owners are not connected.",
+   "November brought two more. Kabuki opened at 244 W. College Ave. with all-you-can-eat sushi and a two-hour limit; an Onward State reviewer put a meal at about $40, with drinks extra. Third Planet Coffee opened at 300 S. Allen St.",
+   "One more is worth the short trip from downtown. Manna Korean BBQ & Hot Pot opened in March at 542 Westerly Parkway. Adults were $24.99 at lunch and $34.99 at dinner when it opened.",
+   "## The places we lost",
+   "The Hideaway Electric Speakeasy on Calder Way announced its closing in January. Bubba's Eggs, Steaks & Shakes closed in May after about six months, citing staffing. Baby's Diner now has that space.",
+   "Duck Donuts, 125 S. Fraser St., closed June 21 after eight years. Co-owner Gregory White told WJAC that \"between utilities, our raw product, and our labor, it's a very difficult squeeze.\"",
+   "Calder Way then lost three in under three months. Way Fruit Farm's market and cafe at No. 252 closed in August after its owners could not agree on a new lease price. Caramel Afternoon, the bakery at No. 214, closed its shop in October to focus on catering. Ramyun Studio, the self-serve Korean noodle bar at No. 208, closed in early November without giving a reason.",
+   "Big Dean's Hot Chicken was last, on Nov. 25. Owner Pete Howey pointed to a crowded local chicken market.",
+   "Way Fruit Farm is still easy to visit. Its farm market and cafe are at 2355 Halfmoon Valley Road.",
+   "## Why so much turnover",
+   "There is no single cause. The owners named rent, labor, ingredient costs and competition. Hitham Hiyajneh, who owns Baby's Diner, described the student calendar to WTAJ this way: \"we have four months that we have no business.\"",
+   "Kendra Kielbasa of the Downtown State College Improvement District was more upbeat. \"Downtown is actually pretty healthy,\" she told the station in November, adding that she expects more openings over the next six to nine months.",
+   "## What is due in 2027",
+   "Tikka Shack Indian Grub is set for February at 448 E. College Ave., Onward State reported. Howey's fresh pasta restaurant was aimed at January or February. Dave's Hot Chicken plans to open at 1688 N. Atherton St. in the second quarter. Popeyes has signed a lease at 126 W. College Ave. but has given no date.",
+   "Treat all of those as targets. Tikka Shack signed its lease in June 2025 and hoped to open within six months.",
+   "Our take: for a cheap first stop, try a gyro at Sizzling Bites or the Indian Latin Kitchen buffet. The prices here come from opening reports and hours can shrink over break, so call before you go this week. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "8",
+    "note": "Downtown food and drink openings we counted in 2026"
+   },
+   "mid": "·",
+   "right": {
+    "name": "7",
+    "note": "Downtown closings we counted in 2026"
+   },
+   "facts": [
+    [
+     "Feb. 5",
+     "Big Chicken opens, 480 E. College Ave."
+    ],
+    [
+     "May 21",
+     "Sizzling Bites opens, 129 S. Pugh St."
+    ],
+    [
+     "June 21",
+     "Duck Donuts closes after eight years"
+    ],
+    [
+     "Aug. 26",
+     "Indian Latin Kitchen opens, 404 E. Calder Way"
+    ],
+    [
+     "Sept. 10",
+     "Baby's Diner opens, 131 S. Garner St."
+    ],
+    [
+     "Nov. 25",
+     "Big Dean's Hot Chicken closes"
+    ],
+    [
+     "Feb. 2027",
+     "Tikka Shack due, 448 E. College Ave."
+    ]
+   ],
+   "barsTitle": "What the newcomers charged at opening ($)",
+   "bars": [
+    {
+     "k": "Manna dinner, adult",
+     "v": 34.99
+    },
+    {
+     "k": "Manna lunch, adult",
+     "v": 24.99
+    },
+    {
+     "k": "Indian Latin Kitchen lunch buffet",
+     "v": 15.95
+    },
+    {
+     "k": "Sizzling Bites gyro",
+     "v": 10.99
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "$3 cheeseburgers and trivia on Tuesday",
+    "text": "Nittany Nights lists $3 dine-in cheeseburgers from 4 to 10 p.m. Tuesday, Dec. 29, at Brothers Bar & Grill, 134 S. Allen St., and pub trivia from 7 to 9 p.m. at Zeno's, 100 W. College Ave.",
+    "source": "https://nittanynights.com/"
+   },
+   {
+    "title": "Free crafts at Schlow through Wednesday",
+    "text": "Schlow Centre Region Library, 211 S. Allen St., has free drop-in children's crafts from 10 a.m. to 2 p.m. today through Wednesday, Dec. 30, while supplies last. Tuesday is a polar bear and Wednesday is pipe cleaner superheroes.",
+    "source": "https://www.statecollege.com/articles/community/holiday-weekend-to-new-years-day-what-to-do-around-state-college/"
+   },
+   {
+    "title": "Gamble Mill restaurant still on the way",
+    "text": "Grist Woodfired, planned for Bellefonte's Gamble Mill at 160 Dunlop St., missed its September target. In October its owners hoped for a holiday-season opening, or January if not. Expect small plates and wood-fired pizza.",
+    "source": "https://www.statecollege.com/articles/business/opening-delayed-for-new-restaurant-in-gamble-mill/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com: Shaq's Big Chicken Opens in Downtown State College (Feb. 4, 2026)",
+    "url": "https://www.statecollege.com/articles/business/shaqs-big-chicken-opens-in-downtown-state-college/"
+   },
+   {
+    "name": "StateCollege.com: Halal Chain Opens Downtown State College Restaurant (May 22, 2026)",
+    "url": "https://www.statecollege.com/articles/business/halal-chain-opens-downtown-state-college-restaurant/"
+   },
+   {
+    "name": "Onward State: Regional Halal Restaurant Chain To Open Downtown State College Location (Dec. 31, 2025)",
+    "url": "https://onwardstate.com/2025/12/31/regional-halal-restaurant-chain-to-open-downtown-state-college-location/"
+   },
+   {
+    "name": "StateCollege.com: Indian Latin Kitchen Opens in Downtown State College (Aug. 26, 2026)",
+    "url": "https://www.statecollege.com/articles/business/indian-latin-kitchen-opens-in-downtown-state-college/"
+   },
+   {
+    "name": "Centre Daily Times via Yahoo: New York City-style convenience store now open in State College (Aug. 31, 2026)",
+    "url": "https://www.yahoo.com/lifestyle/articles/york-city-style-convenience-store-151654740.html"
+   },
+   {
+    "name": "StateCollege.com: Bottle Shop Expands With New Blue & White Pub (Sept. 1, 2026)",
+    "url": "https://www.statecollege.com/articles/business/bottle-shop-expands-with-new-blue-white-pub-in-downtown-state-college/"
+   },
+   {
+    "name": "StateCollege.com: New Diner With a Nod to the Past Opens in Downtown State College (Sept. 10, 2026)",
+    "url": "https://www.statecollege.com/articles/business/new-diner-with-a-nod-to-the-past-opens-in-downtown-state-college/"
+   },
+   {
+    "name": "Centre Daily Times via Yahoo: 7 bites of Centre County restaurant news from November (Nov. 30, 2026)",
+    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/openings-closings-coming-soon-7-154523787.html"
+   },
+   {
+    "name": "Onward State: OS Reviews: Kabuki (Dec. 4, 2026)",
+    "url": "https://onwardstate.com/2026/12/04/os-reviews-kabuki/"
+   },
+   {
+    "name": "Onward State: Manna Korean BBQ & Hot Pot Opens In State College (March 23, 2026)",
+    "url": "https://onwardstate.com/2026/03/23/manna-korean-bbq-hot-pot-opens-in-state-college/"
+   },
+   {
+    "name": "Onward State: The Hideaway Speakeasy Closes In Downtown State College (Jan. 13, 2026)",
+    "url": "https://onwardstate.com/2026/01/13/the-hideaway-speakeasy-closes-in-downtown-state-college/"
+   },
+   {
+    "name": "StateCollege.com: Downtown State College Diner Closes",
+    "url": "https://www.statecollege.com/articles/business/downtown-state-college-diner-closes-after-6-months-in-business/"
+   },
+   {
+    "name": "StateCollege.com: Duck Donuts Closes in State College After 8 Years (June 22, 2026)",
+    "url": "https://www.statecollege.com/articles/business/duck-donuts-closes-in-state-college-after-8-years-in-business/"
+   },
+   {
+    "name": "WJAC: Duck Donuts in downtown State College closes abruptly (June 22, 2026)",
+    "url": "https://wjactv.com/news/local/duck-donuts-in-downtown-state-college-closes-abruptly-citing-rising-costs-and-fewer-diners"
+   },
+   {
+    "name": "StateCollege.com: Way Fruit Farm Closing Downtown State College Market (Aug. 19, 2026)",
+    "url": "https://www.statecollege.com/articles/local-news/way-fruit-farm-closing-downtown-state-college-market/"
+   },
+   {
+    "name": "Onward State: Caramel Afternoon Closing Downtown Location (Oct. 16, 2026)",
+    "url": "https://onwardstate.com/2026/10/16/caramel-afternoon-closing-downtown-location/"
+   },
+   {
+    "name": "StateCollege.com: Korean Noodle Bar Closes in Downtown State College (Nov. 6, 2026)",
+    "url": "https://www.statecollege.com/articles/business/korean-noodle-bar-closes-in-downtown-state-college/"
+   },
+   {
+    "name": "Centre Daily Times via Yahoo: Downtown restaurant to close, but a new pasta concept is on the way (Nov. 12, 2026)",
+    "url": "https://www.yahoo.com/news/articles/downtown-state-college-restaurant-close-185200692.html"
+   },
+   {
+    "name": "WTAJ: Downtown State College business turnover raises concerns (Nov. 13, 2026)",
+    "url": "https://www.wtaj.com/news/local-news/downtown-state-college-business-turnover-raises-concerns-but-officials-remain-optimistic/amp/"
+   },
+   {
+    "name": "Onward State via NewsBreak: Tikka Shack to open downtown in February (Dec. 10, 2026)",
+    "url": "https://www.newsbreak.com/onward-state-1763463/5059926500684-indian-restaurant-chain-tikka-shack-indian-grub-to-open-downtown-state-college-location-in-february"
+   },
+   {
+    "name": "StateCollege.com: Dave's Hot Chicken to Open State College Area Location (Dec. 1, 2026)",
+    "url": "https://www.statecollege.com/articles/business/daves-hot-chicken-to-open-state-college-area-location/"
+   },
+   {
+    "name": "Onward State: Popeyes To Open Downtown State College Location (Dec. 16, 2026)",
+    "url": "https://onwardstate.com/2026/12/16/popeyes-to-open-downtown-state-college-location/"
+   },
+   {
+    "name": "Nittany Nights: State College bar calendar and break closures",
+    "url": "https://nittanynights.com/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Allen Street State College",
+    "Downtown State College PA",
+    "College Avenue State College"
+   ],
+   "alt": "A street in downtown State College, Pennsylvania",
+   "caption": "Downtown State College (file photo)."
+  }
+ },
+ {
   "id": "2026-12-27-pine-grove-hall-homecoming-jazz-january",
   "date": "2026-12-27",
   "section": "Nightlife",
