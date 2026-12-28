@@ -371,9 +371,11 @@ def lab(a, photo, W=1080, H=1350, footer=True):
     draw_lines(d, (M, y), lines, hf, size, ink, 1.02)
     if big and len(big) <= 6:
         bf = F("InstrumentSerif-Regular.ttf", 132)
+        while d.textlength(big, font=bf) > 260:
+            bf = F("InstrumentSerif-Regular.ttf", bf.size - 4)
         bx = W - M - 260
         d.line([(bx - 24, y + 6), (bx - 24, y + 250)], fill=teal, width=1)
-        d.text((bx, y - 20), big, font=bf, fill=orange)
+        d.text((bx, y + 104), big, font=bf, fill=orange, anchor="ls")
         lab_lines = wrap(d, label, F("IBMPlexMono-Medium.ttf", 20), 260)[:4]
         draw_lines(d, (bx, y + 128), lab_lines, F("IBMPlexMono-Medium.ttf", 20), 20, teal, 1.35)
     if footer:
@@ -415,6 +417,68 @@ def ig_slide(paper, a, photo_img, photo_meta, dest):
         f = F("IBMPlexSans.ttf", 26, wght=700)
         d.rectangle([0, 0, 1080, 44], fill="#000000")
         d.text((24, 7), "FROM THE PUBLISHER · SPONSORED", font=f, fill="#ffffff")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im.save(dest, "JPEG", quality=90)
+
+
+# Story colours per paper: background, text, accent, and the display font at a given size
+STORY = {
+    "happy-valley-ledger": ("#0b2148", "#ffffff", "#5fb0ff", lambda s: F("BarlowCondensed-ExtraBold.ttf", s)),
+    "old-main-record": ("#5c1426", "#ffffff", "#e8c987", lambda s: F("LibreCaslonText.ttf", s, wght=700)),
+    "nittany-notebook": ("#ffd23f", "#1d1a24", "#e8432e", lambda s: F("Fraunces-VF.ttf", s, opsz=96, wght=800, SOFT=100, WONK=0)),
+    "allen-street-social": ("#2a1240", "#ffffff", "#ffd25a", lambda s: F("DMSerifDisplay-Italic.ttf", s)),
+    "lab-and-ladder": ("#0c3b3e", "#ffffff", "#ff6b2c", lambda s: F("InstrumentSerif-Regular.ttf", s)),
+}
+
+
+def ig_story(paper, a, photo_img, photo_meta, dest, kind="photo"):
+    """1080x1920 Instagram Story. Text stays out of the top 250 px and bottom 300 px, which
+    Instagram covers with its own buttons. "card" shares the post on a coloured background;
+    "photo" is a full-screen photo with the headline."""
+    W, H, M = 1080, 1920, 80
+    bg, fg, accent, face = STORY[paper["slug"]]
+    if photo_img is None:
+        kind = "card"
+    im = Image.new("RGB", (W, H), bg)
+    if kind == "card":
+        fn = STYLES[paper["slug"]]
+        card, cxy, ccol = fn(a, photo_img)
+        card = credit_on(card, cxy, ccol, short_credit(photo_meta))
+        cw = 860
+        card = card.resize((cw, cw * 1350 // 1080), Image.LANCZOS)
+        mask = Image.new("L", card.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, card.width - 1, card.height - 1], 32, fill=255)
+        x, y = (W - cw) // 2, 400
+        shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(shadow).rounded_rectangle([x, y + 16, x + cw, y + 16 + card.height], 32, fill=(0, 0, 0, 110))
+        im = im.convert("RGBA")
+        im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(24)))
+        im = im.convert("RGB")
+        im.paste(card, (x, y), mask)
+        d = ImageDraw.Draw(im)
+        f = face(76)
+        t = "New today"
+        d.text(((W - d.textlength(t, font=f)) / 2, 280), t, font=f, fill=fg)
+        f = F("Figtree.ttf", 38, wght=700)
+        t = "Full story: link in bio"
+        d.text(((W - d.textlength(t, font=f)) / 2, y + card.height + 44), t, font=f, fill=fg)
+    else:
+        dark = "#1d1a24" if paper["slug"] == "nittany-notebook" else bg
+        im.paste(cover(photo_img, W, H, 0.42), (0, 0))
+        im = im.convert("RGBA")
+        im.alpha_composite(gradient(W, 1250, dark, 0, 240, 0.0), (0, H - 1250))
+        im.alpha_composite(gradient(W, 460, dark, 170, 0, 0.0), (0, 0))
+        im = im.convert("RGB")
+        d = ImageDraw.Draw(im)
+        f = face(58)
+        d.text((M, 262), paper["name"], font=f, fill="#ffffff")
+        hf, lines, size = fit(d, a["headline"], face, W - 2 * M, 6, 104, 58, 1.08, max_h=640)
+        y = H - 430 - len(lines) * int(size * 1.08)
+        d.rectangle([M, y - 40, M + 110, y - 30], fill=accent)
+        draw_lines(d, (M, y), lines, hf, size, "#ffffff", 1.08)
+        d.text((M, H - 384), "Full story: link in bio", font=F("Figtree.ttf", 38, wght=700),
+               fill="#ffd23f" if paper["slug"] == "nittany-notebook" else accent)
+        im = credit_on(im, (W - 24, 380), "#ffffff", short_credit(photo_meta))
     dest.parent.mkdir(parents=True, exist_ok=True)
     im.save(dest, "JPEG", quality=90)
 

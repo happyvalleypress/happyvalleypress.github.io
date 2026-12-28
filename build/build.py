@@ -446,7 +446,7 @@ def main():
     ig_plan = ig_order.plan(days_items)
     days = all_days[:3]
     ig_index = {}
-    from instagram import caption as ig_caption
+    from instagram import caption as ig_caption, single_caption
     for day in days:
         if day not in ig_plan:
             continue
@@ -474,6 +474,17 @@ def main():
         ig_index[day] = {"cover": url(f"ig/{day}.jpg"), "items": story_items, "slides": slides,
                          "lead": story_items[0]["slug"], "summary_position": pl["summary_pos"],
                          "scores": pl["scores"], "caption": cap, "agent_text": agent}
+        # Through the day: one post per paper except the lead, which already is the carousel's
+        # face in the grid, plus the occasional Instagram Story with the strongest stories.
+        sched = ig_order.schedule(day)
+        ig_index[day]["posts"] = [{"at": at, "slug": it["slug"], "image": it["image"], "file": f'{it["slug"]}.jpg',
+                                   "caption": single_caption(it)} for at, it in zip(sched["posts"], story_items[1:])]
+        ig_index[day]["stories"] = []
+        unpaid = [(p, a) for p, a in pl["stories"] if not a.get("sponsored")]
+        for st, (p, a) in zip(sched["stories"], unpaid):
+            name = f'{day}-story-{p["slug"]}.jpg'
+            brands.ig_story(p, a, load_photo(photo_files.get((p["slug"], a["id"]))), a.get("photo"), OUT / "ig" / name, st["kind"])
+            ig_index[day]["stories"].append({"at": st["at"], "slug": p["slug"], "image": url(f"ig/{name}"), "file": name})
         # ready-to-send kit: numbered images in carousel order + caption + agent block
         kit = OUT / "ig" / day
         kit.mkdir(parents=True, exist_ok=True)

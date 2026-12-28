@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Publishes today's Happy Valley Press carousel to Instagram through Buffer.
+"""Publishes the day's Happy Valley Press Instagram through Buffer: the carousel right away, and
+single posts and occasional Stories scheduled for later the same day (times in ig_order.py).
 
 Buffer connects to Instagram with Instagram's own login, so no Meta developer app is needed.
 
 Env: BUFFER_API_KEY (scopes: account, posts and assets, read and write), DRY_RUN=1 to only
 print, IG_DAY=YYYY-MM-DD to post another day (default: today in State College).
 Reads the published site's ig/index.json, so every image URL is public before posting.
-Safe to run several times a day: a day that is already on Buffer is skipped.
+Safe to run several times a day: whatever is already on Buffer is skipped, and so are slots
+whose time has passed. Buffer's free plan holds 10 scheduled posts at a time and allows about
+1,000 API requests a month, so images are uploaded once and reused.
 """
 import datetime as dt
 import json
@@ -20,6 +23,7 @@ from zoneinfo import ZoneInfo
 API = "https://api.buffer.com"
 UPLOADS = "https://uploads.buffer.com/uploads/url"
 HANDLE = "happyvalleypress"  # never post to any other account connected to Buffer
+TZ = ZoneInfo("America/New_York")
 MIN_STORIES = 4  # fewer means the morning sync is incomplete; a later run tries again
 SITE = json.load(open(os.path.join(os.path.dirname(__file__), "..", "site.json")))
 BASE = SITE["base_url"].rstrip("/")
@@ -70,6 +74,22 @@ def caption(day, items):
     return "\n".join(lines + tail)[:2200]
 
 
+TAGS = {"happy-valley-ledger": "#PennState #WeAre #PSUAthletics #NittanyLions",
+        "old-main-record": "#PennState #StateCollege #HappyValley #PSU",
+        "nittany-notebook": "#PennState #PSU #CollegeLife #HappyValley",
+        "allen-street-social": "#StateCollege #HappyValley #PennState #DowntownStateCollege",
+        "lab-and-ladder": "#PennState #Research #PSU #HappyValley"}
+
+
+def single_caption(it):
+    lines = ["[From the publisher] " + it["headline"] if it.get("sponsored") else it["headline"], "",
+             it["dek"], "", f"Full story in {it['paper']}, free at the link in bio.",
+             "Independent. Not affiliated with Penn State University."]
+    if it.get("photo_credit"):
+        lines += ["", f"📷 {it['photo_credit']}, cropped"]
+    return "\n".join(lines + ["", TAGS.get(it["slug"], "#PennState")])[:2200]
+
+
 def find_channel():
     for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
         q = "query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service isDisconnected } }"
@@ -81,12 +101,32 @@ def find_channel():
     raise SystemExit(f"Instagram @{HANDLE} is not connected to this Buffer account.")
 
 
-def already_posted(org, channel, day):
+def recent_posts(org, channel):
     q = """query($o: OrganizationId!, $c: [ChannelId!]) {
-      posts(first: 20, input: {organizationId: $o, filter: {channelIds: $c},
-            sort: [{field: createdAt, direction: desc}]}) { edges { node { text status } } } }"""
-    return any(e["node"]["text"].startswith(title_line(day)) and e["node"]["status"] != "error"
-               for e in gql(q, o=org, c=[channel])["posts"]["edges"])
+      posts(first: 40, input: {organizationId: $o, filter: {channelIds: $c},
+            sort: [{field: createdAt, direction: desc}]}) { edges { node {
+              text status dueAt error { message } metadata { ... on InstagramPostMetadata { type } } } } } }"""
+    return [e["node"] for e in gql(q, o=org, c=[channel])["posts"]["edges"]]
+
+
+def when(iso):
+    return dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+
+
+def slot_utc(at):
+    return dt.datetime.fromisoformat(at).replace(tzinfo=TZ).astimezone(dt.timezone.utc)
+
+
+def is_taken(posts, kind, due, text=None):
+    """True if this slot, or a post with this same text, is already on Buffer (failed ones included:
+    a failed post may be half published, so it is reported, never repeated)."""
+    for p in posts:
+        same_kind = ((p.get("metadata") or {}).get("type") == "story") == (kind == "story")
+        if same_kind and p.get("dueAt") and abs((when(p["dueAt"]) - due).total_seconds()) < 60:
+            return True
+        if text and p["text"].strip() == text.strip():
+            return True
+    return False
 
 
 def upload(org, url, name):
@@ -104,43 +144,90 @@ def upload(org, url, name):
     return r["id"]
 
 
+def create(channel, text, asset_ids, kind="post", due=None):
+    i = {"text": text, "channelId": channel, "schedulingType": "automatic",
+         "mode": "customScheduled" if due else "shareNow",
+         "assets": [{"image": {"id": a}} for a in asset_ids],
+         "metadata": {"instagram": {"type": kind, "shouldShareToFeed": kind == "post"}}}
+    if due:
+        i["dueAt"] = due.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    res = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
+        ... on PostActionSuccess { post { id } }
+        ... on MutationError { message } } }""", i=i)["createPost"]
+    if not res.get("post"):
+        raise SystemExit(f"Buffer rejected the {kind}: {res.get('message')}")
+    return res["post"]["id"]
+
+
+def wait_published(post_id):
+    for _ in range(20):
+        p = gql("query($i: PostId!) { post(input: {id: $i}) { status externalLink error { message } } }",
+                i=post_id)["post"]
+        if p["status"] == "sent":
+            print("Published:", p["externalLink"])
+            return
+        if p["status"] == "error":
+            raise SystemExit(f"Instagram did not publish it: {(p['error'] or {}).get('message')}")
+        time.sleep(30)
+    raise SystemExit("Buffer accepted the post but has not confirmed it after 10 minutes.")
+
+
 def main():
-    day = os.environ.get("IG_DAY") or dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    now = dt.datetime.now(dt.timezone.utc)
+    day = os.environ.get("IG_DAY") or now.astimezone(TZ).date().isoformat()
     pkg = get_json(f"{BASE}/ig/index.json").get(day)
     n = len(pkg["items"]) if pkg else 0
     if n < MIN_STORIES:
         print(f"{n} stories for {day}, need {MIN_STORIES}; nothing posted.")
         return
     cap, slides = pkg["caption"], pkg["slides"]
+    later = [("post", x) for x in pkg.get("posts", [])] + [("story", x) for x in pkg.get("stories", [])]
     print(cap)
     for s in slides:
         print(s["n"], s["image"])
+    for kind, x in later:
+        print(kind, x["at"], x["image"])
     if DRY:
         return
     if not KEY:
         raise SystemExit("The BUFFER_API_KEY secret is missing.")
     org, channel = find_channel()
-    if already_posted(org, channel, day):
-        print("Already posted today; skipping.")
-        return
-    assets = [{"image": {"id": upload(org, s["image"], s["file"])}} for s in slides]
-    res = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
-        ... on PostActionSuccess { post { id } }
-        ... on MutationError { message } } }""", i={
-        "text": cap, "channelId": channel, "schedulingType": "automatic", "mode": "shareNow", "assets": assets,
-        "metadata": {"instagram": {"type": "post", "shouldShareToFeed": True}}})["createPost"]
-    if not res.get("post"):
-        raise SystemExit(f"Buffer rejected the post: {res.get('message')}")
-    for _ in range(40):
-        p = gql("query($i: PostId!) { post(input: {id: $i}) { status externalLink error { message } } }",
-                i=res["post"]["id"])["post"]
-        if p["status"] == "sent":
-            print("Published:", p["externalLink"])
-            return
-        if p["status"] == "error":
-            raise SystemExit(f"Instagram did not publish it: {(p['error'] or {}).get('message')}")
-        time.sleep(15)
-    raise SystemExit("Buffer accepted the post but has not confirmed it after 10 minutes.")
+    posts = recent_posts(org, channel)
+    uploaded, problems = {}, []
+
+    def asset(x):
+        if x["image"] not in uploaded:
+            uploaded[x["image"]] = upload(org, x["image"], x["file"])
+        return uploaded[x["image"]]
+
+    def attempt(label, fn):  # one failure must not stop the rest of the day
+        try:
+            fn()
+        except SystemExit as err:
+            problems.append(f"{label}: {err}")
+
+    carousel = []
+    if any(p["text"].startswith(title_line(day)) and p["status"] != "error" for p in posts):
+        print("Carousel already posted; skipping.")
+    else:
+        attempt("carousel", lambda: carousel.append(create(channel, cap, [asset(s) for s in slides])))
+    for kind, x in later:
+        due, text = slot_utc(x["at"]), x.get("caption", "")
+        label = f"{kind} {x['slug']} at {x['at']}"
+        if is_taken(posts, kind, due, text):
+            print(f"{label}: already on Buffer; skipping.")
+        elif due < now + dt.timedelta(minutes=10):
+            print(f"{label}: time has passed; skipping.")
+        else:
+            attempt(label, lambda: (create(channel, text, [asset(x)], kind, due), print(f"Scheduled {label}")))
+    for pid in carousel:
+        attempt("carousel", lambda: wait_published(pid))
+    # Scheduled posts publish hours after this job ends, so a failure shows up in the next run.
+    for p in posts:
+        if p["status"] == "error" and p.get("dueAt") and now - when(p["dueAt"]) < dt.timedelta(hours=26):
+            problems.append(f"not published ({p['dueAt']}): {p['text'][:60]!r}: {(p['error'] or {}).get('message')}")
+    if problems:
+        raise SystemExit("\n".join(problems))
 
 
 if __name__ == "__main__":
