@@ -14,6 +14,7 @@ Everything is deterministic from the articles and the date, so rebuilding a day 
 same order.
 """
 import datetime as dt
+import random
 import re
 
 # Position of the summary in the carousel, by day. "last" = after every story.
@@ -86,3 +87,30 @@ def plan(days_items):
                     "scores": {p["slug"]: round(base[p["slug"]], 1) for p, _ in items}}
         recent.append(lead[0]["slug"])
     return out
+
+
+# ---------------------------------------------------------------- posts and stories through the day
+# Base times (State College) for the single posts and for the Instagram Stories; each day moves
+# them by up to JITTER minutes so the account does not post on the dot.
+POST_TIMES = ["10:20", "13:05", "16:30", "19:25"]
+STORY_TIMES = ["12:00", "17:45", "20:50"]
+JITTER = 25
+# Stories go out now and then, not daily: weights for 0, 1 or 2 stories in a day.
+STORY_COUNT = ([0, 1, 2], [30, 45, 25])
+
+
+def _at(rng, day, hhmm):
+    h, m = map(int, hhmm.split(":"))
+    t = dt.datetime.combine(dt.date.fromisoformat(day), dt.time(h, m)) + dt.timedelta(minutes=rng.randint(-JITTER, JITTER))
+    return t.strftime("%Y-%m-%dT%H:%M")
+
+
+def schedule(day):
+    """Local times for the day's single posts and stories. It depends only on the date, so a
+    second run finds the same slots taken and never posts twice."""
+    rng = random.Random("hvp-" + day)
+    posts = [_at(rng, day, t) for t in POST_TIMES]
+    n = rng.choices(*STORY_COUNT)[0]
+    times = sorted(rng.sample(STORY_TIMES, n))
+    kinds = rng.sample(["photo", "card"], 2)
+    return {"posts": posts, "stories": [{"at": _at(rng, day, t), "kind": k} for t, k in zip(times, kinds)]}
