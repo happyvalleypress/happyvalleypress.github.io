@@ -105,7 +105,7 @@ def recent_posts(org, channel):
     q = """query($o: OrganizationId!, $c: [ChannelId!]) {
       posts(first: 40, input: {organizationId: $o, filter: {channelIds: $c},
             sort: [{field: createdAt, direction: desc}]}) { edges { node {
-              text status dueAt error { message } metadata { ... on InstagramPostMetadata { type } } } } } }"""
+              text status dueAt externalLink error { message } metadata { ... on InstagramPostMetadata { type } } } } } }"""
     return [e["node"] for e in gql(q, o=org, c=[channel])["posts"]["edges"]]
 
 
@@ -193,6 +193,8 @@ def main():
         raise SystemExit("The BUFFER_API_KEY secret is missing.")
     org, channel = find_channel()
     posts = recent_posts(org, channel)
+    for p in posts[:8]:  # what became of the latest ones, to check from the log
+        print("On Buffer:", (p.get("metadata") or {}).get("type"), p["dueAt"], p["status"], p.get("externalLink"))
     uploaded, problems = {}, []
 
     def asset(x):
