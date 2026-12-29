@@ -1,5 +1,184 @@
 [
  {
+  "id": "2026-12-29-transfer-portal-window-extended",
+  "date": "2026-12-29",
+  "section": "Football",
+  "headline": "NCAA keeps transfer portal open until Feb. 8, giving Penn State 26 more days",
+  "dek": "The window still opens Monday, but it no longer closes Jan. 13. A second spring session starting March 15 gives Penn State a way to enroll players who commit late.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Beaver Stadium",
+    "Penn State Nittany Lions football",
+    "Old Main Penn State"
+   ],
+   "alt": "Beaver Stadium on Penn State's University Park campus",
+   "caption": "Beaver Stadium, home of Penn State football (file photo)."
+  },
+  "body": [
+   "The NCAA on Monday extended college football's transfer portal window by 26 days, one week before it opens. Players will now be able to enter from Jan. 4 through Feb. 8 instead of Jan. 4 through Jan. 13, which gives Penn State's staff five weeks, not 10 days, to add to its 2027 roster and to hold on to the players it has.",
+   "The Division I Board of Directors made the change to comply with the Protect College Sports Act, which passed Congress on Dec. 20. President Donald Trump is expected to sign it by Jan. 4, ESPN reported.",
+   "## Why Feb. 8",
+   "The bill says a sport's transfer window must follow its last competition of the academic year and run between two and five weeks. The national championship game is Jan. 25, and Feb. 8 is two weeks later.",
+   "The NCAA describes the new dates as a one-year fix. A memo obtained by USA Today calls the extension \"a temporary solution for the January 2027 notification of transfer window only.\" Division I is expected to consider calendar changes for future years.",
+   "The deadline applies to players giving notice that they want to transfer. It is not a deadline to choose a new school.",
+   "## The calendar at Penn State",
+   "Classes are the other clock. CBS Sports noted that athletes must still be academically admitted to a new school before its spring add/drop deadline. Penn State's spring semester begins Jan. 11, and the regular add deadline for full-semester courses is Jan. 17, according to the university registrar. That is three weeks before the portal now closes.",
+   "Penn State has a second entry point, though. A seven-week session starts March 15, with a regular add deadline of March 18. StateCollege.com's Mike Poorman, who called the extension \"a big break\" for the program, wrote that the session would let coach Matt Campbell bring in players in February and early March who could still take part in spring practice.",
+   "## What Penn State is shopping for",
+   "Quarterback comes first. Rocco Becht will be out of eligibility after Wednesday's Music City Bowl against Kentucky. Alex Manske, his backup, has thrown for 140 yards this season. The other two quarterbacks lined up for 2027 are Kase Evans, a true freshman this year, and incoming recruit Ben Rolapp. Penn State On SI expects the team to pursue a transfer.",
+   "The same site has listed an edge rusher, a receiver, safety and running back among the other needs. The right side of the offensive line joined them when tackle Anthony Donkoh declared for the NFL Draft and guard Cooper Cousins decided to transfer.",
+   "Cousins is one of six Penn State players StateCollege.com lists as headed for the portal, and the only regular starter. Nationally, ESPN put the number of players who have announced plans to enter at more than 2,000.",
+   "This winter's turnover is expected to be smaller than the last one, when Campbell brought in 62 new players, 24 of them from Iowa State. \"I feel really confident in the plan that we have in place,\" general manager Derek Hoodjer said earlier this month, according to Penn State On SI.",
+   "## One move, then a price",
+   "The bill also changes the stakes for players. It allows one transfer without penalty. A second generally costs a year of eligibility, On3 reported, with an exception for a head coaching change; ESPN also lists one for graduates. USA Today reported that athletes who transfer midyear in 2026-27 will be treated as having used their one move.",
+   "Not everyone welcomes the longer window. An unnamed Division I head coach told USA Today it \"creates more chaos and uncertainty around roster-building.\"",
+   "## Analysis: more time cuts both ways",
+   "The extension helps a team that is shopping. Players on teams still in the playoff can wait until their seasons end, and Penn State would have a March session to offer them. For a program that needs a quarterback, a deeper late market is useful.",
+   "The risk is on the other side of the ledger. Every Penn State player who has said he is staying now has until Feb. 8, not Jan. 13, to change his mind, and rivals have as long to make an offer. Campbell said this month that he expected \"an absolute understanding of exactly where we are\" by Christmas Day. Under the new dates, that picture has to hold for more than six weeks after Christmas."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Jan. 13",
+    "note": "Original closing date"
+   },
+   "mid": "+26 days",
+   "right": {
+    "name": "Feb. 8",
+    "note": "New closing date"
+   },
+   "facts": [
+    [
+     "Portal opens",
+     "Monday, Jan. 4"
+    ],
+    [
+     "National championship game",
+     "Jan. 25"
+    ],
+    [
+     "Penn State spring classes begin",
+     "Jan. 11"
+    ],
+    [
+     "Regular add deadline, full semester",
+     "Jan. 17"
+    ],
+    [
+     "Second seven-week session",
+     "Starts March 15, add by March 18"
+    ],
+    [
+     "Penn State players headed for the portal",
+     "6, per StateCollege.com"
+    ]
+   ],
+   "barsTitle": "Length of the football portal window, in days",
+   "bars": [
+    {
+     "k": "January 2026",
+     "v": 15
+    },
+    {
+     "k": "2027, original",
+     "v": 10
+    },
+    {
+     "k": "2027, extended",
+     "v": 36
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Men's Hockey",
+    "text": "Penn State goalie Ryder Fetterolf made 29 saves as the United States beat Slovakia 4-3 on Monday at the World Junior Championship. Wyatt Cullen scored the winner on a late power play. The Americans are 2-0 and face Finland today at 3:30 p.m. ET.",
+    "source": "https://www.espn.com/olympics/hockey/story/_/id/50905115/cullen-late-power-play-goal-us-slovakia-world-juniors"
+   },
+   {
+    "title": "Football",
+    "text": "Running backs Carson Hansen, Cam Wallace and James Peoples all practiced Monday ahead of the bowl, Penn State On SI reported. Hansen is expected to be ready, Wallace is questionable and receiver Chase Sowell remains a game-time decision. Kickoff is Wednesday at 3 p.m. ET on ESPN.",
+    "source": "https://www.si.com/college/pennstate/football/breaking-down-penn-state-offensive-moves-for-the-music-city-bowl"
+   },
+   {
+    "title": "Women's Basketball",
+    "text": "The Lady Lions (2-11, 0-1 Big Ten) play their conference home opener tonight against Purdue (8-5, 0-1) at 6 p.m. ET at Rec Hall, streaming on B1G+.",
+    "source": "https://gopsusports.com/news/2026/12/28/game-day-penn-state-wbb-vs-purdue"
+   }
+  ],
+  "sources": [
+   {
+    "name": "NCAA: DI Board of Directors takes first steps toward implementing PCSA",
+    "url": "https://www.ncaa.org/news/di-board-of-directors-takes-first-steps-toward-implementing-pcsa/"
+   },
+   {
+    "name": "ESPN: NCAA football transfer window extended through Feb. 8",
+    "url": "https://www.espn.com/college-football/story/_/id/50902218/cfb-transfer-window-extended-feb-8-sources-say"
+   },
+   {
+    "name": "StateCollege.com: Good News for Penn State Football, NCAA Extends the Transfer Portal Deadline",
+    "url": "https://www.statecollege.com/articles/penn-state-football/good-news-for-penn-state-football-ncaa-extends-the-transfer-portal-deadline/"
+   },
+   {
+    "name": "Penn State Office of the University Registrar: 2026-27 Academic Calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "USA Today via Yahoo Sports: NCAA extends college football transfer portal into February",
+    "url": "https://sports.yahoo.com/college-football/articles/ncaa-extends-college-football-transfer-185446028.html"
+   },
+   {
+    "name": "On3: NCAA board extends 2027 transfer portal window through February 8",
+    "url": "https://www.on3.com/news/ncaa-board-extends-2027-transfer-portal-window-february-8/"
+   },
+   {
+    "name": "CBS Sports: College football transfer portal window extended in 2027",
+    "url": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/"
+   },
+   {
+    "name": "Nittany Sports Now: NCAA Extending Transfer Portal Window by Several Weeks",
+    "url": "https://nittanysportsnow.com/2026/12/ncaa-extending-transfer-portal-window-by-several-weeks/"
+   },
+   {
+    "name": "StateCollege.com: Tracker, Penn State Football Players Entering the Transfer Portal",
+    "url": "https://www.statecollege.com/articles/penn-state-football/tracker-penn-state-football-players-entering-the-transfer-portal/"
+   },
+   {
+    "name": "The Philadelphia Inquirer: What will Penn State do at quarterback in 2027?",
+    "url": "https://www.inquirer.com/college-sports/penn-state/matt-campbell-rocco-becht-quarterback-moves-transfer-portal-20261210.html"
+   },
+   {
+    "name": "Penn State On SI: What We Know About Penn State's NIL and Roster-Retention Priorities",
+    "url": "https://www.si.com/college/pennstate/football/what-we-know-about-penn-state-nil-and-roster-retention-priorities"
+   },
+   {
+    "name": "Penn State On SI: Ranking Penn State's Biggest Needs in the Transfer Portal for 2027",
+    "url": "https://www.si.com/college/pennstate/football/ranking-penn-state-iggest-needs-in-the-transfer-portal"
+   },
+   {
+    "name": "PennLive via Yahoo Sports: Matt Campbell offers glimpse into Penn State's plan for roster retention",
+    "url": "https://sports.yahoo.com/college-football/articles/matt-campbell-offers-glimpse-penn-110157326.html"
+   },
+   {
+    "name": "ESPN: Cullen's late power-play goal lifts U.S. at world junior championship",
+    "url": "https://www.espn.com/olympics/hockey/story/_/id/50905115/cullen-late-power-play-goal-us-slovakia-world-juniors"
+   },
+   {
+    "name": "FloHockey: USA vs Slovakia, World Juniors 2027",
+    "url": "https://www.flohockey.tv/articles/16705615-usa-vs-slovakia-hockey-live-score-updates-world-juniors-2027"
+   },
+   {
+    "name": "Penn State On SI: Breaking Down Penn State's Offensive Moves for the Music City Bowl",
+    "url": "https://www.si.com/college/pennstate/football/breaking-down-penn-state-offensive-moves-for-the-music-city-bowl"
+   },
+   {
+    "name": "Penn State Athletics: GAME DAY, Penn State WBB vs. Purdue",
+    "url": "https://gopsusports.com/news/2026/12/28/game-day-penn-state-wbb-vs-purdue"
+   }
+  ]
+ },
+ {
   "id": "2026-12-28-lady-lions-purdue-big-ten-preview",
   "date": "2026-12-28",
   "section": "Women's Basketball",

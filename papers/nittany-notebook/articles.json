@@ -1,5 +1,164 @@
 [
  {
+  "id": "2026-12-29-2027-28-campus-housing-waitlist",
+  "date": "2026-12-29",
+  "section": "Housing & Dining",
+  "headline": "No campus room for 2027-28 yet? How Penn State's housing waitlist works and what it costs",
+  "dek": "The request window closed Nov. 3, but University Park's waitlist is open, with offers going out on Monday afternoons through July if space allows. Accepting one is binding for the full year.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "If you missed the fall window to request 2027-28 housing at University Park, you can still get in line. The window closed Nov. 3, but the On-Campus Housing Waitlist has been open in eLiving since Nov. 19. If space is available, Penn State sends offers on Monday afternoons through July.",
+   "A place on the list does not guarantee a room, and accepting an offer commits you for the whole academic year. Winter break is a good time to compare prices and decide what you would say yes to.",
+   "## Who can join",
+   "The waitlist is for students who did not request housing in the fall, as well as those who were not eligible to. Log in to eLiving, open Contracts and choose Waitlist.",
+   "Your odds depend on where you live now. Students who were eligible for the fall process get priority. That group includes anyone living on campus at University Park this year and Commonwealth Campus students planning to move here.",
+   "If you already live off campus at University Park, you can join too, but Penn State says you may not be considered until summer. Have another plan ready.",
+   "If you requested housing on time and never got an invitation, you should not need to sign up. Penn State says those students are moved to the waitlist. Check eLiving to be sure.",
+   "## What an offer looks like",
+   "These later offers are general contracts. You agree to live on campus and are assigned to any open space, so you may not get the building or room type you want.",
+   "Once you accept, you can join a second list, the Preferred Housing Option Waitlist, for a possible move to the type you prefer. That is not guaranteed either, and you would find out only when room assignments post July 27. You can edit your housing and roommate preferences until noon May 1.",
+   "## What it will cost",
+   "Trustees approved a 2.5% increase in undergraduate housing rates at University Park for 2027-28. A double in a traditional hall will be $4,254 per person each semester, and a renovated double will be $4,885. The cheapest listed option is a small double at $3,188.",
+   "Residence hall students also need the new Signature Dining Plan, at $3,063 a semester. That brings a traditional double to $7,317 a semester, or $14,634 for the year. A renovated double comes to $7,948 a semester, or $15,896 for the year.",
+   "Nittany Apartments and White Course Apartments do not require the dining plan. A spot in a two-bedroom, four-person Nittany garden apartment is $5,165 a semester. Campus rates include utilities.",
+   "## Comparing with an apartment",
+   "Compare full-year totals, not monthly rent. Penn State's housing guide says most off-campus leases are split into 12 monthly payments, so you may owe rent for a summer you spend elsewhere. Add utilities, food, transportation and one-time fees, such as application or cleaning charges.",
+   "Also look at who is responsible if a roommate stops paying. The Daily Collegian reported this month that many local leases include \"joint and several\" liability, which can let a landlord hold one tenant responsible for the shortfall.",
+   "Student Legal Services will review your lease for free before you sign. Use the office's online intake form or call 814-867-4388. It does not review sublet contracts.",
+   "There is still time to look. Penn State's guide says some leases open around October, but some units remain available into spring. It also suggests checking the spring Housing Fair. We did not find a published 2027 date; the 2026 fair was held Feb. 5.",
+   "## Do not sign both",
+   "This is the expensive mistake. A campus housing contract and an apartment lease are both binding, and signing one does not cancel the other. Penn State will not release you from a contract just because you decide to live off campus.",
+   "There are exceptions, including leaving the University, studying abroad or taking a University-approved internship. Upper-class students can also try to transfer a 2027-28 contract to someone else, but that costs $100 and is not guaranteed.",
+   "So if you are on the waitlist and find an apartment you like, choose one. If you sign the lease, do not accept a campus offer that follows."
+  ],
+  "graphic": {
+   "title": "Campus housing for 2027-28",
+   "items": [
+    {
+     "big": "Mondays",
+     "label": "When waitlist offers go out, through July, if space is available"
+    },
+    {
+     "big": "$7,948",
+     "label": "Renovated double plus dining plan, per semester"
+    }
+   ],
+   "facts": [
+    [
+     "Where to join",
+     "eLiving > Contracts > Waitlist"
+    ],
+    [
+     "Preferences lock",
+     "Noon, May 1"
+    ],
+    [
+     "Room assignments post",
+     "July 27"
+    ],
+    [
+     "Signature Dining Plan",
+     "$3,063 per semester"
+    ],
+    [
+     "Free lease review",
+     "Student Legal Services, 814-867-4388"
+    ]
+   ],
+   "barsTitle": "Room rate per person, per semester ($)",
+   "bars": [
+    {
+     "k": "Small double",
+     "v": 3188
+    },
+    {
+     "k": "Traditional double",
+     "v": 4254
+    },
+    {
+     "k": "Renovated double",
+     "v": 4885
+    },
+    {
+     "k": "Nittany garden apt. (4)",
+     "v": 5165
+    },
+    {
+     "k": "Eastview single",
+     "v": 6617
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "State College property taxes go up in 2027",
+    "text": "The borough's 2027 budget raises the real estate tax by 3 mills, about 12%, to 27.88 mills. It is the third straight yearly increase. Trash collection rates also rise 15%.",
+    "source": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "title": "Live music nearby in January",
+    "text": "Pine Grove Hall in Pine Grove Mills has four more shows featuring local talent on Jan. 2, 9, 14 and 30. Tickets and reservations are on the venue's website.",
+    "source": "https://www.statecollege.com/articles/entertainment-news/pine-grove-hall-to-host-5-concerts-highlighting-local-talent-through-january/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Housing: Current Students, 2027-28 LiveOn process and waitlists",
+    "url": "https://liveon.psu.edu/university-park/current-students"
+   },
+   {
+    "name": "Penn State Housing: Manage Your HFS Contract",
+    "url": "https://liveon.psu.edu/university-park/contract"
+   },
+   {
+    "name": "Penn State Housing: Housing and Food Rates 2027-28",
+    "url": "https://liveon.psu.edu/university-park/news/housing-and-food-rates-2027-28-academic-year"
+   },
+   {
+    "name": "Penn State News: Board of Trustees approves housing and dining rates for 2027-28 (July 2026)",
+    "url": "https://www.psu.edu/news/administration/story/board-trustees-approves-housing-and-dining-rates-2027-28-academic-year"
+   },
+   {
+    "name": "Penn State Student Affairs: Housing options, Get Started",
+    "url": "https://studentaffairs.psu.edu/involvement-student-life/housing-options-penn-state/living-campus/get-started"
+   },
+   {
+    "name": "Penn State Student Affairs: Off-Campus Support",
+    "url": "https://studentaffairs.psu.edu/support-safety/care-concern/off-campus-student"
+   },
+   {
+    "name": "Penn State Student Legal Services: Resources",
+    "url": "https://studentaffairs.psu.edu/support-safety/legal/resources"
+   },
+   {
+    "name": "The Daily Collegian: What to know before moving off campus (Dec. 10, 2026)",
+    "url": "https://www.psucollegian.com/news/price-range-lease-timelines-what-to-know-before-moving-off-campus/article_33eba640-b7cb-4dd6-804f-4bb3bd5e8320.html"
+   },
+   {
+    "name": "Penn State News: Spring 2026 Housing Fair, Feb. 5",
+    "url": "https://www.psu.edu/news/student-affairs/story/penn-state-hosts-spring-2026-housing-fair-feb-5-virtual-fair-follow"
+   },
+   {
+    "name": "StateCollege.com: 4 Centre Region municipalities increase real estate taxes for 2027 (Dec. 24, 2026)",
+    "url": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "name": "StateCollege.com: Pine Grove Hall to host 5 concerts (Dec. 23, 2026)",
+    "url": "https://www.statecollege.com/articles/entertainment-news/pine-grove-hall-to-host-5-concerts-highlighting-local-talent-through-january/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "College Avenue State College Pennsylvania",
+    "Downtown State College Pennsylvania",
+    "Penn State University Park residence hall"
+   ],
+   "alt": "A view of State College and the Penn State University Park area",
+   "caption": "The State College area, where Penn State students choose between campus housing and off-campus apartments (file photo)."
+  }
+ },
+ {
   "id": "2026-12-28-summer-study-abroad-jan-20",
   "date": "2026-12-28",
   "section": "Student Guide",

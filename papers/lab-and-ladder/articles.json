@@ -1,5 +1,143 @@
 [
   {
+    "id": "2026-12-29-spring-career-fairs-hiring-outlook",
+    "date": "2026-12-29",
+    "section": "Careers & Internships",
+    "headline": "Penn State's spring hiring fairs start Jan. 27 as employers forecast 14% more graduate jobs",
+    "dek": "Spring Career Days gives internships and full-time jobs a day each at the HUB, and a national survey of employers expects more hiring for the Class of 2027, though not in every industry.",
+    "byline": "Jose R. Cisneros",
+    "readMinutes": 4,
+    "body": [
+      "Penn State's spring recruiting season opens Wednesday, Jan. 27, when Spring Career Days begins at the HUB-Robeson Center at University Park. The two-day fair is the first of at least five dated career events for Penn State students between late January and early March, according to university career pages. It comes as the National Association of Colleges and Employers, or NACE, reports that employers expect to hire more graduates from the Class of 2027 than they did from the Class of 2026.",
+      "## Pick the right day",
+      "The two days serve different students. Jan. 27 is for co-ops and internships, with recruiters from broad fields such as business, communications, education and health care. Jan. 28 is for full-time positions, mainly in the sciences, engineering, information sciences and technology, and related fields. Both days run from 11 a.m. to 4 p.m.",
+      "In its information for recruiters, Career Services calls the event \"a large format fair with hundreds of recruiters and thousands of students.\" Employers can also book interview tables for the day after each recruiting day, so a good conversation on Wednesday could lead to an interview on Thursday.",
+      "Before the fair, there is a resume review from 2 to 4 p.m. on Jan. 21 at the Bank of America Career Services Building. No registration is needed. Career Services recommends business professional dress and visiting your top employers early, because lines are common. University Park students who don't own a suit can get a free professional outfit from its Professional Attire Closet.",
+      "## Four more dates for February and March",
+      "The College of Engineering holds its spring fair from 1 to 6 p.m. on Feb. 10 at The Penn Stater Hotel & Conference Center. It is free, open to all engineering students and covers co-ops, internships and entry-level jobs. The college suggests bringing eight to 10 printed resumes.",
+      "The Earth, Environment, and Sustainability Career Fair follows on Feb. 17 at the HUB. In Erie, Penn State Behrend's All-Access Career Fair runs from 11 a.m. to 3 p.m. on Feb. 25 in Erie Hall, with no student registration required. Education Career Day, where school districts recruit future K-12 teachers, is March 3 at the HUB. Other colleges and campuses run their own fairs, and many of those had no date on the university's main list.",
+      "## What the national forecast says",
+      "NACE published its Job Outlook 2027 findings on Nov. 18. The projected median increase in hiring is 14%. Just over a third of employers, 34%, plan to hire more graduates, and more than half plan to hold steady. Around 10% expect to cut entry-level hiring, mostly because of tighter budgets and reduced business needs. Starting pay is expected to be 4.2% higher than for the Class of 2026.",
+      "On artificial intelligence, 1% of employers said they were considering replacing entry-level workers with it, down from 11% a year earlier.",
+      "NACE itself adds a caution. The outlook, it says, is \"optimistic for the Class of 2027, but not across all industries or organizations.\"",
+      "## How much weight it can bear",
+      "The forecast measures plans, not completed hires. NACE collected answers from Aug. 6 to Sept. 11, so they came in before most fall recruiting had happened. The full survey had 311 respondents, but the 14% projection rests on a smaller group of 150: 133 NACE members and 17 other employers. The members who answered were 19.1% of those eligible. None of the figures is specific to Penn State.",
+      "Analysis: A median of 14% can hide a lot. If only a third of employers plan to grow, the gains are concentrated, and a student's prospects depend on which employers are in the room. That makes the list of attending companies, which students can search through Nittany Lion Careers, more useful than the national number.",
+      "Analysis: The date to watch may come before the fair does. Career Services says employers using on-campus interviewing usually set their resume deadlines about 20 days before the interview. For an interview in the last week of January, that would fall around Jan. 8, just days after university offices reopen on Jan. 4. Deadlines vary by employer, so the listing itself is the place to check. A resume finished over winter break would be ready for either route."
+    ],
+    "graphic": {
+      "left": {
+        "name": "+14%",
+        "note": "projected median increase in hiring, Class of 2027 vs. Class of 2026"
+      },
+      "mid": "and",
+      "right": {
+        "name": "34%",
+        "note": "of employers plan to increase hiring"
+      },
+      "facts": [
+        [
+          "Jan. 27",
+          "Spring Career Days: co-ops and internships, HUB"
+        ],
+        [
+          "Jan. 28",
+          "Spring Career Days: full-time jobs, HUB"
+        ],
+        [
+          "Feb. 10",
+          "Engineering fair, The Penn Stater"
+        ],
+        [
+          "Feb. 17",
+          "Earth, Environment, and Sustainability fair, HUB"
+        ],
+        [
+          "Feb. 25",
+          "Behrend All-Access Career Fair, Erie"
+        ],
+        [
+          "March 3",
+          "Education Career Day, HUB"
+        ]
+      ],
+      "barsTitle": "Employers considering replacing entry-level workers with AI (%, NACE)",
+      "bars": [
+        {
+          "k": "Last year's survey",
+          "v": 11
+        },
+        {
+          "k": "This year's survey",
+          "v": 1
+        }
+      ]
+    },
+    "image": {
+      "queries": [
+        "HUB-Robeson Center",
+        "Penn State University Park campus",
+        "Old Main Penn State"
+      ],
+      "alt": "A view of Penn State's University Park campus",
+      "caption": "Penn State's University Park campus (file photo)."
+    },
+    "briefs": [
+      {
+        "title": "$2.9 million to study the stroke clots surgeons can't remove",
+        "text": "A team led by Penn State biomedical engineer Keefe Manning has received a four-year, $2.9 million National Institutes of Health grant to study why some blood clots resist surgical removal. Manning says up to 15% of clots in acute ischemic stroke are inoperable. Baylor University and Penn State's Hershey Medical Center are collaborating. Penn State announced the grant Dec. 9.",
+        "source": "https://www.psu.edu/news/engineering/story/nih-renews-support-stroke-research-29m-model-blood-vessel-blockage"
+      },
+      {
+        "title": "Health systems hold every hospital bed in more areas",
+        "text": "Health systems owned or managed all the hospital beds in 35% of U.S. commuting zones in 2023, up from 25% in 2016, according to a Penn State study in Medical Care Research and Review. Hayou Bi, a doctoral candidate, is first author. The researchers note that health system presence is typically, though not always, associated with higher costs.",
+        "source": "https://www.psu.edu/news/research/story/complex-constellation-factors-influences-where-us-health-systems-operate"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Penn State Student Affairs: Career Events",
+        "url": "https://studentaffairs.psu.edu/career-readiness/career-events"
+      },
+      {
+        "name": "Penn State Student Affairs: Spring Career Days, Students & Recent Alumni",
+        "url": "https://studentaffairs.psu.edu/career-readiness/career-events/spring-career-day/students-alumni"
+      },
+      {
+        "name": "Penn State Student Affairs: Spring Career Days, Employers",
+        "url": "https://studentaffairs.psu.edu/career-readiness/career-events/spring-career-day/employers"
+      },
+      {
+        "name": "Penn State College of Engineering: Engineering Career Fair",
+        "url": "https://career.engr.psu.edu/ecw/students/fair.aspx"
+      },
+      {
+        "name": "Penn State Behrend: Career and Internship Fair Information for Students",
+        "url": "https://behrend.psu.edu/academics/academic-services/career-services/events/career-fairs/student-info"
+      },
+      {
+        "name": "NACE: Employers Expect Hiring, Salaries to Climb for the Class of 2027 (Nov. 18, 2026)",
+        "url": "https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027"
+      },
+      {
+        "name": "NACE press release: Employers Project Hiring, Salary Increases for the College Class of 2027",
+        "url": "https://www.naceweb.org/about-us/press/2026/employers-project-hiring-salary-increases-for-the-college-class-of-2027"
+      },
+      {
+        "name": "Penn State News: NIH renews support for stroke research with $2.9M to model blood vessel blockage (Dec. 9, 2026)",
+        "url": "https://www.psu.edu/news/engineering/story/nih-renews-support-stroke-research-29m-model-blood-vessel-blockage"
+      },
+      {
+        "name": "Penn State News: Complex constellation of factors influences where US health systems operate (Dec. 1, 2026)",
+        "url": "https://www.psu.edu/news/research/story/complex-constellation-factors-influences-where-us-health-systems-operate"
+      },
+      {
+        "name": "Medical Care Research and Review (2026), DOI 10.1177/10775587261469029",
+        "url": "https://doi.org/10.1177/10775587261469029"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-film-teams-flops-box-office",
     "date": "2026-12-28",
     "section": "Discoveries",

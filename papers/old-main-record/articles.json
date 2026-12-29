@@ -1,5 +1,183 @@
 [
  {
+  "id": "2026-12-29-college-township-casino-money-below-projection",
+  "date": "2026-12-29",
+  "section": "State College",
+  "headline": "College Township expects $520,851 from Happy Valley Casino in 2027, far below $1.38 million projection",
+  "dek": "The township's casino payments will soften an 11% property tax increase, but they are budgeted at about 38% of the first-year figure in the developer's impact report.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "College Township has budgeted $520,851 in payments from Happy Valley Casino for 2027, the first full calendar year the casino at the Nittany Mall will be open. The developer's local impact report had projected about $1.38 million for the township in the first year.",
+   "The money is arriving in a season of tax increases. Township council adopted a 2027 budget on Dec. 17 that raises the property tax rate by 0.65 mills, to 6.75, StateCollege.com reported. That is an increase of about 11% and the township's first in six years. It adds $72.23 a year for a home at the average assessed value.",
+   "## Where the money comes from",
+   "Pennsylvania casinos pay a local share assessment on what they keep from gamblers. College Township receives 2% of slot machine revenue and 1% of table game revenue, according to a township fact sheet.",
+   "Payments began in the second half of 2026, and the township expects $254,502 by the end of the year. Next year's budgeted amount equals 1.126 mills of property tax. That is more than the size of the increase itself.",
+   "\"We're leveraging Local Share Assessment funds to help minimize the proposed 2027 tax increase,\" Township Manager Adam Brumbaugh said, according to StateCollege.com.",
+   "The mall also figures in the tax increase. Its owner, Namdar Realty Group, owes the township more than $160,000 for sinkhole repairs and legal fees, the Centre Daily Times reported. Brumbaugh called the unpaid judgment a \"significant contributing factor\" in the increase. Namdar had not responded to the newspaper's requests for comment.",
+   "## Why it is less than projected",
+   "The payments are a percentage, so they rise and fall with the casino's business. A study commissioned by the township estimated $66.1 million in gaming revenue in the first full year, or about $5.5 million a month. No month has come close.",
+   "The casino took in $3.61 million in May, its first full month. Revenue fell to $2.04 million in September, the lowest full month so far, even with three Penn State home football games.",
+   "It has recovered some ground since. State figures show $2.35 million in October and $2.46 million in November. From its late April opening through November, the casino's revenue totals about $18.5 million, by the Record's addition of published monthly figures.",
+   "In November it ranked 17th among the state's 18 casinos, ahead of only The Casino at Nemacolin. Parx Shippensburg, another small casino, took in $3.58 million.",
+   "A much larger number has also circulated. The Centre Daily Times reported last week that the casino has collected more than $170 million from slot machines and paid out more than $160 million. The local share is based on what is left after payouts, not on the larger sum.",
+   "## What the county gets",
+   "Centre County commissioners approved a 33% property tax increase on Dec. 22, but casino payments will not flow directly into the county budget. \"Centre County government will be receiving no direct funds from the casino, not a penny,\" an official told WJAC when the casino opened in April.",
+   "A matching share, also 2% of slots and 1% of tables, goes to the Commonwealth Financing Authority, a state agency, for Centre County. Local-share grants from that agency are awarded competitively, so the county and its municipalities would have to apply.",
+   "## What to watch",
+   "At November's pace, the township's share would be about $45,000 a month, by the Record's calculation. That works out to roughly $544,000 over a year, slightly above the budgeted amount. A return to September's level would put it below.",
+   "The Pennsylvania Gaming Control Board published November's figures on Dec. 17. December's report, expected in January, will show how the casino did in a month that includes Penn State's winter break."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$520,851",
+    "note": "Casino payments in College Township's 2027 budget"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "$1.38M",
+    "note": "First-year projection in the developer's impact report"
+   },
+   "facts": [
+    [
+     "Expected by the end of 2026",
+     "$254,502"
+    ],
+    [
+     "Township share of slot revenue",
+     "2%"
+    ],
+    [
+     "Township share of table game revenue",
+     "1%"
+    ],
+    [
+     "2027 tax increase, average home",
+     "$72.23 a year"
+    ],
+    [
+     "Casino revenue, November",
+     "$2,464,341"
+    ]
+   ],
+   "barsTitle": "Happy Valley Casino monthly revenue, 2026 ($ millions)",
+   "bars": [
+    {
+     "k": "May",
+     "v": 3.61
+    },
+    {
+     "k": "June",
+     "v": 2.41
+    },
+    {
+     "k": "July",
+     "v": 2.51
+    },
+    {
+     "k": "August",
+     "v": 2.26
+    },
+    {
+     "k": "September",
+     "v": 2.04
+    },
+    {
+     "k": "October",
+     "v": 2.35
+    },
+    {
+     "k": "November",
+     "v": 2.46
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Digging on South Allen Street today and Wednesday",
+    "text": "State College Borough announced travel restrictions for Dec. 29 and 30 while a contractor excavates at 628 S. Allen St., between East Hamilton and East Prospect avenues.",
+    "source": "https://statecollegepa.us/680/News-Announcements"
+   },
+   {
+    "title": "Borough picks up holiday trees Jan. 4 to 14",
+    "text": "State College crews will collect fresh-cut trees for recycling during the first two weeks of January, according to the borough.",
+    "source": "https://statecollegepa.us/680/News-Announcements"
+   },
+   {
+    "title": "State College officer faces citation and internal review",
+    "text": "Penn State police cited an off-duty borough officer for disorderly conduct over a Dec. 1 encounter outside the Bryce Jordan Center, the Centre Daily Times reported. No plea had been entered, and the borough called it a personnel matter.",
+    "source": "https://www.newsbreak.com/centre-daily-times-1592552/5095822704728-state-college-police-officer-under-internal-investigation-after-citation"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com, \"4 Centre Region Municipalities Increase Real Estate Taxes for 2027,\" Dec. 24, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/4-centre-region-municipalities-increase-real-estate-taxes-for-2027/"
+   },
+   {
+    "name": "College Township, \"Proposed Casino Frequently Asked Questions,\" Jan. 15, 2026",
+    "url": "https://collegetownship.org/DocumentCenter/View/2381/Proposed-Casino-FAQs-01-15-26-PDF?bidId="
+   },
+   {
+    "name": "Pennsylvania Gaming Control Board, \"PGCB reports November Gaming Revenue,\" Dec. 17, 2026",
+    "url": "https://gamingcontrolboard.pa.gov/news-and-transparency/press-release/pgcb-reports-november-gaming-revenue"
+   },
+   {
+    "name": "Pennsylvania Gaming Control Board, \"October Revenue Hits All-Time High,\" Nov. 17, 2026",
+    "url": "https://gamingcontrolboard.pa.gov/news-and-transparency/press-release/october-revenue-hits-all-time-high"
+   },
+   {
+    "name": "Centre Daily Times via NewsBreak, \"Why Nittany Mall may be partly responsible for College Township's tax increase,\" December 2026",
+    "url": "https://www.newsbreak.com/centre-daily-times-1592552/5079778629786-why-nittany-mall-may-be-partly-responsible-for-college-township-s-tax-increase"
+   },
+   {
+    "name": "Centre Daily Times via NewsBreak, \"What are the biggest jackpots won at Happy Valley Casino in 2026? Take a look,\" Dec. 24, 2026",
+    "url": "https://www.newsbreak.com/centre-daily-times-1592552/5089434573502-what-are-the-biggest-jackpots-won-at-happy-valley-casino-in-2026-take-a-look"
+   },
+   {
+    "name": "Onward State, \"Happy Valley Casino Reports Lowest Monthly Revenue Since Opening,\" Oct. 26, 2026",
+    "url": "https://onwardstate.com/2026/10/26/happy-valley-casino-reports-lowest-monthly-revenue-since-opening/"
+   },
+   {
+    "name": "Gambling.com, \"Happy Valley Casino Revenue Falls To $2.04M In September,\" October 2026",
+    "url": "https://www.gambling.com/us/news/happy-valley-casino-revenue-falls-in-september"
+   },
+   {
+    "name": "GGB Magazine, \"Happy Valley Casino's Impact Outlined in New Study,\" Sept. 23, 2025",
+    "url": "https://ggbmagazine.com/articles/happy-valley-casino-college-township-impact-study/"
+   },
+   {
+    "name": "WJAC, \"'Not a penny:' How much revenue will Centre County gov't receive from new casino?\" April 28, 2026",
+    "url": "https://wjactv.com/news/local/not-a-penny-how-much-revenue-will-centre-county-govt-receive-from-new-casino"
+   },
+   {
+    "name": "Citizen Portal, summary of Centre County commissioners' meeting on casino funds, April 29, 2026",
+    "url": "https://citizenportal.ai/articles/7890089/Pennsylvania/Centre-County/County-reports-voter-registration-totals-and-clarifies-mini-casino-will-not-pay-the-county-directly"
+   },
+   {
+    "name": "WPSU, \"Centre County Commissioners approve 33% property tax increase, consider senior center consolidation,\" Dec. 22, 2026",
+    "url": "https://radio.wpsu.org/2026-12-22/centre-county-commissioners-approve-33-property-tax-increase-consider-senior-center-consolidation"
+   },
+   {
+    "name": "State College Borough, News & Announcements, December 2026",
+    "url": "https://statecollegepa.us/680/News-Announcements"
+   },
+   {
+    "name": "Centre Daily Times via NewsBreak, \"State College police officer under internal investigation after citation,\" Dec. 28, 2026",
+    "url": "https://www.newsbreak.com/centre-daily-times-1592552/5095822704728-state-college-police-officer-under-internal-investigation-after-citation"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Nittany Mall",
+    "College Township Centre County Pennsylvania",
+    "State College Pennsylvania"
+   ],
+   "alt": "A view of the State College, Pennsylvania, area, where the Nittany Mall is located",
+   "caption": "The Nittany Mall, home of Happy Valley Casino, is in College Township, near State College (illustrative file photo)."
+  }
+ },
+ {
   "id": "2026-12-28-dubois-last-semester-no-approved-sale",
   "date": "2026-12-28",
   "section": "Commonwealth Campuses",
