@@ -1,5 +1,153 @@
 [
   {
+    "id": "2026-12-30-loop-quantum-gravity-40-years",
+    "date": "2026-12-30",
+    "section": "Discoveries",
+    "headline": "Penn State physicist's theory of woven spacetime turns 40, with its Big Bounce still disputed",
+    "dek": "Abhay Ashtekar's 1986 paper launched loop quantum gravity, which replaces the Big Bang with a bounce. A new review says a measurement about 13 times sharper than today's could help test it.",
+    "byline": "Jose R. Cisneros",
+    "readMinutes": 4,
+    "body": [
+      "Forty years ago, physicist Abhay Ashtekar published a paper in Physical Review Letters that rewrote Einstein's equations in a simpler form. It became the starting point for loop quantum gravity, a theory in which space itself comes in tiny, discrete pieces. Ashtekar, now Atherton Professor of Physics at Penn State, looked back on the anniversary in a Q&A the university published Dec. 17. Nine days earlier, he and two colleagues in Spain had posted a review of the theory's biggest claim: that the universe began with a bounce, not a bang.",
+      "## The problem it tries to solve",
+      "Physics has two rulebooks. General relativity describes gravity as the curving of smooth, continuous spacetime. Quantum mechanics describes particles, and it deals in probabilities. The two conflict where gravity is extreme and distances are minute, as in black holes and the first instants of the universe.",
+      "Ashtekar's 1986 paper swapped the usual mathematical variables for new ones, now named after him. In the Q&A, he says \"the equations became extremely simple, which was kind of a shock to the relativity community at the time.\" The theory built on them pictures spacetime as a fabric woven from quantum threads, or loops. Seen from far enough away, the fabric looks smooth.",
+      "Ashtekar moved to Penn State in 1993 and directed its new center for gravitational physics. Former postdocs and graduate students went on to start groups in Europe, Asia and South America. \"Now there are dozens of groups working in this area, and the field is thriving,\" he says.",
+      "## A bounce instead of a bang",
+      "Run Einstein's equations backward and the universe shrinks to a point of infinite density, where the math fails. Loop quantum cosmology, which applies the theory to the whole universe, gives a different answer. Density peaks at about 41% of a natural limit called the Planck density, according to the new review. An earlier, contracting universe then rebounds into the expanding one we see.",
+      "The review is by Ashtekar, Beatriz Elizaga Navascués of the University of Castilla-La Mancha and Javier Olmedo of the University of Granada. It was posted Dec. 8 to arXiv, where papers appear before or apart from journal peer review.",
+      "The authors look for traces of the bounce in the cosmic microwave background, the oldest light in the universe. For most features, their model matches the standard picture of the early universe. It departs at the largest scales, where satellite maps show patterns the standard picture doesn't readily explain. In 2020, Ashtekar and colleagues reported that their approach resolved two of three such anomalies.",
+      "## The case against",
+      "Some of the sharpest criticism has come from inside Penn State. Martin Bojowald, of the university's Institute for Gravitation and the Cosmos, wrote in the journal Universe in 2021 that in loop quantum cosmology \"exuberant claims of observability coexist with serious objections against the conceptual and physical viability\" of its current versions. He argued that the 2020 result rested on assumptions that had not been justified.",
+      "Data have also closed off one route. In 2023, Bartjan van Tent, Paola Delgado and Ruth Durrer searched Planck satellite data for a statistical fingerprint, called a bispectrum, expected from one class of bounce models. They reported that versions able to substantially ease the anomalies were excluded, by at least 5.4 standard deviations. That rules out one explanation of the anomalies, not every bounce.",
+      "The new review lists limits of its own. How the full theory behaves over time remains an open problem. One key input, the amount of expansion between the bounce and the start of inflation, was chosen to fit observations.",
+      "## What could settle it",
+      "The review points to one number to watch: optical depth, which measures how much the universe's oldest light was scattered on its way to us. The bounce model puts it about 10% higher than standard inflation does. Today's uncertainty is about 13%, too large to tell the two apart. The authors say planned missions should cut it to about 1%.",
+      "Analysis: That is the useful way to read this anniversary. After four decades the theory has a community, prizes and a stated prediction, but no confirmation. A better measurement would not prove that spacetime is woven from loops, since other physics could shift the same number. It could, however, make the bounce model easier to reject, and that is what a testable idea needs.",
+      "Ashtekar doesn't claim to know the ending. \"I don't know exactly where loop quantum gravity will take us,\" he says, \"but there are still plenty of questions.\""
+    ],
+    "graphic": {
+      "left": {
+        "name": "10%",
+        "note": "how much higher the bounce model puts optical depth than standard inflation does"
+      },
+      "mid": "vs.",
+      "right": {
+        "name": "13%",
+        "note": "approximate uncertainty in today's measurement"
+      },
+      "facts": [
+        [
+          "1986",
+          "Ashtekar's paper in Physical Review Letters"
+        ],
+        [
+          "1993",
+          "Moves to Penn State; gravity center launches"
+        ],
+        [
+          "2020",
+          "Team reports the bounce eases two of three sky anomalies"
+        ],
+        [
+          "2021",
+          "Penn State colleague Martin Bojowald disputes the claim"
+        ],
+        [
+          "2023",
+          "Planck data exclude one class of bounce explanations"
+        ],
+        [
+          "Dec. 8, 2026",
+          "New review posted to arXiv"
+        ]
+      ],
+      "barsTitle": "Can the test tell them apart? Optical depth, in %",
+      "bars": [
+        {
+          "k": "Uncertainty today",
+          "v": 13
+        },
+        {
+          "k": "Shift the bounce model predicts",
+          "v": 10
+        },
+        {
+          "k": "Uncertainty expected from planned missions",
+          "v": 1
+        }
+      ]
+    },
+    "image": {
+      "file": "File:Ilc 9yr moll4096.png",
+      "queries": [
+        "cosmic microwave background WMAP",
+        "Planck spacecraft",
+        "Davey Laboratory Penn State"
+      ],
+      "alt": "The cosmic microwave background, the oldest light in the universe",
+      "caption": "The cosmic microwave background, the ancient light in which researchers look for traces of a bounce (illustrative)."
+    },
+    "briefs": [
+      {
+        "title": "How well a cow digests fiber is partly in its genes",
+        "text": "A Penn State team led by dairy geneticist Chad Dechow estimates that 10% to 15% of the variation in how well dairy cattle digest fiber is heritable, The Dairy News reported Dec. 29. The project, supported by Holstein Association USA, drew on more than 1,300 fecal samples. Better digestion went with higher milk-fat concentration but lower milk yield.",
+        "source": "https://dairynews.today/news/penn_state_research_puts_heritability_of_cattle_fibre_digestion_at_10_to_15_2883447.html"
+      },
+      {
+        "title": "Pak Kin Wong named a 2027 IEEE fellow",
+        "text": "Pak Kin Wong, professor of biomedical engineering and mechanical engineering, has been named an IEEE fellow for his contributions to nanobiosensing techniques for biomedical applications. It is the organization's highest grade of membership, and fewer than 0.1% of eligible members are selected each year. Penn State announced the honor Dec. 21; it takes effect Jan. 1.",
+        "source": "https://www.psu.edu/news/engineering/story/biomedical-engineering-professor-named-2027-ieee-fellow"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Penn State News: Q&A: How 40 years of loop quantum gravity has shaped astronomy and physics (Dec. 17, 2026)",
+        "url": "https://www.psu.edu/news/eberly-college-science/story/qa-how-40-years-loop-quantum-gravity-has-shaped-astronomy-and-physics"
+      },
+      {
+        "name": "Ashtekar, Elizaga Navascués and Olmedo, Loop Quantum Cosmology: A Review of the Current Status, arXiv:2612.10143 (Dec. 8, 2026)",
+        "url": "https://arxiv.org/abs/2612.10143"
+      },
+      {
+        "name": "Ashtekar, Physical Review Letters 57, 2244 (1986)",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.57.2244"
+      },
+      {
+        "name": "Eberly College of Science: 2020 study of cosmic microwave background anomalies (July 29, 2020)",
+        "url": "https://science.psu.edu/news/Ashtekar7-2020"
+      },
+      {
+        "name": "Physical Review Letters (2020), DOI 10.1103/PhysRevLett.125.051302",
+        "url": "https://doi.org/10.1103/PhysRevLett.125.051302"
+      },
+      {
+        "name": "Bojowald, Cosmic Tangle: Loop Quantum Cosmology and CMB Anomalies, Universe 7, 186 (2021)",
+        "url": "https://www.mdpi.com/2218-1997/7/6/186"
+      },
+      {
+        "name": "van Tent, Delgado and Durrer, Constraining the bispectrum from bouncing cosmologies with Planck, Physical Review Letters (2023), DOI 10.1103/PhysRevLett.130.191002",
+        "url": "https://arxiv.org/abs/2212.05977v2"
+      },
+      {
+        "name": "Scientific American: The Universe Began with a Bang, Not a Bounce, New Studies Find",
+        "url": "https://scientificamerican.com/article/the-universe-began-with-a-bang-not-a-bounce-new-studies-find"
+      },
+      {
+        "name": "International Society on Loop Quantum Gravity: Prizes and Awards",
+        "url": "https://www.islqg.com/prizes-and-awards"
+      },
+      {
+        "name": "The Dairy News: Penn State research puts heritability of cattle fibre digestion at 10% to 15% (Dec. 29, 2026)",
+        "url": "https://dairynews.today/news/penn_state_research_puts_heritability_of_cattle_fibre_digestion_at_10_to_15_2883447.html"
+      },
+      {
+        "name": "Penn State News: Biomedical engineering professor named 2027 IEEE fellow (Dec. 21, 2026)",
+        "url": "https://www.psu.edu/news/engineering/story/biomedical-engineering-professor-named-2027-ieee-fellow"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-spring-career-fairs-hiring-outlook",
     "date": "2026-12-29",
     "section": "Careers & Internships",
