@@ -1,5 +1,165 @@
 [
  {
+  "id": "2026-12-31-addison-court-pledge-deadline",
+  "date": "2026-12-31",
+  "section": "State College",
+  "headline": "State College's $15.75 million plan to save Addison Court nears its first deadline",
+  "dek": "The borough asked partners to pledge money by Saturday for the downtown senior building. A new report says Pennsylvania loses affordable housing protections at nearly twice the national rate.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "State College wants its partners' financial commitments for Addison Court in hand by Saturday, Jan. 2, ahead of a tax credit application expected in February. The credits are central to the borough's plan to keep the 89-unit building at 120 E. Beaver Ave. as affordable housing for older residents and people with disabilities.",
+   "The deadline comes as new research shows how common the problem is. About 23% of the Pennsylvania apartment buildings ever funded with Low-Income Housing Tax Credits have left the program and its rent limits, WPSU reported Tuesday. The national figure is 12%.",
+   "## How the purchase would work",
+   "Addison Court was built in 1994 with tax credits that required 30 years of low-income housing. That period ended in December 2024. PrimeCore Properties, a local developer, later bought the building for $6.95 million, according to county records cited by StateCollege.com.",
+   "Borough Council voted unanimously in August to buy it from PrimeCore for $15.75 million. The borough would then lease the property back to the company, which would renovate it and apply to the Pennsylvania Housing Finance Agency for new credits. Those would come with 40 years of affordability rules.",
+   "The price is split into three payments. The first is $250,000. Another $5 million is due when the tax credit application is filed, and $10.5 million is due at closing, which is expected in June 2027.",
+   "## Who has pledged money",
+   "The borough committed $100,000 toward the cost of applying. Ferguson Township pledged $6,000, and College and Patton townships pledged $5,000 each. The Chamber of Business and Industry of Centre County added $10,000 in December. That makes $126,000 in all, by the Record's count of published pledges.",
+   "The outside pledges are small next to the price, but they have another purpose. Borough Manager Tom Fountaine wrote in his request that contributions would make the application more competitive by \"showing broad stakeholder support,\" StateCollege.com reported.",
+   "Harris Township declined. Supervisors were reluctant to spend on a project in another municipality or on a private company's application. \"We have to take care of our own here,\" Supervisor Frank Harden said at an October meeting.",
+   "## What it could cost borough taxpayers",
+   "The tax credits would cover only part of the purchase. The borough expects to receive about $3 million from the program and will probably have to borrow. Fountaine told council in August that repayment could start in 2028. If no other money comes in, he said, it could require a real estate tax increase of up to two mills.",
+   "For a home with a $300,000 market value, two mills would cost about $98 a year before any homestead exclusion. That is the Record's calculation, based on published figures for the three-mill increase council approved last week for 2027.",
+   "## If the credits do not come through",
+   "PrimeCore has five years to win the credits. If it fails, the borough can keep the building, make PrimeCore buy it back or sell it to someone else.",
+   "The company has also prepared for that outcome. On Dec. 2 it showed the Planning Commission a proposal to turn the building into an 84-room extended-stay hotel. \"This is Plan C for this building,\" project engineer Tony Fruchtl said. A separate plan to replace it with student apartments received conditional approval in October.",
+   "Fifty of the 89 apartments were leased as of the council vote in August. A deed covenant reportedly protects people who lived there at the end of 2024 from eviction without cause until Dec. 31, 2027.",
+   "## Other local homes at risk",
+   "Addison Court is not the only case. In Ferguson Township, rent limits on the 49 homes at Sylvan View Estate also expired at the end of 2024, and an effort to preserve them was still pending in November. Limits on 60 units at Ashworth Woods in Harris Township are due to expire in 2028, StateCollege.com reported.",
+   "Statewide, restrictions on more than 43,000 rental units are set to end within 10 years, the housing finance agency said in September. That is about a third of the state's federally supported properties.",
+   "## What to watch",
+   "The agency's 2027 deadline for one type of credit, known as the 9% credit, is tentatively 3 p.m. on Feb. 17. Published reports do not say which type PrimeCore will seek. The agency is also due to publish a searchable database of affordable rental housing in 2027, which would let residents see when protections end."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$15.75M",
+    "note": "Price the borough agreed to pay for Addison Court"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "$3M",
+    "note": "Approximate amount the borough expects from tax credits"
+   },
+   "facts": [
+    [
+     "Apartments in the building",
+     "89"
+    ],
+    [
+     "Leased as of August",
+     "50"
+    ],
+    [
+     "Affordability period if credits are won",
+     "40 years"
+    ],
+    [
+     "Time PrimeCore has to win credits",
+     "5 years"
+    ],
+    [
+     "Expected closing",
+     "June 2027"
+    ]
+   ],
+   "barsTitle": "Published pledges toward the tax credit application ($)",
+   "bars": [
+    {
+     "k": "State College Borough",
+     "v": 100000
+    },
+    {
+     "k": "Chamber (CBICC)",
+     "v": 10000
+    },
+    {
+     "k": "Ferguson Township",
+     "v": 6000
+    },
+    {
+     "k": "College Township",
+     "v": 5000
+    },
+    {
+     "k": "Patton Township",
+     "v": 5000
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "First Night fills downtown today from noon",
+    "text": "First Night State College lists 30 performances and workshops between noon and 11:30 p.m. Most require a $15 button. The Mr. Music show at Schlow Library at 3:30 p.m. is listed as free.",
+    "source": "https://firstnightstatecollege.com/performances/"
+   },
+   {
+    "title": "Spring student parking permits go on sale Monday",
+    "text": "Online registration for University Park students opens at 10 a.m. on Jan. 4. Penn State says permits are limited and sold first-come, first-served. Students need an active Penn State account and their license plate information.",
+    "source": "https://www.psu.edu/news/finance-and-business/story/spring-student-parking-registration-starts-monday-jan-4"
+   }
+  ],
+  "sources": [
+   {
+    "name": "StateCollege.com, \"Townships Commit Support for Addison Court Preservation Effort,\" Nov. 27, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/townships-commit-support-for-addison-court-preservation-effort/"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak, \"State College Council Approves Agreement to Buy Addison Court for $15.75M,\" Sept. 1, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/4860136563290-state-college-council-approves-agreement-to-buy-addison-court-for-15-75m"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak, \"CBICC Pledges Financial Support for Addison Court Preservation Effort,\" Dec. 15, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5070757470102-cbicc-pledges-financial-support-for-addison-court-preservation-effort"
+   },
+   {
+    "name": "StateCollege.com, \"Developer Submits 'Plan C' for Addison Court if Low-Income Senior Housing Preservation Falls Through,\" December 2026",
+    "url": "https://www.statecollege.com/articles/local-news/developer-submits-plan-c-for-addison-court-if-low-income-senior-housing-preservation-falls-through/"
+   },
+   {
+    "name": "WHYY via WPSU, \"Pennsylvania is losing affordable housing protections at nearly twice the national rate, report finds,\" Dec. 29, 2026",
+    "url": "https://radio.wpsu.org/2026-12-29/pennsylvania-is-losing-affordable-housing-protections-at-nearly-twice-the-national-rate-report-finds"
+   },
+   {
+    "name": "National Low Income Housing Coalition, \"Now Available: The Affordability of Former Low-Income Housing Tax Credit Properties,\" Dec. 2, 2026",
+    "url": "https://nlihc.org/resource/now-available-affordability-former-low-income-housing-tax-credit-properties"
+   },
+   {
+    "name": "Pennsylvania Housing Finance Agency, news release on federally supported housing study, Sept. 30, 2026",
+    "url": "https://www.phfa.org/forms/press_releases/2026/2026-9-30-housing_study.pdf"
+   },
+   {
+    "name": "PR Newswire, \"PHFA Releases 2027/2028 Qualified Allocation Plan for Low-Income Housing Tax Credits,\" November 2026",
+    "url": "https://www.prnewswire.com/news-releases/phfa-releases-20272028-qualified-allocation-plan-for-low-income-housing-tax-credits-302936880.html"
+   },
+   {
+    "name": "StateCollege.com, \"Centre Region Townships Back Effort to Preserve Dozens of Affordable Housing Units in Sylvan View Estate\" (undated copy)",
+    "url": "https://www.statecollege.com/articles/local-news/centre-region-townships-back-effort-to-preserve-dozens-of-affordable-housing-units-in-sylvan-view-estate/"
+   },
+   {
+    "name": "StateCollege.com, \"State College Council Approves 2027 Budget, Tax Increase,\" Dec. 22, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/state-college-council-approves-2027-budget-tax-increase/"
+   },
+   {
+    "name": "First Night State College, events for Dec. 31, 2026",
+    "url": "https://firstnightstatecollege.com/performances/"
+   },
+   {
+    "name": "Penn State, \"Spring student parking registration starts on Monday, Jan. 4,\" Dec. 9, 2026",
+    "url": "https://www.psu.edu/news/finance-and-business/story/spring-student-parking-registration-starts-monday-jan-4"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Beaver Avenue State College Pennsylvania",
+    "Downtown State College Pennsylvania",
+    "State College borough"
+   ],
+   "alt": "Downtown State College, Pennsylvania",
+   "caption": "Downtown State College, where Addison Court stands on East Beaver Avenue (file photo)."
+  }
+ },
+ {
   "id": "2026-12-30-centre-county-elected-officials-pay-2028",
   "date": "2026-12-30",
   "section": "State College",
