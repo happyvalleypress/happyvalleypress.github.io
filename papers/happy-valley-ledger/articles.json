@@ -1,5 +1,170 @@
 [
  {
+  "id": "2027-01-01-terry-smith-out-penn-state",
+  "date": "2027-01-01",
+  "section": "Football",
+  "headline": "Penn State drops Terry Smith after 13 seasons and reportedly owes him $8 million",
+  "dek": "Matt Campbell announced the move a day after the Music City Bowl win. Penn State now needs a cornerbacks coach with the transfer portal opening Monday and several defensive backs still undecided.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "image": {
+   "queries": [
+    "Beaver Stadium",
+    "Penn State Nittany Lions football",
+    "Old Main Penn State"
+   ],
+   "alt": "Beaver Stadium on Penn State's University Park campus",
+   "caption": "Beaver Stadium, where Terry Smith played and then coached for 13 seasons (file photo)."
+  },
+  "body": [
+   "Terry Smith, the longest-serving coach on Penn State's football staff, will not be back in 2027. Head coach Matt Campbell announced the decision Thursday afternoon in a statement from the athletic department, one day after the Nittany Lions beat Kentucky 27-20 in the Music City Bowl in Nashville.",
+   "\"We've decided to go in a different direction, and Coach Smith will not return to our staff,\" Campbell said. He added that \"these decisions are never easy.\" Neither the statement nor any report the Ledger reviewed explains why the decision was made, and the release had no comment from Smith.",
+   "Smith, 57, was associate head coach and cornerbacks coach. Penn State said it will run a national search for a new cornerbacks coach.",
+   "## A contract one year old",
+   "The price stands out. Smith is owed $8 million over four years, ESPN's Pete Thamel reported, in what he called one of the biggest buyouts ever for an assistant coach. Penn State has not published a figure. The reports we reviewed do not say whether the total would shrink if Smith takes another job.",
+   "The deal dates to December 2025, when Campbell arrived from Iowa State. Penn State On SI reported that keeping Smith was a priority in Campbell's staff plans at the time. The four-year contract reportedly made him the highest-paid assistant in the country who was not a coordinator.",
+   "For comparison, Bleacher Report put the amount Penn State owed James Franklin, after his buyout was reduced, at $9 million.",
+   "## Seventeen years in the program",
+   "Smith played receiver at Penn State and finished with 108 catches for 1,825 yards and 15 touchdowns. He came back in 2014 on Franklin's first staff, became assistant head coach in 2016 and associate head coach in 2021. StateCollege.com counts 10 of his cornerbacks who were later drafted by NFL teams.",
+   "When Franklin was fired in October 2025, Smith took over as interim coach. He went 4-3, winning the last four games, including a 22-10 Pinstripe Bowl victory over Clemson. Some fans and former players wanted him to get the permanent job.",
+   "Some of them reacted quickly on Thursday. Former defensive end Dani Dennis-Sutton called Smith \"the best coach on the staff\" in an all-caps post collected by Onward State. Former safety Jaquan Brisker wrote, \"Wait, Penn State did what ?\"",
+   "## What it means for the secondary",
+   "Smith's position group was a strength. Penn State led the Big Ten in pass defense this season at 157 yards allowed per game, according to 247Sports.",
+   "One cornerback is already settled for 2027. Ibn McDaniels, who intercepted two passes against Kentucky, has re-signed, On3 reported. Audavion Collins is out of eligibility and headed for the NFL draft. Zion Tracy has a year left, and the Reading Eagle reported that Daryus Dixson declined to say whether he will return.",
+   "Recruiting took an immediate hit. Damontae Butler, a four-star cornerback from Ohio in the Class of 2028, withdrew his commitment Thursday.",
+   "Marcus Neal Jr. also plans to enter the portal, according to a report Thursday. He followed Campbell from Iowa State, lost his starting safety job and moved to linebacker during the season. Nothing in the report ties his exit to Smith's. By On3's count, he is one of eight Penn State players headed for the portal, a list that includes guard Cooper Cousins and lineman Chimdy Onoh.",
+   "## Analysis: the timing is the risk",
+   "A head coach finishing his first season is entitled to choose his own staff, and an 8-5 record gives Campbell some room to do it. Waiting until after the bowl kept the staff together for one more win.",
+   "It also leaves little time. The portal opens Monday and stays open until Feb. 8, so Penn State may be asking cornerbacks to stay, or to transfer in, before it can tell them who will coach them. The longer window helps. A quick hire would help more, and it would have to be someone who can recruit, because that is a large part of what Penn State just gave up."
+  ],
+  "graphic": {
+   "left": {
+    "name": "17",
+    "note": "Years at Penn State as player and coach"
+   },
+   "mid": "Out",
+   "right": {
+    "name": "$8M",
+    "note": "Reported buyout, over four years"
+   },
+   "facts": [
+    [
+     "Role",
+     "Associate head coach, cornerbacks"
+    ],
+    [
+     "Joined the staff",
+     "2014"
+    ],
+    [
+     "Record as 2025 interim",
+     "4-3"
+    ],
+    [
+     "Cornerbacks later drafted",
+     "10, per StateCollege.com"
+    ],
+    [
+     "Next step",
+     "National search"
+    ],
+    [
+     "Portal window",
+     "Jan. 4 to Feb. 8"
+    ]
+   ],
+   "barsTitle": "Reported Penn State buyouts, in millions of dollars",
+   "bars": [
+    {
+     "k": "Franklin (reduced)",
+     "v": 9
+    },
+    {
+     "k": "Smith",
+     "v": 8
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Women's Basketball",
+    "text": "The Lady Lions (2-12, 0-2 Big Ten) host Oregon (10-6, 0-2) today at 4 p.m. at Rec Hall on Big Ten Network. Devyn Quigley leads Penn State at 12.4 points per game. Oregon lost its last game 81-43 at Ohio State and won last season's meeting 89-59.",
+    "source": "https://goducks.com/news/2026/12/31/womens-basketball-ducks-to-ring-in-the-new-year-at-penn-state"
+   },
+   {
+    "title": "Men's Hockey",
+    "text": "Penn State goalie Ryder Fetterolf made 46 saves as the United States beat Sweden 6-2 on Thursday to win its group at the World Junior Championship. The Americans play Latvia in the quarterfinals Saturday.",
+    "source": "https://www.tsn.ca/world-juniors/article/usa-beats-sweden-to-top-group-a-at-world-juniors/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Terry Smith Concludes 13-Year Tenure on Penn State Football Staff",
+    "url": "https://gopsusports.com/news/2026/12/31/terry-smith-concludes-13-year-tenure-on-penn-state-football-staff"
+   },
+   {
+    "name": "StateCollege.com: Penn State Football Parts Ways With Longtime Assistant Coach Terry Smith",
+    "url": "https://www.statecollege.com/articles/penn-state-football/penn-state-football-parts-ways-with-longtime-assistant-coach-terry-smith/"
+   },
+   {
+    "name": "247Sports: Penn State coaching staff won't include Terry Smith in 2027",
+    "url": "https://247sports.com/college/penn-state/article/penn-state-football-terry-smith-wont-return-leaving-coaching-staff-2027-295075459/"
+   },
+   {
+    "name": "Nittany Sports Now: Penn State Facing Massive Buyout After Moving on From Terry Smith",
+    "url": "https://nittanysportsnow.com/2026/12/penn-state-facing-massive-buyout-after-moving-on-from-terry-smith/"
+   },
+   {
+    "name": "Bleacher Report: Terry Smith Reportedly Lands Historic Contract Buyout",
+    "url": "https://bleacherreport.com/articles/25550940-penn-states-terry-smith-reportedly-lands-historic-contract-buyout-cfb-assistant-after-dismissal"
+   },
+   {
+    "name": "The Philadelphia Inquirer: Penn State announces Terry Smith won't return to coaching staff in 2027",
+    "url": "https://www.inquirer.com/college-sports/penn-state/terry-smith-wont-return-matt-campbell-coaching-staff-20261231.html"
+   },
+   {
+    "name": "Penn State On SI: Penn State Parts Ways With Terry Smith, Citing 'Different Direction'",
+    "url": "https://www.si.com/college/pennstate/football/penn-state-parts-ways-with-terry-smith-citing-different-direction"
+   },
+   {
+    "name": "Reading Eagle via Yahoo Sports: Penn State assistant Terry Smith will not return in 2027",
+    "url": "https://sports.yahoo.com/college-football/articles/penn-state-assistant-terry-smith-044600428.html"
+   },
+   {
+    "name": "Onward State: Terry Smith Will Not Return For 2027",
+    "url": "https://onwardstate.com/2026/12/31/penn-state-football-associate-head-coach-terry-smith-will-not-return-for-2027/"
+   },
+   {
+    "name": "Onward State: Current & Former Players React To Terry Smith's Dismissal",
+    "url": "https://onwardstate.com/2026/12/31/current-former-penn-state-football-players-react-to-associate-head-coach-terry-smiths-dismissal/"
+   },
+   {
+    "name": "Onward State: Marcus Neal Jr. Plans To Enter Transfer Portal",
+    "url": "https://onwardstate.com/2026/12/31/penn-state-football-linebacker-marcus-neal-jr-to-enter-transfer-portal/"
+   },
+   {
+    "name": "On3: Tracking Penn State portal announcements and return decisions, Dec. 31",
+    "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/live-updates-tracking-penn-state-portal-announcements-return-decisions-and-more-on-dec-31/"
+   },
+   {
+    "name": "PennLive via Yahoo Sports: Penn State Music City Bowl standout to return in 2027",
+    "url": "https://sports.yahoo.com/college-football/articles/penn-state-music-city-bowl-001348035.html"
+   },
+   {
+    "name": "ESPN: NCAA football transfer window extended through Feb. 8",
+    "url": "https://www.espn.com/college-football/story/_/id/50902218/cfb-transfer-window-extended-feb-8-sources-say"
+   },
+   {
+    "name": "University of Oregon Athletics: Ducks to Ring in the New Year at Penn State",
+    "url": "https://goducks.com/news/2026/12/31/womens-basketball-ducks-to-ring-in-the-new-year-at-penn-state"
+   },
+   {
+    "name": "TSN: US, Canada top preliminary groups as world juniors move to quarterfinals",
+    "url": "https://www.tsn.ca/world-juniors/article/usa-beats-sweden-to-top-group-a-at-world-juniors/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-manske-music-city-bowl-comeback",
   "date": "2026-12-31",
   "section": "Football",

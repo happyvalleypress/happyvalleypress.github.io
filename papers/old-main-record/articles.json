@@ -1,5 +1,164 @@
 [
  {
+  "id": "2027-01-01-benner-township-airport-lawsuit",
+  "date": "2027-01-01",
+  "section": "Administration",
+  "headline": "Benner Township sues Penn State to protect $220,000 a year before airport changes hands",
+  "dek": "The suit asks a judge to hold up the transfer of State College Regional Airport unless payments promised in a 2023 settlement are secured. The largest one is due to stop today.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Benner Township sued Penn State and the Centre County Airport Authority on Thursday, asking a judge to block the transfer of State College Regional Airport unless more than $220,000 in yearly payments to the township is protected.",
+   "The airport is in Benner Township and belongs to Penn State, which plans to hand it to the authority early this year. The township says a 2023 settlement with the university guarantees the money, and that the agreement also binds whoever owns the airport next. The authority says it has no legal duty to keep paying.",
+   "## What the township stands to lose",
+   "Two payments make up most of the total. A parking tax brings in about $130,000 a year, and a fee equal to 1% of the airport's gross revenue brings in about $90,000, the Centre Daily Times reported. Onward State's account of the complaint describes the $90,000 as a payment in lieu of taxes.",
+   "The settlement also covers fire protection and hangar fees, each worth more than $10,500, according to Onward State. It was due to run through the end of 2032.",
+   "The township says it uses the parking tax and the revenue fee for public safety, road maintenance and general operations. Losing the money \"may adversely impact the Township's ability to continue providing current levels of public services,\" township solicitor Rodney Beard wrote.",
+   "## Why the parking tax stops first",
+   "The payments would not all end at once. The authority already runs the terminal and oversees parking, so it can act on the parking tax before the airport changes hands.",
+   "Its Oct. 22 agenda included a proposal to tell Benner Township that it would \"no longer collect and remit the parking tax\" as of Jan. 1, 2027. The Centre Daily Times reported that the authority voted in October to stop. The same agenda item said three other payments would end when the deal with Penn State closes: the payment in lieu of taxes, the impact fee and a voluntary fire contribution.",
+   "The authority's solicitor, David Gaines, explained the decision in an Oct. 23 letter. The board found \"there is no legal basis requiring the Authority to continue the existing payments\" after the acquisition, he wrote. He added that the decision \"was certainly not made lightly\" and that the authority would work with the fire company on a contribution of its own.",
+   "## What the suit asks for",
+   "The township's lead claim is anticipatory breach of contract, meaning that a party has signaled it will not keep its side of a deal. The suit quotes the settlement as binding on \"the parties, their successors, and assigns.\" Penn State told the township that the transfer will end the university's obligation, according to the lawsuit.",
+   "Beard wrote that the township \"does not seek to prevent the Proposed Transfer\" if Penn State and the authority provide enforceable protections. If the judge lets the transfer go ahead without them, the township wants the authority to keep track of what would have been owed and place an equal amount in escrow.",
+   "Penn State and the authority declined to comment to the Centre Daily Times. They also did not answer its questions about where the deal and its regulatory approvals stand.",
+   "## How the airport deal works",
+   "Penn State trustees unanimously approved the transfer on Feb. 26, 2026. The authority will pay no cash price. It will instead repay internal loans and other money the university advanced for the airport. Published reports have not given the amount.",
+   "Sara Thorndike, Penn State's finance chief, said then that it is \"very unusual for a university to own an airport, especially when the university has no academic aviation program.\" The airport had 20 full-time and 12 part-time university employees at the time. Their Penn State jobs end at closing, though they can apply to work for the authority.",
+   "The Federal Aviation Administration must approve the deal. In July, an attorney for the authority thought that approval was possible by the end of 2026, according to board minutes. The Record found no public confirmation that it has been granted.",
+   "## What to watch",
+   "No judge had been assigned and no hearing was scheduled as of Thursday afternoon. The township has asked for an expedited hearing because the transfer could be finished before the case is decided. When the deal was announced in February, the airport authority said it planned no immediate changes to operations or services."
+  ],
+  "graphic": {
+   "left": {
+    "name": "$130K",
+    "note": "Approximate yearly parking tax, due to stop Jan. 1"
+   },
+   "mid": "+",
+   "right": {
+    "name": "$90K",
+    "note": "Approximate yearly payment tied to airport revenue"
+   },
+   "facts": [
+    [
+     "Settlement signed",
+     "2023"
+    ],
+    [
+     "Settlement due to run through",
+     "2032"
+    ],
+    [
+     "Airport fee rate",
+     "1% of gross revenue"
+    ],
+    [
+     "Trustees approved transfer",
+     "Feb. 26, 2026"
+    ],
+    [
+     "Transfer expected",
+     "Early 2027"
+    ]
+   ],
+   "barsTitle": "Yearly payments to Benner Township, approximate ($; last two are \"more than\")",
+   "bars": [
+    {
+     "k": "Parking tax",
+     "v": 130000
+    },
+    {
+     "k": "1% revenue fee",
+     "v": 90000
+    },
+    {
+     "k": "Fire protection",
+     "v": 10500
+    },
+    {
+     "k": "Hangar fees",
+     "v": 10500
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Historical Society awards set for Jan. 17 in Bellefonte",
+    "text": "The Centre County Historical Society will present its 38th annual John H. Ziegler Historic Preservation Awards at 3 p.m. at the Pennsylvania Match Factory. Honorees include Hotel State College and the Bellefonte Historical Railroad Society. Attendees are asked to RSVP.",
+    "source": "https://www.newsbreak.com/statecollege-com-1763456/5097213133254-centre-county-historical-society-awards-to-honor-local-preservation-and-advocacy"
+   },
+   {
+    "title": "Food banks regain federal money for local produce",
+    "text": "A farm bill signed Dec. 23 includes $200 million for food banks to buy from local farms in 2027 and 2028. A Pittsburgh food bank official estimates Pennsylvania will receive about $10 million over the two years, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-29/amid-holiday-demand-surge-pa-food-banks-get-good-news-with-revived-federal-funding-program"
+   },
+   {
+    "title": "Spring classes begin Jan. 11",
+    "text": "Penn State's World Campus calendar lists Monday, Jan. 11, as the first day of standard semester-length courses. Students can find drop deadlines for each course in LionPATH.",
+    "source": "https://student.worldcampus.psu.edu/calendar/spring-2027-classes-begin-january-11-2027"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Centre Daily Times via Yahoo News, \"Benner Township sues Penn State, Centre County Airport Authority. Here's why,\" Dec. 31, 2026",
+    "url": "https://www.yahoo.com/news/us/articles/benner-township-sues-penn-state-220518058.html"
+   },
+   {
+    "name": "Onward State, \"Benner Township Sues Penn State & Airport Authority To Preserve More Than $220K In Annual Payments,\" Dec. 31, 2026",
+    "url": "https://onwardstate.com/2026/12/31/benner-township-sues-penn-state-airport-authority-to-preserve-more-than-220k-in-annual-payments/"
+   },
+   {
+    "name": "Centre County Airport Authority, board meeting agenda, Oct. 22, 2026",
+    "url": "https://www.flysce.com/assets/Agendas_Minutes/2026/Agenda-10222026.pdf"
+   },
+   {
+    "name": "Centre County Airport Authority, board meeting minutes, July 23, 2026",
+    "url": "https://www.flysce.com/assets/Agendas_Minutes/2026/FINAL-CCAA-Minutes-07232026.pdf"
+   },
+   {
+    "name": "Penn State, news release on trustees' approval of the airport transfer, Feb. 26, 2026",
+    "url": "https://www.psu.edu/news/administration/story/board-approves-proposed-acquisition-state-college-regional-airport-centre"
+   },
+   {
+    "name": "Centre Daily Times via Yahoo News, \"Penn State proposes sale of airport to Centre County Airport Authority. What to know,\" February 2026",
+    "url": "https://www.yahoo.com/news/articles/penn-state-proposes-sale-airport-210233514.html"
+   },
+   {
+    "name": "StateCollege.com, \"Penn State Plans to Sell State College Regional Airport to Centre County Airport Authority,\" February 2026",
+    "url": "https://www.statecollege.com/articles/local-news/penn-state-plans-to-sell-state-college-regional-airport-to-centre-county-airport-authority/"
+   },
+   {
+    "name": "WPSU, \"Penn State plans to sell State College Regional Airport, pending federal approval,\" Feb. 27, 2026",
+    "url": "https://radio.wpsu.org/2026-02-27/penn-state-plans-to-sell-state-college-regional-airport-pending-federal-approval"
+   },
+   {
+    "name": "Spotlight PA, \"Penn State will pay PFAS cleanup for Benner Township homes,\" Nov. 23, 2024 (airport location)",
+    "url": "https://www.spotlightpa.org/statecollege/2024/11/penn-state-pfas-state-college-airport-forever-chemicals-pennsylvania-department-environmental-protection-water-contamination/"
+   },
+   {
+    "name": "StateCollege.com via NewsBreak, \"Centre County Historical Society Awards to Honor Local Preservation and Advocacy,\" Dec. 29, 2026",
+    "url": "https://www.newsbreak.com/statecollege-com-1763456/5097213133254-centre-county-historical-society-awards-to-honor-local-preservation-and-advocacy"
+   },
+   {
+    "name": "Pennsylvania Capital-Star via WPSU, \"Amid holiday demand surge, Pa. food banks get good news with revived federal funding program,\" Dec. 29, 2026",
+    "url": "https://radio.wpsu.org/2026-12-29/amid-holiday-demand-surge-pa-food-banks-get-good-news-with-revived-federal-funding-program"
+   },
+   {
+    "name": "Penn State World Campus, \"Spring 2027 Classes Begin,\" academic calendar",
+    "url": "https://student.worldcampus.psu.edu/calendar/spring-2027-classes-begin-january-11-2027"
+   }
+  ],
+  "image": {
+   "queries": [
+    "University Park Airport State College Pennsylvania",
+    "State College Regional Airport",
+    "Benner Township Centre County Pennsylvania"
+   ],
+   "alt": "State College Regional Airport in Benner Township, Pennsylvania",
+   "caption": "State College Regional Airport, formerly University Park Airport, in Benner Township (file photo)."
+  }
+ },
+ {
   "id": "2026-12-31-addison-court-pledge-deadline",
   "date": "2026-12-31",
   "section": "State College",

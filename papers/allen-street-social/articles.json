@@ -1,5 +1,168 @@
 [
  {
+  "id": "2027-01-01-weeknight-trivia-bingo-deals-january",
+  "date": "2027-01-01",
+  "section": "Guides",
+  "headline": "Trivia, free bingo and $10 quesadillas: a weeknight plan for the last quiet week before classes",
+  "dek": "Penn State classes resume Jan. 11. From Monday through Thursday, Jan. 4 to 7, local spots list free music bingo, four trivia nights, $12 lunches and $5 foot-long hot dogs.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Spring classes at Penn State begin Monday, Jan. 11, which leaves one more quiet week in State College. The holiday parties are over, but the weeknight regulars are coming back. Between Monday, Jan. 4, and Thursday, Jan. 7, you can play free music bingo in Bellefonte, choose from four trivia nights and eat lunch for $12. Here is the week, one night at a time.",
+   "## Monday: free bingo or cheaper mussels",
+   "Titan Hollow, 2042 Axemann Road, Suite 179, in Bellefonte, runs Music Bingo on the first Monday of the month, from 6:30 to 8:30 p.m. That makes Jan. 4 the January date, and Nittany Nights, the local bar calendar, lists it too. The venue's event page describes the game as free, with a DJ and prizes. It suggests reserving ahead and writing \"BINGO\" in the comments so the staff can seat you for the game. The number is 814-424-7728.",
+   "Closer to campus, Happy Valley LIVE, 1031 E. College Ave., takes $5 off mussels from 5 to 9 p.m. on Mondays. The offer is for dine-in only. Its weekday happy hour, 5 to 8 p.m., also has 10 wings for $10 and $3.50 domestic drafts.",
+   "## Tuesday: trivia, near or far",
+   "Voodoo Brewing, 201 Elmwood St., is the simplest pairing of the week. Pub trivia starts at 6 p.m., and quesadillas are $10 all day. The pub is closed Mondays and its posted hours end at 9 p.m., so this is an early night.",
+   "In Pleasant Gap, Red Horse Tavern, 104 N. Main St., plays at the bar at 7 p.m., with team check-in from 6:30. Happy hour there runs from 5 to 8 p.m. Monday through Thursday, with $2 off drafts and highballs and half off glasses of wine.",
+   "Nittany Nights also lists two later stops. Champs on North Atherton Street has trivia from 7 to 9 p.m., and Champs Downtown, 139 S. Allen St., has $2 tacos from 9 p.m. to midnight.",
+   "## Wednesday: two drives and a hot dog",
+   "Elk Creek Cafe + Aleworks, 100 W. Main St. in Millheim, hosts taproom trivia at 6:30 p.m. The format is four rounds of 10 questions, the last one about music, with up to six players on a team and prizes for the top two. The kitchen serves a limited chalkboard menu from 4 to 8 p.m.",
+   "Axemann Brewery, at the same Axemann Road address as Titan Hollow, is listed with trivia at 7 p.m. It opens at 4 p.m. on Wednesdays. The brewery also runs special themed games that cost $25 a team, so do not confuse the two when you look at its trivia page.",
+   "If you would rather just eat, Voodoo has $5 foot-long hot dogs all day. In Hublersburg, the Hublersburg Inn, 449 Hublersburg Road, is listed with $1 wings from 3 to 6 p.m., in the bar only.",
+   "## Thursday: bingo again, or a bull",
+   "Voodoo closes out the run with its own bingo at 6 p.m. and a $10 smoked thigh platter all day. Happy Valley LIVE goes the other way: Country Night starts at 6 p.m. on Jan. 7 with line dancing, bull rides and drink specials. The notice does not give a cover charge or say what a ride costs, so ask first at 814-954-4716.",
+   "Lunch has its own routine. Otto's Pub and Brewery, 2235 N. Atherton St., posts a $12 express lunch from 11 a.m. to 4 p.m. Monday through Thursday. The side deals change daily: $2 off a personal Margherita pizza on Tuesday, $2 off hot dog baskets on Wednesday and $2 off wings and chicken tenders on Thursday.",
+   "Our pick is Tuesday at Voodoo, because dinner and the game are in one place and neither runs late. These are weekly listings, and some kitchens may still be on holiday schedules, so call before you drive to Millheim or Bellefonte. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Free",
+    "note": "Music Bingo at Titan Hollow, Monday at 6:30 p.m."
+   },
+   "mid": "·",
+   "right": {
+    "name": "$10",
+    "note": "Quesadillas on trivia Tuesday at Voodoo Brewing"
+   },
+   "facts": [
+    [
+     "Music Bingo",
+     "Mon. 6:30–8:30 p.m. · Titan Hollow, Bellefonte"
+    ],
+    [
+     "Pub trivia",
+     "Tue. 6 p.m. · Voodoo, 201 Elmwood St."
+    ],
+    [
+     "Tavern trivia",
+     "Tue. 7 p.m. · Red Horse, Pleasant Gap"
+    ],
+    [
+     "Taproom trivia",
+     "Wed. 6:30 p.m. · Elk Creek Cafe, Millheim"
+    ],
+    [
+     "Country Night",
+     "Thu. 6 p.m. · Happy Valley LIVE"
+    ],
+    [
+     "Classes begin",
+     "Monday, Jan. 11"
+    ]
+   ],
+   "barsTitle": "What the weeknight food deals cost ($)",
+   "bars": [
+    {
+     "k": "Otto's express lunch, Mon.–Thu.",
+     "v": 12
+    },
+    {
+     "k": "Voodoo quesadilla, Tue.",
+     "v": 10
+    },
+    {
+     "k": "Happy Valley LIVE, 10 wings",
+     "v": 10
+    },
+    {
+     "k": "Voodoo foot-long hot dog, Wed.",
+     "v": 5
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Open today: Voodoo, noon to 9",
+    "text": "Many taprooms are closed for New Year's Day, but Voodoo Brewing, 201 Elmwood St., posts holiday hours of noon to 9 p.m. today, Friday, Jan. 1.",
+    "source": "https://statecollege.voodoobrewery.com/"
+   },
+   {
+    "title": "Led Zeppelin night on Jan. 9",
+    "text": "Get The Led Out plays the State Theatre on Saturday, Jan. 9, at 8 p.m. The calendar page does not show a price; the box office is at 814-272-0606.",
+    "source": "https://thestatetheatre.org/calendar/"
+   },
+   {
+    "title": "A murder mystery in Bellefonte",
+    "text": "Titan Hollow has tickets on sale for The Hollow Clue, a live murder mystery game, on Friday, Jan. 15. Doors open at 6 p.m. and the game starts at 7:30. No price is shown on the venue's events page.",
+    "source": "https://titanhollow.com/hollow-happenings/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State World Campus: Spring 2027 classes begin Jan. 11",
+    "url": "https://student.worldcampus.psu.edu/calendar/spring-2027-classes-begin-january-11-2027"
+   },
+   {
+    "name": "Titan Hollow",
+    "url": "https://titanhollow.com/"
+   },
+   {
+    "name": "Titan Hollow: Music BINGO (format and reservations, from an earlier date)",
+    "url": "https://titanhollow.com/event/music-bingo-2/"
+   },
+   {
+    "name": "Nittany Nights: State College bar calendar (updated Dec. 31, 2026)",
+    "url": "https://nittanynights.com/"
+   },
+   {
+    "name": "Happy Valley LIVE: Happening this week, Jan. 1–7",
+    "url": "https://happyvalleylive.com/happening-this-week/"
+   },
+   {
+    "name": "Voodoo Brewing Company, State College",
+    "url": "https://statecollege.voodoobrewery.com/"
+   },
+   {
+    "name": "Red Horse Tavern",
+    "url": "https://rhtavern.com/"
+   },
+   {
+    "name": "Elk Creek Cafe + Aleworks",
+    "url": "https://elkcreekcafe.com/"
+   },
+   {
+    "name": "Axemann Brewery: Bellefonte taproom",
+    "url": "https://www.axemannbrewery.com/axemann-brewery---bellefonte.html"
+   },
+   {
+    "name": "Axemann Brewery: Trivia",
+    "url": "https://www.axemannbrewery.com/trivia.html"
+   },
+   {
+    "name": "Otto's Pub and Brewery: Daily specials",
+    "url": "https://www.ottospubandbrewery.com/daily-specials"
+   },
+   {
+    "name": "State Theatre: Calendar",
+    "url": "https://thestatetheatre.org/calendar/"
+   },
+   {
+    "name": "Titan Hollow: Hollow Happenings",
+    "url": "https://titanhollow.com/hollow-happenings/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "quesadilla plate",
+    "chicken quesadilla",
+    "quesadillas"
+   ],
+   "alt": "A quesadilla cut into wedges on a plate",
+   "caption": "A quesadilla, the $10 Tuesday special at Voodoo Brewing (illustrative)."
+  }
+ },
+ {
   "id": "2026-12-31-new-years-weekend-guide-state-college",
   "date": "2026-12-31",
   "section": "Weekend Guide",

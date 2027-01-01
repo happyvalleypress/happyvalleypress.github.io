@@ -1,5 +1,167 @@
 [
  {
+  "id": "2027-01-01-ultraprocessed-food-definition-comments-close",
+  "date": "2027-01-01",
+  "section": "Health & Medicine",
+  "headline": "Comments close Monday on the first federal definition of ultraprocessed food",
+  "dek": "A Penn State nutrition scientist says the federal draft, open for comment until Jan. 4, will help researchers compare studies but has \"limited application to the average American\" for now.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 3,
+  "body": [
+   "Anyone starting January with a plan to eat less ultraprocessed food faces an awkward question: which foods are those? The U.S. government proposed its first answer on Dec. 2, and the public has until Monday, Jan. 4, to comment on it. Kristina Petersen, associate professor of nutritional sciences at Penn State, explained the draft in a question-and-answer article the university published Dec. 8.",
+   "The proposal comes from the Department of Health and Human Services and the Department of Agriculture. It is a research definition, written to guide scientific studies. It does not change food labels, and the agencies have told states not to rely on it in laws, rules or lawsuits for now.",
+   "## Two tests, read off the label",
+   "The draft looks at what is in a food, using the ingredient list, and not at how the food was made. The first test is strict: \"any food that contains an artificial color or sweetener will be classified as an ultraprocessed food,\" Petersen said. There are no exceptions to that one.",
+   "The second test covers chemical preservatives and added ingredients that impart sweetness, flavor or texture. Here the draft makes room for exceptions: infant formula and medical foods, single-ingredient foods, whole foods or combinations of them, and anything that meets the Food and Drug Administration's definition of \"healthy.\"",
+   "Yogurt shows how the tests differ. One made with an artificial sweetener in place of sugar would count as ultraprocessed, Petersen said. Under the draft's structure, meeting the \"healthy\" standard would not rescue it, because that exemption applies only to the second test.",
+   "## What is new about it",
+   "Petersen called attention to the \"healthy\" exemption. To qualify, foods must come from groups such as vegetables, fruits, whole grains, low-fat dairy and proteins, and be low in added sugars, saturated fat and sodium. \"One of the criticisms of prior definitions is they didn't take into consideration the nutritional properties of that food,\" she said.",
+   "The departments make a related point. Their announcement says the draft does not conclude that foods meeting the definition are harmful, and that processing alone does not settle nutritional value. They wrote it after reviewing 5,106 public comments on an earlier request for information.",
+   "The case for a shared definition is practical. Studies have used many different ones, which makes their results hard to compare. If researchers all use the same one, Petersen said, they can work toward a consensus on health effects. No study has used the new version yet.",
+   "## Why the line matters",
+   "By existing measures, the category is huge. The Centers for Disease Control and Prevention found that ultraprocessed foods supplied 55% of the calories Americans ate between August 2021 and August 2023. For ages 1 to 18 the share was 61.9%, and for adults it was 53%.",
+   "Those figures rest on a system called NOVA, which groups foods by how industrially processed they are. The federal draft uses ingredients instead, so the two will not always agree. The sources reviewed here give no estimate of how the 55% would change.",
+   "In an earlier Penn State article, published Sept. 29, Petersen said higher intake has been linked to obesity, heart disease, Type 2 diabetes and some cancers. She also said clinical trials found that people on diets high in these foods tend to overeat and gain weight.",
+   "## What to do in the grocery aisle",
+   "For now, not much changes. \"Right now, this has limited application to the average American,\" Petersen said of the draft.",
+   "Her September advice still works without any definition: \"Start by looking at the nutrition label.\" She suggested checking added sugar, saturated fat and sodium, then looking for a similar product with less. A long chemical name is not proof of harm, and canned or frozen produce beats no produce. \"A diet that is a little healthier is still healthier,\" she said.",
+   "Analysis: The choice of an ingredient test has a cost and a benefit. It is easy to apply, since a researcher can read a label but usually cannot see inside a factory. But it also means a company could move a product out of the category by swapping an ingredient, without making it more nutritious. Whether that matters for health is the kind of question the definition is meant to help answer.",
+   "Comments go to docket FDA-2025-N-1793 on regulations.gov. The government is expected to issue a final version afterward, but law firms following the proposal say the timeline is unclear, and some expect requests for more time to comment."
+  ],
+  "graphic": {
+   "left": {
+    "name": "61.9%",
+    "note": "of calories from ultraprocessed foods, ages 1 to 18"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "53.0%",
+    "note": "of calories from ultraprocessed foods, adults 19 and older"
+   },
+   "facts": [
+    [
+     "Draft released",
+     "Dec. 2, 2026"
+    ],
+    [
+     "Comments due",
+     "Jan. 4, 2027"
+    ],
+    [
+     "Docket",
+     "FDA-2025-N-1793"
+    ],
+    [
+     "Always counts",
+     "Certified colors, nonnutritive sweeteners"
+    ],
+    [
+     "Exempt",
+     "Infant formula, medical foods"
+    ],
+    [
+     "Applies to",
+     "Research, not labels"
+    ]
+   ],
+   "barsTitle": "Share of calories from ultraprocessed foods by age, Aug. 2021 to Aug. 2023 (%, CDC, NOVA system)",
+   "bars": [
+    {
+     "k": "Ages 1-5",
+     "v": 56.1
+    },
+    {
+     "k": "Ages 6-11",
+     "v": 64.8
+    },
+    {
+     "k": "Ages 12-18",
+     "v": 63.0
+    },
+    {
+     "k": "Ages 19-39",
+     "v": 54.4
+    },
+    {
+     "k": "Ages 40-59",
+     "v": 52.6
+    },
+    {
+     "k": "Ages 60+",
+     "v": 51.7
+    }
+   ]
+  },
+  "image": {
+   "queries": [
+    "supermarket aisle United States",
+    "breakfast cereal aisle supermarket",
+    "grocery store shelves"
+   ],
+   "alt": "Packaged foods on grocery store shelves",
+   "caption": "Packaged foods in a grocery store (illustrative)."
+  },
+  "briefs": [
+   {
+    "title": "Doctoral student wins a Google fellowship to study AI that checks itself",
+    "text": "Ryo Kamoi, a computer science and engineering doctoral student advised by Rui Zhang, is one of 148 new Google PhD Fellows from 38 countries. The award provides $85,000. Kamoi studies whether large language models can detect their own mistakes and use that feedback to improve. Penn State announced it Dec. 7.",
+    "source": "https://www.psu.edu/news/university-park/story/engineering-doctoral-student-named-2026-google-phd-fellow"
+   },
+   {
+    "title": "Why Bitcoin is harder to re-encrypt than a bank",
+    "text": "Concern that AI could weaken common encryption has weighed on cryptocurrencies. Sidd Bhambhwani of the Smeal College of Business says moving Bitcoin to a stronger algorithm would be slow because its decentralized governance needs near-unanimous agreement, while banks can migrate more easily. Penn State published the Q&A Dec. 9.",
+    "source": "https://www.psu.edu/news/research/story/qa-how-are-ai-encryption-fears-impacting-cryptocurrency-industry"
+   },
+   {
+    "title": "Don't wash the chicken, and other kitchen corrections",
+    "text": "Rinsing raw chicken can spread salmonella through water droplets, says Andy Hirneisen, a food safety educator with Penn State Extension. Cook it to at least 165°F instead. Hirneisen also rejects the five-second rule and thawing on the counter. The article ran Dec. 17.",
+    "source": "https://www.psu.edu/news/agricultural-sciences/story/hard-swallow-truths-penn-state-extension-expert-debunks-food-safety"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State News: Ask an Expert: What does the new definition for ultraprocessed foods mean? (Dec. 8, 2026)",
+    "url": "https://www.psu.edu/news/research/story/ask-expert-what-does-new-definition-ultraprocessed-foods-mean"
+   },
+   {
+    "name": "HHS: Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods (Dec. 2, 2026)",
+    "url": "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html"
+   },
+   {
+    "name": "Covington: HHS and USDA Propose Federal Research Definition of \"Ultra-Processed Food\"",
+    "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/hhs-and-usda-propose-federal-research-definition-of-ultra-processed-food"
+   },
+   {
+    "name": "McGuireWoods: Proposed Definition of Ultra-Processed Food Released for Comment (comment deadline, timeline)",
+    "url": "https://www.mcguirewoods.com/client-resources/alerts/2026/12/hhs-usdas-proposed-definition-of-ultra-processed-food-released-for-comment-no-immediate-regulatory-impact/"
+   },
+   {
+    "name": "HLC: HHS and USDA Propose Research Definition of \"Ultra-Processed Food\" (comment deadline, exclusions)",
+    "url": "https://www.hlc.com/en/publications/hhs-and-usda-propose-research-definition-of-ultraprocessed-food"
+   },
+   {
+    "name": "CDC/NCHS Data Brief 536: Ultra-processed Food Consumption in Youth and Adults, August 2021-August 2023",
+    "url": "https://cdc.gov/nchs/products/databriefs/db536.htm"
+   },
+   {
+    "name": "Penn State News: Ask an Expert: What are ultra-processed foods? (Sept. 29, 2026)",
+    "url": "https://www.psu.edu/news/research/story/ask-expert-what-are-ultra-processed-foods"
+   },
+   {
+    "name": "Penn State News: Engineering doctoral student named 2026 Google PhD fellow (Dec. 7, 2026)",
+    "url": "https://www.psu.edu/news/university-park/story/engineering-doctoral-student-named-2026-google-phd-fellow"
+   },
+   {
+    "name": "Penn State News: Q&A: How are AI encryption fears impacting the cryptocurrency industry? (Dec. 9, 2026)",
+    "url": "https://www.psu.edu/news/research/story/qa-how-are-ai-encryption-fears-impacting-cryptocurrency-industry"
+   },
+   {
+    "name": "Penn State News: Hard-to-swallow truths: Penn State Extension expert debunks food safety myths (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/agricultural-sciences/story/hard-swallow-truths-penn-state-extension-expert-debunks-food-safety"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-one-million-degrees-half-since-2001",
   "date": "2026-12-31",
   "section": "Alumni",
