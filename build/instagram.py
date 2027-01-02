@@ -15,6 +15,7 @@ whose time has passed. Buffer's free plan holds 10 scheduled posts at a time and
 import datetime as dt
 import json
 import os
+import random
 import sys
 import time
 import urllib.error
@@ -59,27 +60,44 @@ def title_line(day):
     return f"This morning in Happy Valley · {dt.date.fromisoformat(day):%A, %B %-d}"
 
 
+# Instagram flagged a post as spam on Jan 2 2027. Buffer's help names web addresses in the caption
+# and the same hashtags on every post as triggers, so captions carry no address, two or three
+# hashtags that depend on the story, and wording that changes from one day to the next.
+NOTE = "Independent. Not affiliated with Penn State University."
+CLOSERS = ["Full stories are free, link in bio.", "Read them all free through the link in our bio.",
+           "The link in our bio has every story, free.", "Want the details? Link in bio, free to read."]
+ASKS = ["Which one surprised you?", "Which story should we follow up on?", "What did we miss this week?",
+        "Which one are you sending to a friend?", "What are you up to today?"]
+TAGS = {"happy-valley-ledger": ["#PennStateFootball", "#NittanyLions", "#WeAre", "#PennStateAthletics"],
+        "old-main-record": ["#StateCollege", "#CentreCounty", "#PennStateNews"],
+        "nittany-notebook": ["#PennStateStudents", "#CollegeLife", "#UniversityPark"],
+        "allen-street-social": ["#StateCollegeEats", "#DowntownStateCollege", "#ThingsToDo"],
+        "lab-and-ladder": ["#PennStateResearch", "#Science", "#CollegeCareers"]}
+
+
+def rng_for(*key):
+    return random.Random("|".join(key))  # same story, same words, whenever the site is rebuilt
+
+
+def tags(it, rng):
+    pool = [t for t in TAGS.get(it["slug"], ["#PennState"])
+            if t != "#PennStateFootball" or (it.get("section") or "") == "Football"]
+    return " ".join(rng.sample(["#PennState", "#HappyValley"], 1) + rng.sample(pool, 1))
+
+
 def caption(day, items):
-    lines = [title_line(day), ""]
+    rng = rng_for("carousel", day)
     icons = {"happy-valley-ledger": "🏈", "old-main-record": "🏛️", "nittany-notebook": "📓",
              "allen-street-social": "🍔", "lab-and-ladder": "🔬"}
+    lines = [title_line(day), ""]
     for it in items:
         flag = " [From the publisher]" if it.get("sponsored") else ""
         lines.append(f"{icons.get(it['slug'], '•')} {it['headline']}{flag}")
-    tail = ["", "Full stories free at the link in bio: happyvalleypress.github.io",
-            "Independent. Not affiliated with Penn State University.", "",
-            "#PennState #StateCollege #WeAre #PSU #HappyValley"]  # Instagram allows 5 hashtags
-    credits = [f"{it['paper']}: {it['photo_credit']}" for it in items if it.get("photo_credit")]
+    lines += ["", f"{rng.choice(ASKS)} {rng.choice(CLOSERS)}"]
+    credits = [it["photo_credit"].replace(", Wikimedia Commons", "") for it in items if it.get("photo_credit")]
     if credits:
-        lines += ["", "📷 Photos (cropped): " + "; ".join(credits)]
-    return "\n".join(lines + tail)[:2200]
-
-
-TAGS = {"happy-valley-ledger": "#PennState #WeAre #PSUAthletics #NittanyLions",
-        "old-main-record": "#PennState #StateCollege #HappyValley #PSU",
-        "nittany-notebook": "#PennState #PSU #CollegeLife #HappyValley",
-        "allen-street-social": "#StateCollege #HappyValley #PennState #DowntownStateCollege",
-        "lab-and-ladder": "#PennState #Research #PSU #HappyValley"}
+        lines += ["", "📷 Wikimedia Commons, cropped: " + "; ".join(credits)]
+    return "\n".join(lines + ["", NOTE, "", tags(items[0], rng)])[:2200]
 
 
 SEND = {"happy-valley-ledger": "Send this to a Penn State fan who needs to see it.",
@@ -90,22 +108,21 @@ SEND = {"happy-valley-ledger": "Send this to a Penn State fan who needs to see i
 
 def recap_caption(day, items):
     lines = [f"The week in Happy Valley, in under 20 seconds · {dt.date.fromisoformat(day):%B %-d}", ""]
-    lines += [f"{i}. {it['headline']} ({it['paper']})" for i, it in enumerate(items, 1)]
-    lines += ["", "Which one did you miss? Every Penn State and State College story is free at the link in bio.",
-              "Independent. Not affiliated with Penn State University.", "",
-              "📷 Wikimedia Commons, cropped: " + "; ".join(it["photo_credit"] for it in items), "",
-              "#PennState #StateCollege #PSU #HappyValley"]
+    lines += [f"{i}. {it['headline']}" for i, it in enumerate(items, 1)]
+    lines += ["", "Which one did you miss? Every story is free, link in bio.", "",
+              "📷 Wikimedia Commons, cropped: " + "; ".join(it["photo_credit"] for it in items), "", NOTE, "",
+              tags(items[0], rng_for("recap", day))]
     return "\n".join(lines)[:2200]
 
 
 def single_caption(it, fmt="single"):
+    rng = rng_for(fmt, it["id"])
     extra = {"reel": [SEND.get(it["slug"], ""), ""], "guide": ["Save this for later. " + SEND.get(it["slug"], ""), ""]}.get(fmt, [])
     lines = ["[From the publisher] " + it["headline"] if it.get("sponsored") else it["headline"], "",
-             it["dek"], "", *extra, f"Full story in {it['paper']}, free at the link in bio.",
-             "Independent. Not affiliated with Penn State University."]
+             it["dek"], "", *extra, f"Full story in {it['paper']}, free at the link in bio."]
     if it.get("photo_credit"):
         lines += ["", f"📷 {it['photo_credit']}, cropped"]
-    return "\n".join(lines + ["", TAGS.get(it["slug"], "#PennState")])[:2200]
+    return "\n".join(lines + ["", NOTE, "", tags(it, rng)])[:2200]
 
 
 def find_channel():
@@ -123,7 +140,7 @@ def recent_posts(org, channel):
     q = """query($o: OrganizationId!, $c: [ChannelId!]) {
       posts(first: 40, input: {organizationId: $o, filter: {channelIds: $c},
             sort: [{field: createdAt, direction: desc}]}) { edges { node {
-              text status dueAt error { message } metadata { ... on InstagramPostMetadata { type } } } } } }"""
+              id text status dueAt error { message } metadata { ... on InstagramPostMetadata { type } } } } } }"""
     return [e["node"] for e in gql(q, o=org, c=[channel])["posts"]["edges"]]
 
 
@@ -145,6 +162,24 @@ def is_taken(posts, kind, due, text=None):
         if text and p["text"].strip() == text.strip():
             return True
     return False
+
+
+def cancel_scheduled(posts, day, items):
+    """Takes the day's own feed posts that are still waiting off Buffer, so they can be planned again.
+    Only posts that open with one of today's headlines; anything else on the account is left alone."""
+    keep = []
+    for p in posts:
+        mine = any(p["text"].startswith(it["headline"]) for it in items)
+        today = p.get("dueAt") and when(p["dueAt"]).astimezone(TZ).date().isoformat() == day
+        if p["status"] == "scheduled" and mine and today:
+            r = gql("""mutation($i: DeletePostInput!) { deletePost(input: $i) {
+                __typename ... on MutationError { message } } }""", i={"id": p["id"]})["deletePost"]
+            if r["__typename"] == "DeletePostSuccess":
+                print("Cancelled:", p["dueAt"], p["text"][:60])
+                continue
+            print("Could not cancel:", r)
+        keep.append(p)
+    return keep
 
 
 def upload(org, url, name):
@@ -223,6 +258,8 @@ def main():
         raise SystemExit("The BUFFER_API_KEY secret is missing.")
     org, channel = find_channel()
     posts = recent_posts(org, channel)
+    if os.environ.get("IG_CANCEL") == "1":
+        posts = cancel_scheduled(posts, day, pkg["items"])
     uploaded, problems = {}, []
 
     def asset(u):
@@ -237,6 +274,7 @@ def main():
             problems.append(f"{label}: {err}")
 
     carousel = []
+    tried = [p for p in posts if p["text"].startswith(title_line(day))]
     if only:
         now_posts = [(k, x) for k, x in later if not is_taken(posts, k, slot_utc(x["at"]), x["caption"])]
         for kind, x in now_posts:
@@ -244,10 +282,17 @@ def main():
         if not now_posts:
             print(f"The {only} is already on Buffer; skipping.")
         later = []
-    elif any(p["text"].startswith(title_line(day)) and p["status"] != "error" for p in posts):
+    elif any(p["status"] != "error" for p in tried):
         print("Carousel already posted; skipping.")
+    elif len(tried) >= 2 or any(p["text"].strip() == cap.strip() for p in tried):
+        # sending the same words again, or trying over and over, is what gets an account restricted
+        problems.append("carousel: Instagram refused it earlier today; not repeated with the same caption.")
     else:
         attempt("carousel", lambda: carousel.append(create(channel, cap, [asset(s["image"]) for s in slides])))
+    have = sum((p.get("metadata") or {}).get("type") == "story" and bool(p.get("dueAt"))
+               and when(p["dueAt"]).astimezone(TZ).date().isoformat() == day for p in posts)
+    if have >= len(pkg.get("stories", [])):  # also holds if the times in ig_order.py change mid-day
+        later = [(k, x) for k, x in later if k != "story"]
     for kind, x in later:
         due, text = slot_utc(x["at"]), x.get("caption", "")
         label = f"{x.get('format', kind)} {x['slug']} at {x['at']}"

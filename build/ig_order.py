@@ -92,19 +92,21 @@ def plan(days_items):
 # ---------------------------------------------------------------- what goes out through the day
 # The morning carousel is daily; the rest changes with the weekday so the account never feels like
 # the same post over and over. Reels reach people who don't follow us yet, guides get saved and
-# sent, single images do the least (so there are few), and Stories keep followers close.
-WEEK = {0: ["reel", "single"], 1: ["guide", "single"], 2: ["reel", "single"], 3: ["guide", "single", "single"],
-        4: ["reel", "single"], 5: ["guide", "single"], 6: ["recap", "single"]}  # Monday = 0
+# sent, single images do the least (only used as a fallback), and Stories keep followers close.
+# Two feed posts a day at most: Instagram flagged the account as possible spam on Jan 2 2027,
+# after several days of five or more.
+WEEK = {0: ["reel"], 1: ["guide"], 2: ["reel"], 3: ["guide"], 4: ["reel"], 5: ["guide"], 6: ["recap"]}  # Monday = 0
 # Base times (State College); each day moves them by up to JITTER minutes, so nothing is on the dot.
-TIMES = {"single": ["10:30", "14:30"], "guide": ["16:45"], "reel": ["12:30", "19:30"], "recap": ["19:00"]}
-STORY_TIMES = ["11:30", "17:45", "21:00"]
-STORY_COUNT = ([1, 2, 3], [35, 45, 20])
+TIMES = {"single": ["10:30", "14:30"], "guide": ["11:45"], "reel": ["12:30", "19:30"], "recap": ["19:00"]}
+STORY_TIMES = ["10:15", "17:45", "21:00"]
+STORY_COUNT = ([1, 2], [55, 45])
 JITTER = 25
 # Never set these to a beat or sell them as "save this": a single image treats them with more respect.
 SENSITIVE = re.compile(r"\b(dies|died|dead|death|deaths|killed|kills|murder|homicide|suicide|shooting|shot dead|stabb\w*|"
                        r"rape|sexual\w*|assault\w*|abuse\w*|hazing|crash\w*|fatal\w*|victims?|mourn\w*|obituary|funeral|overdose\w*|cancer)\b", re.I)
 # Headlines about something still to come read wrong in a recap days later.
 STALE = re.compile(r"\b(set to|will|today|tonight|tomorrow|this weekend|preview|expected to|on (mon|tues|wednes|thurs|fri|satur|sun)day)\b", re.I)
+SAME_DAY = re.compile(r"\b(today|tonight|this (morning|afternoon|evening))\b", re.I)
 GUIDE_PAPERS = ("allen-street-social", "nittany-notebook")
 
 
@@ -149,6 +151,9 @@ def assign(day, stories, usable):
                 slot, pick = {**slot, "format": "single"}, left
         if pick:
             left.remove(pick[0])
+            a = pick[0][1]
+            if slot["at"][11:] > "14" and SAME_DAY.search(f'{a.get("headline", "")} {a.get("dek", "")}'):
+                slot = {**slot, "at": slot["at"][:11] + "12" + slot["at"][13:]}  # before it is over
             out.append((slot, *pick[0]))
     return out
 

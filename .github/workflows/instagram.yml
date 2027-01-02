@@ -22,6 +22,10 @@ on:
       now:
         description: "Publish only this format right away: reel, guide, single or recap"
         required: false
+      cancel:
+        description: "1 = first take today's waiting feed posts off Buffer and plan them again"
+        required: false
+        default: "0"
 permissions:
   contents: read
 concurrency:
@@ -40,6 +44,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           IG_DAY: ${{ github.event.inputs.day }}
+          IG_CANCEL: ${{ github.event.inputs.cancel }}
           IG_NOW: ${{ github.event.inputs.now }}
           DRY_RUN: ${{ github.event.inputs.dry_run || (secrets.BUFFER_API_KEY == '' && '1' || '0') }}
         run: python build/${{ github.event.inputs.report == '1' && 'instagram_report' || 'instagram' }}.py
