@@ -89,14 +89,23 @@ def plan(days_items):
     return out
 
 
-# ---------------------------------------------------------------- posts and stories through the day
-# Base times (State College) for the single posts and for the Instagram Stories; each day moves
-# them by up to JITTER minutes so the account does not post on the dot.
-POST_TIMES = ["10:20", "13:05", "16:30", "19:25"]
-STORY_TIMES = ["12:00", "17:45", "20:50"]
+# ---------------------------------------------------------------- what goes out through the day
+# The morning carousel is daily; the rest changes with the weekday so the account never feels like
+# the same post over and over. Reels reach people who don't follow us yet, guides get saved and
+# sent, single images do the least (so there are few), and Stories keep followers close.
+WEEK = {0: ["reel", "single"], 1: ["guide", "single"], 2: ["reel", "single"], 3: ["guide", "single", "single"],
+        4: ["reel", "single"], 5: ["guide", "single"], 6: ["recap", "single"]}  # Monday = 0
+# Base times (State College); each day moves them by up to JITTER minutes, so nothing is on the dot.
+TIMES = {"single": ["10:30", "14:30"], "guide": ["16:45"], "reel": ["12:30", "19:30"], "recap": ["19:00"]}
+STORY_TIMES = ["11:30", "17:45", "21:00"]
+STORY_COUNT = ([1, 2, 3], [35, 45, 20])
 JITTER = 25
-# Stories go out now and then, not daily: weights for 0, 1 or 2 stories in a day.
-STORY_COUNT = ([0, 1, 2], [30, 45, 25])
+# Never set these to a beat or sell them as "save this": a single image treats them with more respect.
+SENSITIVE = re.compile(r"\b(dies|died|dead|death|deaths|killed|kills|murder|homicide|suicide|shooting|shot dead|stabb\w*|"
+                       r"rape|sexual\w*|assault\w*|abuse\w*|hazing|crash\w*|fatal\w*|victims?|mourn\w*|obituary|funeral|overdose\w*|cancer)\b", re.I)
+# Headlines about something still to come read wrong in a recap days later.
+STALE = re.compile(r"\b(set to|will|today|tonight|tomorrow|this weekend|preview|expected to|on (mon|tues|wednes|thurs|fri|satur|sun)day)\b", re.I)
+GUIDE_PAPERS = ("allen-street-social", "nittany-notebook")
 
 
 def _at(rng, day, hhmm):
@@ -106,11 +115,51 @@ def _at(rng, day, hhmm):
 
 
 def schedule(day):
-    """Local times for the day's single posts and stories. It depends only on the date, so a
-    second run finds the same slots taken and never posts twice."""
+    """The day's formats and local times. It depends only on the date, so a second run finds the
+    same slots taken and never posts twice."""
     rng = random.Random("hvp-" + day)
-    posts = [_at(rng, day, t) for t in POST_TIMES]
-    n = rng.choices(*STORY_COUNT)[0]
-    times = sorted(rng.sample(STORY_TIMES, n))
-    kinds = rng.sample(["photo", "card"], 2)
-    return {"posts": posts, "stories": [{"at": _at(rng, day, t), "kind": k} for t, k in zip(times, kinds)]}
+    formats, feed = WEEK[dt.date.fromisoformat(day).weekday()], []
+    for f in dict.fromkeys(formats):
+        feed += [{"format": f, "at": _at(rng, day, t)} for t in sorted(rng.sample(TIMES[f], formats.count(f)))]
+    times = sorted(rng.sample(STORY_TIMES, rng.choices(*STORY_COUNT)[0]))
+    kinds = [rng.choice(["photo", "card"]) for _ in times]
+    return {"feed": feed, "stories": [{"at": _at(rng, day, t), "kind": k} for t, k in zip(times, kinds)]}
+
+
+def calm(a):
+    return not a.get("sponsored") and not SENSITIVE.search(f'{a.get("headline", "")} {a.get("dek", "")}')
+
+
+def assign(day, stories, usable):
+    """Gives each slot of the day a different story (the carousel's lead is left out).
+    stories: [(paper, article), ...] strongest first; usable(article): has enough facts for a reel or guide.
+    Returns [(slot, paper, article)]; a recap slot has no story of its own."""
+    left, out = list(stories[1:]), []
+    slots = sorted(schedule(day)["feed"], key=lambda s: s["format"] == "single")  # the demanding formats choose first
+    for slot in slots:
+        if slot["format"] == "recap":
+            out.append((slot, None, None))
+            continue
+        pick = left
+        if slot["format"] in ("reel", "guide"):
+            pick = [x for x in left if calm(x[1]) and x[1].get("photo") and usable(x[1])]
+            if slot["format"] == "guide":
+                pick.sort(key=lambda x: x[0]["slug"] not in GUIDE_PAPERS)
+            if not pick:
+                slot, pick = {**slot, "format": "single"}, left
+        if pick:
+            left.remove(pick[0])
+            out.append((slot, *pick[0]))
+    return out
+
+
+def week_best(day, days_items):
+    """One story per paper from the seven days up to `day`, strongest first, for the Sunday recap."""
+    first = (dt.date.fromisoformat(day) - dt.timedelta(days=6)).isoformat()
+    best = {}
+    for d, items in days_items.items():
+        for p, a in items:
+            if first <= d <= day and a.get("photo") and calm(a) and not STALE.search(a["headline"]):
+                if p["slug"] not in best or hook_score(a) > hook_score(best[p["slug"]][1]):
+                    best[p["slug"]] = (p, a)
+    return sorted(best.values(), key=lambda x: -hook_score(x[1]) - PAPER_BASE.get(x[0]["slug"], 0))

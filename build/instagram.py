@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Publishes the day's Happy Valley Press Instagram through Buffer: the carousel right away, and
-single posts and occasional Stories scheduled for later the same day (times in ig_order.py).
+Reels, guides, single posts and Stories scheduled for later the same day (mix and times in ig_order.py).
 
 Buffer connects to Instagram with Instagram's own login, so no Meta developer app is needed.
 
 Env: BUFFER_API_KEY (scopes: account, posts and assets, read and write), DRY_RUN=1 to only
-print, IG_DAY=YYYY-MM-DD to post another day (default: today in State College).
+print, IG_DAY=YYYY-MM-DD to post another day (default: today in State College), IG_NOW=reel (or
+guide, single, recap) to publish only that format of the day, right away.
 Reads the published site's ig/index.json, so every image URL is public before posting.
 Safe to run several times a day: whatever is already on Buffer is skipped, and so are slots
 whose time has passed. Buffer's free plan holds 10 scheduled posts at a time and allows about
@@ -81,9 +82,26 @@ TAGS = {"happy-valley-ledger": "#PennState #WeAre #PSUAthletics #NittanyLions",
         "lab-and-ladder": "#PennState #Research #PSU #HappyValley"}
 
 
-def single_caption(it):
+SEND = {"happy-valley-ledger": "Send this to a Penn State fan who needs to see it.",
+        "old-main-record": "Send this to someone who lives in State College.",
+        "nittany-notebook": "Send this to your roommate.", "allen-street-social": "Send this to your group chat.",
+        "lab-and-ladder": "Send this to a friend who would want to know."}
+
+
+def recap_caption(day, items):
+    lines = [f"The week in Happy Valley, in under 20 seconds · {dt.date.fromisoformat(day):%B %-d}", ""]
+    lines += [f"{i}. {it['headline']} ({it['paper']})" for i, it in enumerate(items, 1)]
+    lines += ["", "Which one did you miss? Every Penn State and State College story is free at the link in bio.",
+              "Independent. Not affiliated with Penn State University.", "",
+              "📷 Wikimedia Commons, cropped: " + "; ".join(it["photo_credit"] for it in items), "",
+              "#PennState #StateCollege #PSU #HappyValley"]
+    return "\n".join(lines)[:2200]
+
+
+def single_caption(it, fmt="single"):
+    extra = {"reel": [SEND.get(it["slug"], ""), ""], "guide": ["Save this for later. " + SEND.get(it["slug"], ""), ""]}.get(fmt, [])
     lines = ["[From the publisher] " + it["headline"] if it.get("sponsored") else it["headline"], "",
-             it["dek"], "", f"Full story in {it['paper']}, free at the link in bio.",
+             it["dek"], "", *extra, f"Full story in {it['paper']}, free at the link in bio.",
              "Independent. Not affiliated with Penn State University."]
     if it.get("photo_credit"):
         lines += ["", f"📷 {it['photo_credit']}, cropped"]
@@ -145,10 +163,12 @@ def upload(org, url, name):
 
 
 def create(channel, text, asset_ids, kind="post", due=None):
+    """kind: post (one image or a carousel), story, or reel (one video; its first frame is the cover)."""
     i = {"text": text, "channelId": channel, "schedulingType": "automatic",
          "mode": "customScheduled" if due else "shareNow",
-         "assets": [{"image": {"id": a}} for a in asset_ids],
-         "metadata": {"instagram": {"type": kind, "shouldShareToFeed": kind == "post"}}}
+         "assets": [{"video": {"id": a, "metadata": {"thumbnailOffset": 0}}} if kind == "reel" else {"image": {"id": a}}
+                    for a in asset_ids],
+         "metadata": {"instagram": {"type": kind, "shouldShareToFeed": kind != "story"}}}
     if due:
         i["dueAt"] = due.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     res = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
@@ -172,6 +192,11 @@ def wait_published(post_id):
     raise SystemExit("Buffer accepted the post but has not confirmed it after 10 minutes.")
 
 
+def media(x):
+    """URLs of a scheduled item: its video, its images in order, or its one image."""
+    return [x["video"]] if x.get("video") else x.get("images") or [x["image"]]
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     day = os.environ.get("IG_DAY") or now.astimezone(TZ).date().isoformat()
@@ -181,12 +206,17 @@ def main():
         print(f"{n} stories for {day}, need {MIN_STORIES}; nothing posted.")
         return
     cap, slides = pkg["caption"], pkg["slides"]
-    later = [("post", x) for x in pkg.get("posts", [])] + [("story", x) for x in pkg.get("stories", [])]
+    later = [(x.get("kind", "post"), x) for x in pkg.get("posts", [])] + [("story", x) for x in pkg.get("stories", [])]
+    only = os.environ.get("IG_NOW", "").strip()
+    if only:
+        later = [(k, x) for k, x in later if x.get("format") == only]
+        if not later:
+            raise SystemExit(f"No {only} for {day}.")
     print(cap)
     for s in slides:
         print(s["n"], s["image"])
     for kind, x in later:
-        print(kind, x["at"], x["image"])
+        print(x.get("format", kind), x["at"], *media(x))
     if DRY:
         return
     if not KEY:
@@ -195,10 +225,10 @@ def main():
     posts = recent_posts(org, channel)
     uploaded, problems = {}, []
 
-    def asset(x):
-        if x["image"] not in uploaded:
-            uploaded[x["image"]] = upload(org, x["image"], x["file"])
-        return uploaded[x["image"]]
+    def asset(u):
+        if u not in uploaded:
+            uploaded[u] = upload(org, u, u.rsplit("/", 1)[1])
+        return uploaded[u]
 
     def attempt(label, fn):  # one failure must not stop the rest of the day
         try:
@@ -207,21 +237,28 @@ def main():
             problems.append(f"{label}: {err}")
 
     carousel = []
-    if any(p["text"].startswith(title_line(day)) and p["status"] != "error" for p in posts):
+    if only:
+        now_posts = [(k, x) for k, x in later if not is_taken(posts, k, slot_utc(x["at"]), x["caption"])]
+        for kind, x in now_posts:
+            attempt(only, lambda: carousel.append(create(channel, x["caption"], [asset(u) for u in media(x)], kind)))
+        if not now_posts:
+            print(f"The {only} is already on Buffer; skipping.")
+        later = []
+    elif any(p["text"].startswith(title_line(day)) and p["status"] != "error" for p in posts):
         print("Carousel already posted; skipping.")
     else:
-        attempt("carousel", lambda: carousel.append(create(channel, cap, [asset(s) for s in slides])))
+        attempt("carousel", lambda: carousel.append(create(channel, cap, [asset(s["image"]) for s in slides])))
     for kind, x in later:
         due, text = slot_utc(x["at"]), x.get("caption", "")
-        label = f"{kind} {x['slug']} at {x['at']}"
+        label = f"{x.get('format', kind)} {x['slug']} at {x['at']}"
         if is_taken(posts, kind, due, text):
             print(f"{label}: already on Buffer; skipping.")
         elif due < now + dt.timedelta(minutes=10):
             print(f"{label}: time has passed; skipping.")
         else:
-            attempt(label, lambda: (create(channel, text, [asset(x)], kind, due), print(f"Scheduled {label}")))
+            attempt(label, lambda: (create(channel, text, [asset(u) for u in media(x)], kind, due), print(f"Scheduled {label}")))
     for pid in carousel:
-        attempt("carousel", lambda: wait_published(pid))
+        attempt(only or "carousel", lambda: wait_published(pid))
     # Scheduled posts publish hours after this job ends, so a failure shows up in the next run.
     for p in posts:
         if p["status"] == "error" and p.get("dueAt") and now - when(p["dueAt"]) < dt.timedelta(hours=26):
