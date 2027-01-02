@@ -260,6 +260,12 @@ def main():
     posts = recent_posts(org, channel)
     if os.environ.get("IG_CANCEL") == "1":
         posts = cancel_scheduled(posts, day, pkg["items"])
+        for p in posts:  # one-off rest day: the three Stories this job scheduled this morning
+            if p["status"] == "scheduled" and (p.get("metadata") or {}).get("type") == "story" and (p.get("dueAt") or "")[:16] in (
+                    "2027-01-02T16:18", "2027-01-02T23:05", "2027-01-03T02:17"):
+                r = gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }", i={"id": p["id"]})
+                print("Cancelled story", p["dueAt"], r)
+        return
     uploaded, problems = {}, []
 
     def asset(u):
