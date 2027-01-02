@@ -1,5 +1,178 @@
 [
  {
+  "id": "2027-01-02-free-hockey-skate-oregon-basketball-plan",
+  "date": "2027-01-02",
+  "section": "Game Day",
+  "headline": "Free hockey and a skate at 1, Oregon basketball at 2: a game-day food and parking plan",
+  "dek": "Penn State plays twice on campus today, Jan. 2. Women's hockey at Pegula Ice Arena is free with a postgame skate, and men's basketball tips an hour later at the Bryce Jordan Center.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Two Penn State teams play at home this afternoon, Saturday, Jan. 2, and the start times are an hour apart. Women's hockey faces Cornell at 1 p.m. at Pegula Ice Arena, with free admission and a postgame skate. Men's basketball hosts Oregon at 2 p.m. at the Bryce Jordan Center, which needs a ticket. You will have to pick one, so here is what each costs, where to eat and how to park.",
+   "## The free one: hockey, then your turn on the ice",
+   "Admission to every women's hockey home game is free. Seats are general admission in sections 101 to 115, first come, first served. Gates A and B, on University Drive, open an hour before the puck drops, so noon today.",
+   "The extra is the skate. Penn State Athletics says fans are invited to join the team for its \"final postgame skate of the season\" after the game. The notices we read do not say whether rental skates will be available or what they cost. For its regular public sessions, Pegula charges $5.50 to rent skates. Bring your own pair if you have one.",
+   "Food inside comes from three stands: Top Shelf, behind section 112, plus Subway and Auntie Anne's, both behind section 101. They take credit and debit cards only. Outside food is not allowed, but re-entry is, so you can step out and come back.",
+   "## The ticketed one: Oregon at 2",
+   "Doors at the Jordan Center open at 1 p.m. Single-game tickets are sold through Ticketmaster at variable prices, and the team's game page does not list a figure. Check the total with fees before you commit.",
+   "The team's fan guide maps the food by portal. Auntie Anne's is at Portal 2. Center Court, at Portal 7, has hot dogs, chicken tenders and burgers. House of Hoagies, at Portal 10, makes hoagies to order. Pick & Roll, at Portal 14, has ice cream and packaged sandwiches. Nuts for You, at Portal 19, sells candied nuts, and Fast Break, at Portal 25, has hot grab-and-go items. No prices are posted.",
+   "Three house rules matter. The arena is cashless, though a kiosk at Portal 7 turns cash into a prepaid card. There is no re-entry. Bags must be clear and no bigger than 12 by 6 by 12 inches, or a small clutch, and empty water bottles are not allowed in.",
+   "## Eat first, or skip the arena",
+   "Otto's Pub and Brewery, 2235 N. Atherton St., opens at 9 a.m. on Saturdays. Its brunch menu runs until 4 p.m., and Bloody Marys are $4 from 9 to 11 a.m. That is the easiest early meal before either game.",
+   "Happy Valley LIVE, 1031 E. College Ave., opens at 11 a.m. and has its own parking lot. It lists the Oregon game at 2 p.m. among its watch parties, along with the day's bowl games and the NFL. If tickets cost more than you want to spend, this is the backup. The number is 814-954-4716.",
+   "Happy Valley Brewing Company, 137 Elmwood St., opens at 11:30 a.m. The local bar calendar Nittany Nights lists half-price beer there from 8 to 10 p.m. tonight, for bar seating only.",
+   "## Parking: the cheap rate ended last night",
+   "Penn State permit holders park free at both games. Everyone else can prepay on ParkWhiz. The $5.60 advance rate ended at 11:59 p.m. Friday, so it is $10 today. The lots named for basketball are Jordan East, Stadium West and Porter North, and they open two hours before tipoff.",
+   "Without a prepaid spot, you pay at a lot station or through HONK. The basketball page does not give that price. The hockey page warns that day-of parking \"may cost up to $30\" when a game overlaps with a Jordan Center concert or show. It does not say whether a basketball game counts, so we would prepay.",
+   "The East Deck is the other option for most games, at $2 for the first hour and $1 for each hour after. By our math, three hours would be $4. Downtown garages, meters and lots are also free through tomorrow, Jan. 3, if you would rather park there and walk or ride up.",
+   "Our take: with kids, go to hockey. It costs nothing to get in, and the skate will not be back this season. If you came for basketball, eat before you go in, because you cannot leave and return. For the games themselves, see our sister paper, The Happy Valley Ledger. Nothing here is sponsored."
+  ],
+  "graphic": {
+   "left": {
+    "name": "Free",
+    "note": "Women's hockey vs. Cornell, 1 p.m., with a postgame skate"
+   },
+   "mid": "·",
+   "right": {
+    "name": "2 p.m.",
+    "note": "Men's basketball vs. Oregon, ticket required"
+   },
+   "facts": [
+    [
+     "Hockey gates",
+     "Noon · Pegula Ice Arena, Gates A and B"
+    ],
+    [
+     "Basketball doors",
+     "1 p.m. · Bryce Jordan Center"
+    ],
+    [
+     "Brunch",
+     "9 a.m.–4 p.m. · Otto's, 2235 N. Atherton St."
+    ],
+    [
+     "Watch party",
+     "2 p.m. · Happy Valley LIVE, 1031 E. College Ave."
+    ],
+    [
+     "Re-entry",
+     "Yes at Pegula, no at the Jordan Center"
+    ],
+    [
+     "Payment",
+     "Cards only inside both arenas"
+    ]
+   ],
+   "barsTitle": "What it costs to park near the arenas ($)",
+   "bars": [
+    {
+     "k": "ParkWhiz, bought today",
+     "v": 10
+    },
+    {
+     "k": "ParkWhiz, bought by Friday night",
+     "v": 5.6
+    },
+    {
+     "k": "East Deck, three hours",
+     "v": 4
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Happy hour moves up at Happy Valley LIVE",
+    "text": "Starting Monday, Jan. 4, the weekday happy hour at 1031 E. College Ave. runs from 4 to 7 p.m., the restaurant says. We listed it as 5 to 8 p.m. in Friday's guide. The deals are still 10 wings for $10, $3.50 domestic drafts and $10 espresso martinis.",
+    "source": "https://happyvalleylive.com/happening-this-week/"
+   },
+   {
+    "title": "Skate at noon, hockey at 6 on Wednesday",
+    "text": "Pegula's next public skate is Wednesday, Jan. 6, from noon to 1:30 p.m. It is $11, plus $5.50 to rent skates. The women's team plays Princeton there at 6 p.m. the same day, and admission is free.",
+    "source": "https://pegulaicearena.com/"
+   },
+   {
+    "title": "$10 music in Millheim next Saturday",
+    "text": "Elk Creek Cafe + Aleworks has James Judas and Fez on Saturday, Jan. 9, from 7:30 to 10 p.m. Tickets are $10.",
+    "source": "https://elkcreekcafe.com/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Penn State Athletics: Game day, women's hockey vs. Cornell",
+    "url": "https://gopsusports.com/news/2026/12/30/game-day-no-77-penn-state-whky-vs-no-1111-cornell"
+   },
+   {
+    "name": "Penn State Athletics: Women's hockey recap, with postgame skate invitation (Jan. 1, 2027)",
+    "url": "https://gopsusports.com/news/2027/01/01/kampersal-earns-200th-penn-state-win-as-no-7-nittany-lions-defeat-no-11-cornell-5-1"
+   },
+   {
+    "name": "Penn State Athletics: Women's hockey schedule",
+    "url": "https://gopsusports.com/sports/womens-ice-hockey/schedule"
+   },
+   {
+    "name": "Penn State Athletics: Game day, men's basketball vs. Oregon",
+    "url": "https://gopsusports.com/news/2027/01/01/game-day-penn-state-mbb-vs-oregon"
+   },
+   {
+    "name": "Penn State Athletics: Men's basketball fan guide",
+    "url": "https://gopsusports.com/mens-basketball-fan-info"
+   },
+   {
+    "name": "Bryce Jordan Center: Penn State vs. Oregon",
+    "url": "https://bjc.psu.edu/events/detail/psu-vs-oregon"
+   },
+   {
+    "name": "Bryce Jordan Center: A-Z guide and policies",
+    "url": "https://bjc.psu.edu/a-z-guide"
+   },
+   {
+    "name": "Pegula Ice Arena",
+    "url": "https://pegulaicearena.com/"
+   },
+   {
+    "name": "Otto's Pub and Brewery: Daily specials",
+    "url": "https://www.ottospubandbrewery.com/daily-specials"
+   },
+   {
+    "name": "Otto's Pub and Brewery: Hours",
+    "url": "https://www.ottospubandbrewery.com/"
+   },
+   {
+    "name": "Happy Valley LIVE: Happening this week",
+    "url": "https://happyvalleylive.com/happening-this-week/"
+   },
+   {
+    "name": "Happy Valley LIVE: Hours and parking",
+    "url": "https://happyvalleylive.com/"
+   },
+   {
+    "name": "Happy Valley Brewing Company",
+    "url": "https://www.happyvalleybeer.com/"
+   },
+   {
+    "name": "Nittany Nights: State College bar calendar (updated Jan. 2, 2027)",
+    "url": "https://nittanynights.com/"
+   },
+   {
+    "name": "Downtown State College Improvement District: Free holiday parking",
+    "url": "https://downtownstatecollege.com/"
+   },
+   {
+    "name": "Elk Creek Cafe + Aleworks",
+    "url": "https://elkcreekcafe.com/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Pegula Ice Arena",
+    "Bryce Jordan Center",
+    "Penn State ice hockey"
+   ],
+   "alt": "A Penn State sports arena on the University Park campus",
+   "caption": "A Penn State arena on the University Park campus (file photo)."
+  }
+ },
+ {
   "id": "2027-01-01-weeknight-trivia-bingo-deals-january",
   "date": "2027-01-01",
   "section": "Guides",

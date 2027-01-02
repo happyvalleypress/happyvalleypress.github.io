@@ -1,5 +1,142 @@
 [
  {
+  "id": "2027-01-02-spring-meal-plan-math",
+  "date": "2027-01-02",
+  "section": "Housing & Dining",
+  "headline": "A Penn State meal plan pays off this spring at about 12 dinners a week",
+  "dek": "Campus plans at University Park cost $2,737 to $3,218 this semester, and $1,750 of that is a fixed fee. You can change levels until noon on May 7.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "Spring dining money is about to land on Penn State id+ cards at University Park. Under the meal plan terms, funds are added one week before the first day of classes. With classes starting Jan. 11, that points to Monday, Jan. 4, for students enrolled in at least one University Park class.",
+   "If you live in a residence hall, you have a plan already, and your real choice is the level. If you live off campus, the question is whether to buy one at all. Here is the math for both.",
+   "## What you are paying for",
+   "The Campus Meal Plan has three levels this year: $2,737, $2,988 and $3,218 a semester. Every level includes the same $1,750 base cost, which Penn State compares to a membership fee. Only the rest is money you can spend: $987, $1,238 or $1,468 in dining dollars.",
+   "What the base cost buys is a lower price. Dinner at an all-you-care-to-eat dining commons is $6.05 on the Campus plan, $15.50 with LionCash or a Commuter plan, and $17.25 by credit card. Lunch is $4.90, $12.60 or $14. Breakfast is $3.20, $8.25 or $9.20.",
+   "## When it pays off",
+   "Compared with LionCash, the Campus plan saves you $9.45 on each dinner. At that rate, it takes 186 dinners to earn back the $1,750. Spring has 16 weeks of classes and finals once you take out spring break, so that is about 12 dinners a week. With lunches alone, which save $7.70 each, it is about 14 a week.",
+   "That is the Notebook's own arithmetic, and it covers only dining commons meals. Penn State's guidance is a little looser: it recommends the Campus plan to apartment residents who eat more than 10 meals a week on campus. The discount also covers prepared items at residential food spots, which can tip the balance.",
+   "Where you eat matters, too. At the HUB, the Campus plan takes 10% off prepared items at Soup & Garden, Grate Chee and Blue Burrito, the same rate LionCash members get on qualifying purchases. Starbucks, Panda Express and Burger King accept the plan but give no extra discount. Packaged and branded items are never discounted.",
+   "## If you live in the halls",
+   "The plan is required with a housing contract, though students in campus apartments with a kitchen may opt out. You start at Level 2 unless you change it. Penn State matches Level 1 to 7-9 dining commons meals a week, Level 2 to 11-13 and Level 3 to 14-16.",
+   "By our math, Level 2 covers one lunch and one dinner for about 113 days. That is roughly every day of the 16 weeks, with nothing left over for snacks or coffee.",
+   "Running low is not a disaster. When your dining dollars reach zero, purchases draw on your LionCash at the same Campus plan discount. That makes a lower level less risky than it sounds, because LionCash carries over from year to year. Dining dollars left at the end of spring expire.",
+   "You can change levels in eLiving, under My Info and then My Meal Plan, until noon on Friday, May 7. Do not wait until then to look, though. Penn State says you may not be able to move down if you have already spent too much of your balance.",
+   "## If you live off campus",
+   "For a few meals a week, the Commuter Meal Plan is the lighter option. It comes in $250, $500 and $1,000 levels with no base cost listed, and it takes 10% off qualifying purchases. Penn State suggests the $250 level for one or two meals or snacks a week and the $500 level for about three.",
+   "The spring purchase window closes March 1. Money left from a fall Commuter plan moves into spring even if you do not buy again, but whatever remains at the end of spring is gone.",
+   "LionCash gives the same 10% and does not expire each spring. You can add as little as $5. The main reason to choose the Commuter plan instead is that you can charge it to your LionPATH bill.",
+   "## What changes next fall",
+   "Both plans get new names for 2027-28. The Campus plan becomes the Signature Plan, at $3,063 a semester with $1,288 in dining dollars, and the Commuter plan becomes the Classic Plan. Nothing changes for this spring.",
+   "Before classes start, open eLiving, check your level and count how many times you really ate on campus in a normal fall week. That number will tell you more than the plan names do."
+  ],
+  "graphic": {
+   "title": "Spring meal plans by the numbers",
+   "items": [
+    {
+     "big": "$1,750",
+     "label": "Base cost in every Campus plan"
+    },
+    {
+     "big": "186",
+     "label": "Dinners to earn it back versus LionCash"
+    }
+   ],
+   "facts": [
+    [
+     "Level 1",
+     "$2,737, with $987 to spend"
+    ],
+    [
+     "Level 2 (default)",
+     "$2,988, with $1,238 to spend"
+    ],
+    [
+     "Level 3",
+     "$3,218, with $1,468 to spend"
+    ],
+    [
+     "Commuter plan",
+     "$250, $500 or $1,000; buy by March 1"
+    ],
+    [
+     "Last day to change level",
+     "May 7 at noon"
+    ]
+   ],
+   "barsTitle": "Price of one dining commons dinner, in dollars",
+   "bars": [
+    {
+     "k": "Campus plan",
+     "v": 6.05
+    },
+    {
+     "k": "LionCash or Commuter",
+     "v": 15.5
+    },
+    {
+     "k": "Credit card",
+     "v": 17.25
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Lunar New Year dinner is Feb. 3",
+    "text": "All University Park dining commons will serve a Lunar New Year special dinner Wednesday, Feb. 3, from 4:30 to 8 p.m. A second themed dinner, \"Dine Like it's 1989,\" follows April 14 at the same hours.",
+    "source": "https://liveon.psu.edu/university-park/important-dates"
+   },
+   {
+    "title": "Free art at the HUB through March 5",
+    "text": "Annet Couwenberg's \"Hands Before Mine\" is on view in the HUB Gallery, on the first floor of the HUB-Robeson Center, through March 5. The gallery is free and open 10 a.m. to 6 p.m. daily, except during University breaks and holidays.",
+    "source": "https://www.psu.edu/news/student-affairs/story/hub-robeson-galleries-presents-annet-couwenbergs-hands-mine"
+   }
+  ],
+  "sources": [
+   {
+    "name": "LiveOn Penn State: University Park meal plans, levels and 2026-27 prices",
+    "url": "https://liveon.psu.edu/university-park/university-park-meal-plans"
+   },
+   {
+    "name": "LiveOn Penn State: Meal plan terms, conditions and regulations",
+    "url": "https://liveon.psu.edu/university-park/mealplanTCRs"
+   },
+   {
+    "name": "LiveOn Penn State: Housing and food rates, 2026-27",
+    "url": "https://liveon.psu.edu/university-park/news/housing-and-food-rates-2026-27-academic-year"
+   },
+   {
+    "name": "LiveOn Penn State: University Park important dates",
+    "url": "https://liveon.psu.edu/university-park/important-dates"
+   },
+   {
+    "name": "Office of the University Registrar: 2026-27 academic calendar",
+    "url": "https://www.registrar.psu.edu/academic-calendars/2026-27.cfm"
+   },
+   {
+    "name": "Penn State News: Penn State to update dining plans for 2027-28 (September 2026)",
+    "url": "https://www.psu.edu/news/campus-life/story/penn-state-update-dining-plans-2027-28"
+   },
+   {
+    "name": "LiveOn Penn State: Housing and food rates, 2027-28",
+    "url": "https://liveon.psu.edu/university-park/news/housing-and-food-rates-2027-28-academic-year"
+   },
+   {
+    "name": "Penn State News: HUB-Robeson Galleries presents \"Hands Before Mine\" (Nov. 30, 2026)",
+    "url": "https://www.psu.edu/news/student-affairs/story/hub-robeson-galleries-presents-annet-couwenbergs-hands-mine"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Penn State dining commons",
+    "Pollock Halls Penn State",
+    "HUB Robeson Center"
+   ],
+   "alt": "A building on Penn State's University Park campus",
+   "caption": "Students can use meal plans at dining locations across Penn State's University Park campus (file photo)."
+  }
+ },
+ {
   "id": "2027-01-01-cata-full-bus-service-spring-2027",
   "date": "2027-01-01",
   "section": "Campus News",

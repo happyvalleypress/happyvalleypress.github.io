@@ -1,5 +1,167 @@
 [
  {
+  "id": "2027-01-02-cata-full-service-new-drivers",
+  "date": "2027-01-02",
+  "section": "State College",
+  "headline": "CATA keeps full bus service for spring as first new drivers near February start",
+  "dek": "Five State College routes faced cuts on Jan. 11 because of a driver shortage, but CATA now plans no reductions this spring and expects its first new operators on the road in February.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "State College bus riders will get their full schedule back on Monday, Jan. 11, and the Centre Area Transportation Authority says it plans no service cuts this winter or spring. That is the same day that reductions on five routes would have begun under a plan CATA proposed in November.",
+   "CATA said Dec. 28 that several new bus operators have entered training since October and that more are expected. Training takes 10 to 12 weeks, so the first of them should begin carrying riders in February.",
+   "\"We're encouraged to see our operator numbers moving in a positive direction,\" CEO Todd Horsley said in the announcement, \"particularly during a time of year when recruitment is typically slower.\"",
+   "## What riders would have lost",
+   "The proposal covered routes that connect apartments, downtown and campus. StateCollege.com's Nov. 2 report listed these changes:",
+   "The Atherton Connector (AC) would have run every 45 minutes from Monday to Thursday, instead of every 30 to 32 minutes. Its Monday-to-Saturday service would have ended at 8 p.m. rather than 10 p.m.",
+   "The College Connector (CC) would have run hourly on Sundays, down from every 30 minutes. Sunday service on the CC, NV and RP routes would have stopped at 10 p.m. instead of midnight. The University/Parkway Circulator (UP) would have been suspended entirely.",
+   "The Red Link, White Loop and Blue Loop were not part of the plan, Onward State reported.",
+   "## How short CATA was",
+   "CATA had 91 drivers in mid-November and needed 100 to run full service, Chief Operating Officer Derek Sherman told the board, according to StateCollege.com. Horsley told WPSU earlier that month that the ideal number is 105 to 110.",
+   "The agency's board declined to support the cuts at its November meeting and asked staff to look for other options. \"I just don't think I can support these cuts,\" said board chair Mark Parfitt, who represents Patton Township.",
+   "Managers had warned that the shortage was already straining the workforce. Horsley said that relying on overtime and having staff step in to cover shifts was \"not sustainable for months at a time.\" Sherman described the proposed cuts as a way to avoid rolling changes from day to day.",
+   "CATA has since added hiring incentives, including a $3,000 sign-on bonus. Its careers page also lists paid training, including training for a commercial driver's license, and a free bus pass for employees and their dependents.",
+   "## The risk that remains",
+   "The December announcement did not say how many drivers CATA has now or how many people are in training. It is therefore not possible to tell from it how much of the November gap has closed.",
+   "When CATA confirmed on Nov. 24 that it would keep the full schedule, it said staffing challenges were \"expected to continue in the near term.\" It also said the alternatives under review could include canceling some service on a given day. The newer announcement says no adjustments are planned for the season, but it does not address daily cancellations.",
+   "## What happens next",
+   "Buses remain on a reduced winter schedule through Sunday, Jan. 10. The express routes (HU, NE, RC, VE and WE), the Red Link and the White Loop are not running. The Blue Loop runs about every 30 minutes, from 7:15 a.m. to 8:45 p.m. on weekdays and noon to 7 p.m. on Saturdays. Other routes are running but stop at midnight.",
+   "Penn State's separate Campus Shuttle is off through Sunday. It returns Monday with one shuttle per route from 7 a.m. to 6 p.m. through Jan. 8, then pauses for the weekend before regular service resumes Jan. 11.",
+   "CATA expects its first new operators to start in February. Until then, riders can check for disruptions in the myStop app, on CATA's Facebook page or at catabus.com."
+  ],
+  "graphic": {
+   "left": {
+    "name": "91",
+    "note": "CATA drivers in mid-November"
+   },
+   "mid": "of",
+   "right": {
+    "name": "100",
+    "note": "Drivers needed to run full service"
+   },
+   "facts": [
+    [
+     "Full service returns",
+     "Jan. 11"
+    ],
+    [
+     "Routes spared from cuts",
+     "5"
+    ],
+    [
+     "Training time",
+     "10 to 12 weeks"
+    ],
+    [
+     "First new drivers on the road",
+     "February (expected)"
+    ],
+    [
+     "Sign-on bonus",
+     "$3,000"
+    ]
+   ],
+   "barsTitle": "CATA bus drivers: November count and staffing targets",
+   "bars": [
+    {
+     "k": "Drivers, mid-November",
+     "v": 91
+    },
+    {
+     "k": "Needed for full service",
+     "v": 100
+    },
+    {
+     "k": "Ideal, low end",
+     "v": 105
+    },
+    {
+     "k": "Ideal, high end",
+     "v": 110
+    }
+   ]
+  },
+  "briefs": [
+   {
+    "title": "Borough Council meets Monday",
+    "text": "State College Borough Council holds a regular meeting at 7 p.m. Monday, Jan. 4. The borough's holiday tree collection starts the same day and runs through Jan. 14.",
+    "source": "https://www.statecollegepa.us/"
+   },
+   {
+    "title": "Pennsylvania loses affordable apartments faster than the nation",
+    "text": "A new report found that 23% of Pennsylvania apartment buildings ever funded through the federal Low-Income Housing Tax Credit have left the program and its rent limits, compared with 12% nationally, WPSU reported.",
+    "source": "https://radio.wpsu.org/2026-12-29/pennsylvania-is-losing-affordable-housing-protections-at-nearly-twice-the-national-rate-report-finds"
+   },
+   {
+    "title": "SUV hits Halfmoon Township house",
+    "text": "An SUV crashed into a house on Halfmoon Valley Road at 12:01 a.m. on New Year's Day. The driver was taken to a hospital with bruising and head and neck pain, and the house was found to be stable, StateCollege.com reported.",
+    "source": "https://www.statecollege.com/articles/local-news/vehicle-crashes-into-centre-county-house-just-after-midnight-on-new-years-day/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "CATA, \"CATA Sees Positive Momentum in Bus Operator Recruitment,\" Dec. 28, 2026",
+    "url": "https://catabus.com/announcements/press-releases/cata-sees-positive-momentum-in-bus-operator-recruitment/"
+   },
+   {
+    "name": "WTAJ via Yahoo News, \"Following decision to keep full-service schedule, CATA sees improvement in recruiting,\" Dec. 29, 2026",
+    "url": "https://www.yahoo.com/news/us/articles/following-decision-keep-full-schedule-173416277.html"
+   },
+   {
+    "name": "CATA, \"CATA Board Maintains Full-Service Schedule in January,\" Nov. 24, 2026",
+    "url": "https://catabus.com/announcements/press-releases/cata-board-maintains-full-service-schedule-in-january/"
+   },
+   {
+    "name": "StateCollege.com, \"CATA Board Resists Proposed Service Reductions,\" Nov. 18, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/cata-board-rejects-proposed-service-reductions/"
+   },
+   {
+    "name": "StateCollege.com, \"CATA Proposes Service Changes in Response to Driver Shortage,\" Nov. 2, 2026",
+    "url": "https://www.statecollege.com/articles/local-news/cata-proposes-service-changes-in-response-to-driver-shortages/"
+   },
+   {
+    "name": "WPSU, \"Facing driver shortage, CATA considers cutting frequency of some bus routes,\" Nov. 5, 2026",
+    "url": "https://radio.wpsu.org/2026-11-05/facing-driver-shortage-cata-considers-cutting-bus-routes"
+   },
+   {
+    "name": "Onward State, \"CATA Proposes Service Adjustments To Five Routes,\" Nov. 2, 2026",
+    "url": "https://onwardstate.com/2026/11/02/cata-proposes-service-adjustments-to-five-routes/"
+   },
+   {
+    "name": "CATA, \"Winter Service Level Announcement,\" Dec. 10, 2026",
+    "url": "https://catabus.com/announcements/news/winter-service-level-announcement/"
+   },
+   {
+    "name": "CATA, careers page",
+    "url": "https://catabus.com/careers/"
+   },
+   {
+    "name": "Penn State, \"Changes to parking and transit services at University Park during winter break,\" December 2026",
+    "url": "https://www.psu.edu/news/finance-and-business/story/changes-parking-and-transit-services-university-park-during-winter-break"
+   },
+   {
+    "name": "Borough of State College, official website, news and meetings listings",
+    "url": "https://www.statecollegepa.us/"
+   },
+   {
+    "name": "WPSU, \"Pennsylvania is losing affordable housing protections at nearly twice the national rate, report finds,\" Dec. 29, 2026",
+    "url": "https://radio.wpsu.org/2026-12-29/pennsylvania-is-losing-affordable-housing-protections-at-nearly-twice-the-national-rate-report-finds"
+   },
+   {
+    "name": "StateCollege.com, \"Driver Crashes Into Centre County House Just After Midnight on New Year's Day,\" Jan. 1, 2027",
+    "url": "https://www.statecollege.com/articles/local-news/vehicle-crashes-into-centre-county-house-just-after-midnight-on-new-years-day/"
+   }
+  ],
+  "image": {
+   "queries": [
+    "Centre Area Transportation Authority bus",
+    "CATA bus State College Pennsylvania"
+   ],
+   "alt": "A Centre Area Transportation Authority bus in State College, Pennsylvania",
+   "caption": "A CATA bus in the State College area (file photo)."
+  }
+ },
+ {
   "id": "2027-01-01-benner-township-airport-lawsuit",
   "date": "2027-01-01",
   "section": "Administration",

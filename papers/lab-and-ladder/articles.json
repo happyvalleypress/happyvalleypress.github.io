@@ -1,5 +1,156 @@
 [
  {
+  "id": "2027-01-02-leja-uncover-webb-survey-berkeley-prize",
+  "date": "2027-01-02",
+  "section": "Discoveries",
+  "headline": "Penn State astronomer shares prize for Webb survey that used a galaxy cluster as a lens",
+  "dek": "Joel Leja led modeling for UNCOVER, a survey by more than 50 researchers that took spectra of 553 distant objects; its prize lecture closes an astronomy meeting Jan. 14.",
+  "byline": "Jose R. Cisneros",
+  "readMinutes": 4,
+  "body": [
+   "A survey that used a cluster of galaxies as a magnifying glass will get one of astronomy's larger stages this month, and a Penn State astronomer helped build it. The UNCOVER project, made with NASA's James Webb Space Telescope, won the American Astronomical Society's 2027 Lancelot M. Berkeley–New York Community Trust Prize. Its prize lecture is set for Thursday, Jan. 14, in Salt Lake City.",
+   "Joel Leja, an associate professor of astronomy and astrophysics at Penn State, was a survey builder and the modeling lead on the team, which has more than 50 members. The society announced the prize Sept. 17, and Penn State's Eberly College of Science noted Leja's role Dec. 9. Ivo Labbé of Swinburne University of Technology in Australia, who leads the survey with Rachel Bezanson of the University of Pittsburgh, will give the talk, the closing plenary of the society's winter meeting.",
+   "## A lens made of galaxies",
+   "UNCOVER pointed Webb at Abell 2744, known as Pandora's Cluster, where three already massive galaxy clusters are merging. Their combined gravity bends and brightens the light of galaxies far behind them. That lets the telescope pick up objects that would otherwise be too faint.",
+   "The first step was pictures. NASA said in February 2023 that the team had spent about 30 hours taking images, which showed roughly 50,000 sources of near-infrared light. The second step was spectra, which split light by wavelength and reveal how far away an object is and what it is made of. The team reported observing 553 objects that way, for 2.4 to 16.7 hours each, and released the spectra publicly.",
+   "## From 60,000 sources to two",
+   "Penn State's best-known result from the survey came in November 2023. Bingjie Wang, then a postdoctoral scholar at the university, was first author of a study that confirmed two galaxies whose light left them when the universe was about 330 million years old. At the time they ranked as the second- and fourth-most distant galaxies ever observed.",
+   "The sorting behind that result shows what the survey's modelers do. Researchers began with about 60,000 light sources in the field, narrowed them to 700 candidates and then to eight that might be among the first galaxies. Spectra confirmed two. One was at least six times larger than the three galaxies previously confirmed at similar distances, though at about 2,000 light years across it is tiny beside the Milky Way, which spans about 100,000.",
+   "\"The light from these galaxies is ancient, about three times older than the Earth,\" Leja said then.",
+   "## The little red dots",
+   "The prize recognizes three papers in The Astrophysical Journal, and Leja is a co-author of all three. Two describe the survey's images and spectra. The third, led by Jenny Greene and published in March 2024, took on a puzzle: small, faint, very red objects that Webb kept finding in the early universe.",
+   "The team took spectra of 15 compact red candidates. Sixty percent showed the fast-moving hydrogen gas that marks a growing black hole. Another 20% were inconclusive, and the last 20% were not distant at all. They were brown dwarfs, objects too small to shine like ordinary stars. The sample is small, but the authors estimated that such reddened black holes are about 100 times more common than the faintest quasars found by their ultraviolet light.",
+   "The dots are still being argued over. In September 2025 Leja, Wang and colleagues, working from a different set of Webb observations, proposed that one extreme example, nicknamed The Cliff, is a black hole wrapped in such dense gas that it looks like a star. \"This is the best idea we have and really the first one that fits nearly all of the data,\" Leja said, adding that the idea needed more work. He also said, \"It's okay to be wrong.\"",
+   "## Why a survey wins a prize",
+   "The society cited UNCOVER for \"combining the power of telescopes and gravitational lenses to reveal the contents of the distant universe.\" The award includes money, but the announcement does not give the amount.",
+   "Analysis: The prize rewards a kind of work that rarely makes headlines. No single galaxy won it. What the judges recognized was a shared data set, the models that turn smudges of light into distances and masses, and a willingness to publish results that others can test. Leja's path makes the point: the survey helped make the case that the red dots are mostly black holes, and he has since helped propose a stranger account of what those black holes look like."
+  ],
+  "graphic": {
+   "left": {
+    "name": "60%",
+    "note": "of 15 compact red candidates showed firm signs of a growing black hole"
+   },
+   "mid": "vs.",
+   "right": {
+    "name": "20%",
+    "note": "turned out to be brown dwarfs, not distant objects"
+   },
+   "facts": [
+    [
+     "Survey",
+     "UNCOVER, on the Webb telescope"
+    ],
+    [
+     "Target",
+     "Abell 2744, Pandora's Cluster"
+    ],
+    [
+     "Objects with spectra",
+     "553"
+    ],
+    [
+     "Time per object",
+     "2.4 to 16.7 hours"
+    ],
+    [
+     "Penn State role",
+     "Joel Leja, modeling lead"
+    ],
+    [
+     "Prize lecture",
+     "Jan. 14, Salt Lake City"
+    ]
+   ],
+   "barsTitle": "What spectra showed for 15 compact red candidates (%, Greene et al., 2024)",
+   "bars": [
+    {
+     "k": "Growing black hole",
+     "v": 60
+    },
+    {
+     "k": "Inconclusive",
+     "v": 20
+    },
+    {
+     "k": "Brown dwarf",
+     "v": 20
+    }
+   ]
+  },
+  "image": {
+   "file": "File:Webb Uncovers New Details in Pandora’s Cluster (weic2305a).jpeg",
+   "alt": "Webb telescope image of Pandora's Cluster, with thousands of galaxies against a black sky",
+   "caption": "Pandora's Cluster, Abell 2744, in the Webb telescope image released in February 2023 (file photo)."
+  },
+  "briefs": [
+   {
+    "title": "What near-round-the-clock stock trading means for small investors",
+    "text": "Nasdaq and NYSE Arca moved to 23-hour weekday trading Dec. 6. Sidd Bhambhwani of the Smeal College of Business expects more volume and better prices for individual investors, but less rest. \"In my view, the disadvantage is mental, the advantage is financial,\" he said in a Q&A published Dec. 7.",
+    "source": "https://www.eurekalert.org/news-releases/1154739"
+   },
+   {
+    "title": "Losing language after a stroke is not losing intelligence",
+    "text": "About one in three stroke survivors has aphasia, the loss of some or all language skills, says Chaleece Sandberg, associate professor of communication sciences and disorders. Recovery often levels off after the first weeks, but therapy can still help: one patient kept improving 20 years later. Penn State published the Q&A Dec. 17.",
+    "source": "https://www.psu.edu/news/research/story/ask-expert-what-should-people-do-recover-stroke"
+   },
+   {
+    "title": "Huck Institutes names its first three outside affiliates",
+    "text": "Rayan Chikhi of the Pasteur Institute, Pieter Dorrestein of UC San Diego and Liza Konnikova of Yale will work with Penn State life scientists over several years. Each is expected to visit at least once per academic year and seek joint funding. The university announced the cohort Dec. 21.",
+    "source": "https://www.psu.edu/news/huck-institutes-life-sciences/story/huck-institutes-names-inaugural-cohort-distinguished-affiliates"
+   }
+  ],
+  "sources": [
+   {
+    "name": "American Astronomical Society: JWST UNCOVER Collaboration to Receive 2027 Berkeley Prize (Sept. 17, 2026)",
+    "url": "https://aas.org/press/jwst-uncover-collaboration-receive-2027-berkeley-prize"
+   },
+   {
+    "name": "Eberly College of Science: Penn State astronomer among 2027 Berkeley Prize recipients (Dec. 9, 2026)",
+    "url": "https://science.psu.edu/news/penn-state-astronomer-among-2027-berkeley-prize-recipients"
+   },
+   {
+    "name": "NASA: Webb Uncovers New Details in Pandora's Cluster (Feb. 15, 2023)",
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-uncovers-new-details-in-pandoras-cluster"
+   },
+   {
+    "name": "Bezanson et al., The JWST UNCOVER Treasury survey (arXiv version; journal DOI 10.3847/1538-4357/ad66cf)",
+    "url": "https://arxiv.org/html/2212.04026v3"
+   },
+   {
+    "name": "Price et al., The UNCOVER Survey: First Release of Ultradeep JWST/NIRSpec PRISM Spectra, The Astrophysical Journal, 2025",
+    "url": "https://doi.org/10.3847/1538-4357/adaec1"
+   },
+   {
+    "name": "Greene et al., UNCOVER Spectroscopy Confirms the Surprising Ubiquity of Active Galactic Nuclei in Red Sources at z > 5, The Astrophysical Journal, 2024",
+    "url": "https://doi.org/10.3847/1538-4357/ad3551"
+   },
+   {
+    "name": "Eberly College of Science: second- and fourth-most distant galaxies found in Pandora's Cluster (Nov. 13, 2023)",
+    "url": "https://science.psu.edu/news/WangLeja11-2023"
+   },
+   {
+    "name": "Eberly College of Science: Mysterious 'red dots' in early universe may be 'black hole star' atmospheres (Sept. 2025)",
+    "url": "https://science.psu.edu/news/mysterious-red-dots-in-early-universe-may-be-black-hole-star-atmospheres"
+   },
+   {
+    "name": "EurekAlert, Penn State: Q&A on 23-hour trading (Dec. 7, 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1154739"
+   },
+   {
+    "name": "Yahoo Finance: Nasdaq and NYSE Arca Are Set to Launch 23-Hour Stock Trading on Dec. 6",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-arca-set-launch-180219276.html"
+   },
+   {
+    "name": "Penn State News: Ask an Expert: What should people do to recover from a stroke? (Dec. 17, 2026)",
+    "url": "https://www.psu.edu/news/research/story/ask-expert-what-should-people-do-recover-stroke"
+   },
+   {
+    "name": "Penn State News: Huck Institutes names inaugural cohort of Distinguished Affiliates (Dec. 21, 2026)",
+    "url": "https://www.psu.edu/news/huck-institutes-life-sciences/story/huck-institutes-names-inaugural-cohort-distinguished-affiliates"
+   }
+  ]
+ },
+ {
   "id": "2027-01-01-ultraprocessed-food-definition-comments-close",
   "date": "2027-01-01",
   "section": "Health & Medicine",
