@@ -446,7 +446,8 @@ def main():
     ig_plan = ig_order.plan(days_items)
     days = all_days[:3]
     ig_index = {}
-    from instagram import caption as ig_caption, single_caption
+    from instagram import caption as ig_caption, single_caption, recap_caption
+    import reels
     for day in days:
         if day not in ig_plan:
             continue
@@ -474,11 +475,40 @@ def main():
         ig_index[day] = {"cover": url(f"ig/{day}.jpg"), "items": story_items, "slides": slides,
                          "lead": story_items[0]["slug"], "summary_position": pl["summary_pos"],
                          "scores": pl["scores"], "caption": cap, "agent_text": agent}
-        # Through the day: one post per paper except the lead, which already is the carousel's
-        # face in the grid, plus the occasional Instagram Story with the strongest stories.
+        # Through the day: a mix of formats that changes with the weekday (ig_order.WEEK), each with
+        # a different story, plus Instagram Stories. Videos are only made for the newest day.
         sched = ig_order.schedule(day)
-        ig_index[day]["posts"] = [{"at": at, "slug": it["slug"], "image": it["image"], "file": f'{it["slug"]}.jpg',
-                                   "caption": single_caption(it)} for at, it in zip(sched["posts"], story_items[1:])]
+        by_slug = {it["slug"]: it for it in story_items}
+        photo = lambda p, a: load_photo(photo_files.get((p["slug"], a["id"])))
+        ig_index[day]["posts"] = []
+        for slot, p, a in ig_order.assign(day, pl["stories"], reels.usable) if day == days[0] else []:
+            fmt, post = slot["format"], {"at": slot["at"]}
+            try:
+                if fmt == "recap":
+                    week = ig_order.week_best(day, days_items)
+                    if len(week) < 3:
+                        continue
+                    name = f"{day}-recap.mp4"
+                    reels.recap_reel(day, week, [photo(*x) for x in week], OUT / "ig" / name)
+                    post.update(slug="recap", kind="reel", video=url(f"ig/{name}"), file=name, caption=recap_caption(
+                        day, [{"headline": x["headline"], "paper": q["name"], "slug": q["slug"], "photo_credit":
+                               f'{x["photo"]["author"]} ({x["photo"]["license"]})'} for q, x in week]))
+                elif fmt == "reel":
+                    name = f'{day}-reel-{p["slug"]}.mp4'
+                    reels.story_reel(p, a, photo(p, a), OUT / "ig" / name)
+                    post.update(slug=p["slug"], kind="reel", video=url(f"ig/{name}"), file=name)
+                elif fmt == "guide":
+                    names = reels.guide(p, a, photo(p, a), OUT / "ig", f'{day}-guide-{p["slug"]}')
+                    post.update(slug=p["slug"], kind="post", images=[url(f"ig/{n}") for n in names])
+            except Exception as err:  # a reel must never stop the newspapers from publishing
+                print(f"::warning::{fmt} for {day} failed, using a single image: {err!r}")
+                if fmt == "recap":
+                    continue
+                fmt = "single"
+            if fmt == "single":
+                post.update(slug=p["slug"], kind="post", images=[by_slug[p["slug"]]["image"]])
+            post.setdefault("caption", single_caption(by_slug[p["slug"]], fmt) if p else "")
+            ig_index[day]["posts"].append({"format": fmt, **post})
         ig_index[day]["stories"] = []
         unpaid = [(p, a) for p, a in pl["stories"] if not a.get("sponsored")]
         for st, (p, a) in zip(sched["stories"], unpaid):

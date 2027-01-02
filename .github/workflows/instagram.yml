@@ -19,6 +19,9 @@ on:
         description: "1 = only print how recent posts are doing"
         required: false
         default: "0"
+      now:
+        description: "Publish only this format right away: reel, guide, single or recap"
+        required: false
 permissions:
   contents: read
 concurrency:
@@ -37,5 +40,6 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           IG_DAY: ${{ github.event.inputs.day }}
+          IG_NOW: ${{ github.event.inputs.now }}
           DRY_RUN: ${{ github.event.inputs.dry_run || (secrets.BUFFER_API_KEY == '' && '1' || '0') }}
         run: python build/${{ github.event.inputs.report == '1' && 'instagram_report' || 'instagram' }}.py
